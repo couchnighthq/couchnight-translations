@@ -441,28 +441,24 @@
     "model": "claude-opus-5-5"
   },
   "accounts.addServerDetail.appleTv": {
-    "source": "a39fb0008933f6b1",
-    "value": "cff5ea745ad0b403",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "75290778e0d4aaa2",
+    "value": "c783d82e685c499b",
+    "by": "human"
   },
   "accounts.addServerDetail.ipad": {
-    "source": "77ab2fedcb78d252",
-    "value": "5773cd3fbbd89232",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "eb8a6babaaaf3ae9",
+    "value": "6082d09ce8bc799e",
+    "by": "human"
   },
   "accounts.addServerDetail.iphone": {
-    "source": "7a7f836451d46e86",
-    "value": "b8f178ca753c4133",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ebd99c6ef60d1171",
+    "value": "fef49e18966fe061",
+    "by": "human"
   },
   "accounts.addServerDetail.mac": {
-    "source": "66cf362bed4b062c",
-    "value": "4de50abfbe0df90a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ffd549183dcffeec",
+    "value": "f57dd3d91fdea7af",
+    "by": "human"
   },
   "accounts.badge.signInAgain": {
     "source": "db52e1c4bce3e766",
@@ -601,18 +597,18 @@
     "by": "human"
   },
   "apple.infoPlist.ios.nsLocalNetworkUsageDescription": {
-    "source": "9c74772884e48b73",
-    "value": "d0a491edcd76ca77",
+    "source": "336e3945d47d6151",
+    "value": "a33a9281dbc9a3c5",
     "by": "human"
   },
   "apple.infoPlist.macos.nsLocalNetworkUsageDescription": {
-    "source": "805ce5650650821b",
-    "value": "5ae2c618ece530e9",
+    "source": "6a9e10d9be145d76",
+    "value": "c9e86e8699f31418",
     "by": "human"
   },
   "apple.infoPlist.tvos.nsLocalNetworkUsageDescription": {
-    "source": "18027fae5cf72a6b",
-    "value": "2831fbd54b4375e2",
+    "source": "dafa7a9813326f01",
+    "value": "ee11e749ca36d6cf",
     "by": "human"
   },
   "audiobook.about.close": {
@@ -1996,10 +1992,9 @@
     "model": "claude-opus-5-5"
   },
   "cast.remote.error.accountUnavailable": {
-    "source": "32c11f78d809fe0c",
-    "value": "3e148de16a7711a5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "757b2ff5c124a766",
+    "value": "6f3f7e1d33f17c31",
+    "by": "human"
   },
   "cast.remote.error.chooseProfile": {
     "source": "6335d9eadc70d860",
@@ -6574,9 +6569,10 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.consent.message": {
-    "source": "5598ee18d29c172c",
-    "value": "d564b087dc6d1e7d",
-    "by": "human"
+    "source": "fb92eafbea0559fc",
+    "value": "90d8fbd6b08003bb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
   },
   "diagnostics.consent.title": {
     "source": "c1afcdc5b5f539cb",
@@ -6609,8 +6605,8 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.crash.message": {
-    "source": "384a153f3cefb897",
-    "value": "58c80d691ac8fd69",
+    "source": "1bec0967e251bf43",
+    "value": "38a7c7cd50a71a95",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -6638,34 +6634,31 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.destination.currentServer": {
-    "source": "49b25ea210da7248",
-    "value": "7090eac1cfe6afd5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "36911163f114a7c0",
+    "value": "6578745c5175ac37",
+    "by": "human"
   },
   "diagnostics.destination.hosted": {
-    "source": "3424d4c0dc9b813f",
-    "value": "3c0f87822787b7f9",
+    "source": "a84f3198c6fadd00",
+    "value": "421af4936ee7f31f",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "diagnostics.destination.hostedDefaultDescription": {
-    "source": "27541ca9b1a38de5",
-    "value": "037a1674540373bf",
+    "source": "0dbd232a10a2ca78",
+    "value": "bfb9398f6faccd4a",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "diagnostics.destination.myServer": {
-    "source": "5a42c3a538ef0de7",
-    "value": "50d309757ea1332c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4b41e97a40d75f11",
+    "value": "857e332df3aeb432",
+    "by": "human"
   },
   "diagnostics.destination.thisServer": {
-    "source": "e4f7299342cbda3f",
-    "value": "71266a53f109f3c1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f11e580fdfacc8b0",
+    "value": "62306fadb59bb7b2",
+    "by": "human"
   },
   "diagnostics.erase.confirm": {
     "source": "82ae0959db21b86a",
@@ -6674,8 +6667,8 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.erase.message": {
-    "source": "5f8318dfcaa3a872",
-    "value": "1c4ed61de6b3060c",
+    "source": "29efdcae22e58513",
+    "value": "015177d1f74aa28f",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -6686,10 +6679,9 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.hostedDisclosure": {
-    "source": "66bd1148af4251e3",
-    "value": "2a7d2140a9524506",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9705202ba6218d3e",
+    "value": "99fcdc46adbf4cc7",
+    "by": "human"
   },
   "diagnostics.manual.hostedFooter": {
     "source": "b5aeb8ea814e77f4",
@@ -6781,8 +6773,8 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.notice.receivedValidating": {
-    "source": "4d300d5350c0af0b",
-    "value": "bdf25332c0f7ff97",
+    "source": "1c07ef3b0bc962a6",
+    "value": "54613054da55ee07",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -6847,9 +6839,10 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.prompt.crashedCountHosted": {
-    "source": "69f5f5324b40d32f",
-    "value": "e8f0176032a288c4",
-    "by": "human"
+    "source": "1edbf5adc7a58511",
+    "value": "538e5c875f68ea16",
+    "by": "opus",
+    "model": "claude-opus-5-5"
   },
   "diagnostics.prompt.crashedCountSelfHosted": {
     "source": "0e38bf860d33bd9b",
@@ -6857,9 +6850,10 @@
     "by": "human"
   },
   "diagnostics.prompt.crashedHosted": {
-    "source": "e14e8daf9cce4091",
-    "value": "d03f069789650cc9",
-    "by": "human"
+    "source": "37add9a87837319c",
+    "value": "ad6966d08bf5e6c1",
+    "by": "opus",
+    "model": "claude-opus-5-5"
   },
   "diagnostics.prompt.crashedSelfHosted": {
     "source": "70951deae3296796",
@@ -6894,9 +6888,10 @@
     "by": "human"
   },
   "diagnostics.prompt.notRespondingCountHosted": {
-    "source": "871a2181c1254797",
-    "value": "d05d5b12682d88b7",
-    "by": "human"
+    "source": "12cdc7fd7b53d034",
+    "value": "5bd2e414d0bdc840",
+    "by": "opus",
+    "model": "claude-opus-5-5"
   },
   "diagnostics.prompt.notRespondingCountSelfHosted": {
     "source": "9f25c1965f16a468",
@@ -6904,9 +6899,10 @@
     "by": "human"
   },
   "diagnostics.prompt.notRespondingHosted": {
-    "source": "802fc6bd358c5972",
-    "value": "ecad25aa0537cdd8",
-    "by": "human"
+    "source": "4b168686ef5c4f8a",
+    "value": "67e7f1014f452403",
+    "by": "opus",
+    "model": "claude-opus-5-5"
   },
   "diagnostics.prompt.notRespondingSelfHosted": {
     "source": "2585c5099b593b1f",
@@ -7001,9 +6997,10 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.prompt.uncleanShutdownCountHosted": {
-    "source": "c46fc1069d098d43",
-    "value": "4ec1091fd4fd4989",
-    "by": "human"
+    "source": "ff24d1a3df083051",
+    "value": "8037316bfe166f15",
+    "by": "opus",
+    "model": "claude-opus-5-5"
   },
   "diagnostics.prompt.uncleanShutdownCountSelfHosted": {
     "source": "b7fbaf57381e0b86",
@@ -7011,9 +7008,10 @@
     "by": "human"
   },
   "diagnostics.prompt.uncleanShutdownHosted": {
-    "source": "54697b8ea21eeb47",
-    "value": "d437b30466062cf9",
-    "by": "human"
+    "source": "1cc1ffb70c8df484",
+    "value": "17f16c5042adb305",
+    "by": "opus",
+    "model": "claude-opus-5-5"
   },
   "diagnostics.prompt.uncleanShutdownSelfHosted": {
     "source": "92e2ea1962716ac2",
@@ -7069,8 +7067,8 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.report.deleteHostedBody": {
-    "source": "22e5fd6b0d3e5828",
-    "value": "4d6a0e7598210f4e",
+    "source": "91240ff7da28d97a",
+    "value": "0beb0e828bb8bb55",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -7159,8 +7157,8 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.report.sentBody": {
-    "source": "7b322565a9b33ba4",
-    "value": "ecc11d88d46c1cb5",
+    "source": "f1e35012dada6450",
+    "value": "dbb197d30e86b0c1",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -7519,14 +7517,14 @@
     "model": "claude-opus-5-5"
   },
   "diagnostics.turnOff.hostedMessage": {
-    "source": "1b86e02e728bce2c",
-    "value": "5fa6a90498b34a3f",
+    "source": "1fd6d8680f0b12ea",
+    "value": "74202ed09972105d",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
   "diagnostics.turnOff.hostedMessageTv": {
-    "source": "5db253019e6d84f9",
-    "value": "6dcd57b87321e767",
+    "source": "8b2061ccec00ad20",
+    "value": "5890cf682d42a3ef",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -15710,10 +15708,9 @@
     "model": "claude-opus-5-5"
   },
   "pairing.error.noServers": {
-    "source": "e62013737f628808",
-    "value": "5d1b981b0a7f178b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5fcdefb6803ac990",
+    "value": "38053ca929ac062d",
+    "by": "human"
   },
   "pairing.error.notAllowed": {
     "source": "9f2d11c429e717b6",
@@ -16457,10 +16454,9 @@
     "model": "claude-opus-5-5"
   },
   "picker.addServerDetail": {
-    "source": "a4bab9a16f4e772f",
-    "value": "1430287a914ec153",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "35ff32d4785ca32e",
+    "value": "fab14dc30c41fc75",
+    "by": "human"
   },
   "picker.changeAccount": {
     "source": "c2045a1acb5b33d6",
@@ -17285,10 +17281,9 @@
     "model": "claude-opus-5-5"
   },
   "player.error.recoveryUnsupported": {
-    "source": "231844d2a700da79",
-    "value": "303a3324acbe52b0",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "be1201ec868fe456",
+    "value": "658f3c625cc0284f",
+    "by": "human"
   },
   "player.error.replacementVersionUnavailable": {
     "source": "a87e777e7424d886",
@@ -17339,10 +17334,9 @@
     "model": "claude-opus-5-5"
   },
   "player.error.seekUnsupported": {
-    "source": "e29c774b2d6201e9",
-    "value": "e4b70d5ab11e9649",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "80db8b5d1bf8dbce",
+    "value": "71310d738f115b4a",
+    "by": "human"
   },
   "player.error.selectProfile": {
     "source": "0803fcfa1ac3c8d9",
@@ -17369,10 +17363,9 @@
     "model": "claude-opus-5-5"
   },
   "player.error.serverUpgradeMedia3": {
-    "source": "aee8174a31d98459",
-    "value": "9b5e03938ae4290d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a7d92d7f1e52e290",
+    "value": "9dfc3e6fd095c64b",
+    "by": "human"
   },
   "player.error.startDeadline": {
     "source": "64fa48d502d11dd8",
@@ -18929,10 +18922,9 @@
     "model": "claude-opus-5-5"
   },
   "player.seekInterval.serverUpgrade": {
-    "source": "4be4db495c59dcab",
-    "value": "371085378069f915",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "458f10d7687079a4",
+    "value": "6a4d5242a0ca9e99",
+    "by": "human"
   },
   "player.seekInterval.unreachable": {
     "source": "168a943d662c6be3",
@@ -21369,16 +21361,14 @@
     "model": "claude-opus-5-5"
   },
   "profiles.addChoice.serverDetail": {
-    "source": "fc6364bb07bc82e9",
-    "value": "6d0a86e8557d02a7",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "669491817c0f3c19",
+    "value": "3daa5f9e85577550",
+    "by": "human"
   },
   "profiles.addChoice.serverDetailTv": {
-    "source": "0c8b67ca7a81a347",
-    "value": "e0541e08e40bb21f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "902f2c441df087a9",
+    "value": "4ac6e5ea834f9639",
+    "by": "human"
   },
   "profiles.addChoice.title": {
     "source": "55ad6ee3923abd05",
@@ -21561,10 +21551,9 @@
     "model": "claude-opus-5-5"
   },
   "profiles.empty": {
-    "source": "f0a44bcc44a272d6",
-    "value": "00d9f77d0c94cfa9",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "339681040919c0fc",
+    "value": "94d38fec278d2657",
+    "by": "human"
   },
   "profiles.error.accountChanged": {
     "source": "907b8422e609228e",
@@ -21662,16 +21651,14 @@
     "model": "claude-opus-5-5"
   },
   "profiles.error.passwordChange": {
-    "source": "c6976b8ad2d5c8d0",
-    "value": "1ba6b424b7d0135b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "6f1177c25cadefa4",
+    "value": "5494bd69d00684d7",
+    "by": "human"
   },
   "profiles.error.passwordReset": {
-    "source": "71869db361e1b195",
-    "value": "522ccf949404ccfa",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ca4c39e7dbd46248",
+    "value": "e1487176aa1f4e49",
+    "by": "human"
   },
   "profiles.error.pinLength": {
     "source": "4fcb2db98399ba44",
@@ -24180,10 +24167,9 @@
     "model": "claude-opus-5-5"
   },
   "servers.manage.body": {
-    "source": "37e180e691d1664a",
-    "value": "b5d072b5991d5bc5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "094436cadd6acb36",
+    "value": "4d18f27828b1595f",
+    "by": "human"
   },
   "servers.manage.connectionsHeader": {
     "source": "fe59d8f87ddf0456",
@@ -24858,10 +24844,9 @@
     "by": "human"
   },
   "settings.blurb.diagnostics": {
-    "source": "e4b4c077b4e84210",
-    "value": "c6c47cf8af786a08",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9dae275c644ce727",
+    "value": "f012c5f4c96d7ef0",
+    "by": "human"
   },
   "settings.blurb.general": {
     "source": "f0e90c55d39ca7d0",
@@ -24888,16 +24873,14 @@
     "model": "claude-opus-5-5"
   },
   "settings.blurb.server": {
-    "source": "bae7e23a052739b7",
-    "value": "fb79989249b104da",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "99d6d84c8344c8ae",
+    "value": "e9440b4f64cf38a9",
+    "by": "human"
   },
   "settings.blurb.serverAppleTv": {
-    "source": "ddd11e0746c3be35",
-    "value": "498bbb585a7a79fc",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "bbb81b1372a533b4",
+    "value": "b00d1b9ef428785c",
+    "by": "human"
   },
   "settings.blurb.subtitles": {
     "source": "1d0d0d4cab51e6af",
@@ -24989,10 +24972,9 @@
     "model": "claude-opus-5-5"
   },
   "settings.cards.unsupported": {
-    "source": "e42c0a6a4994b6be",
-    "value": "c3c407798c51c277",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "602445ac58b7a6c8",
+    "value": "58493560dbc5aa5e",
+    "by": "human"
   },
   "settings.cards.useProfileDefault": {
     "source": "65696bf02372946e",
@@ -25397,8 +25379,8 @@
     "model": "claude-opus-5-5"
   },
   "settings.diagnostics.footer": {
-    "source": "8d01da7e9fad6aa2",
-    "value": "91b37c516d440dd5",
+    "source": "f9fb3e7e79c6fc2a",
+    "value": "0abf2c5927a889c3",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -25409,8 +25391,8 @@
     "model": "claude-opus-5-5"
   },
   "settings.diagnostics.reference": {
-    "source": "1135a302b464d5a9",
-    "value": "fe32aa691899082e",
+    "source": "607378d4bba5dfd4",
+    "value": "d284ded4866d1240",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -25612,10 +25594,9 @@
     "model": "claude-opus-5-5"
   },
   "settings.general.pairedProfile": {
-    "source": "4798133947f26921",
-    "value": "6b177c68e4e958c9",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "54c976e6a4c3c7ce",
+    "value": "29a63ad5fc18e19c",
+    "by": "human"
   },
   "settings.general.pairingSeparate": {
     "source": "5fa060485abd9e89",
@@ -26782,10 +26763,9 @@
     "model": "claude-opus-5-5"
   },
   "settings.profilePrefs.serverUpgrade": {
-    "source": "769b1b84acc03081",
-    "value": "edf8fb27b9680634",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "68da94aa6edf0a49",
+    "value": "6bdf5cd75ef5293e",
+    "by": "human"
   },
   "settings.profilePrefs.unreachable": {
     "source": "851b5633c1d955a5",
@@ -27567,40 +27547,34 @@
     "model": "claude-opus-5-5"
   },
   "settings.signIn.connectFooter.browser": {
-    "source": "d91b92adb62e6fe9",
-    "value": "5f891585e0dfd0a6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "cb0e13b41b7de7c3",
+    "value": "bf1c619587f2edbe",
+    "by": "human"
   },
   "settings.signIn.connectFooter.directory": {
-    "source": "62f3553e67a77306",
-    "value": "c3f80210ab5d5e56",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "dd286893ed43535d",
+    "value": "67df7ec1ab28edf6",
+    "by": "human"
   },
   "settings.signIn.connectFooter.network": {
-    "source": "a43bfc6d5b370ddc",
-    "value": "965429c473c2f906",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8cf2c7cf7060ae81",
+    "value": "12f02f59402c2b30",
+    "by": "human"
   },
   "settings.signIn.connectFooter.networkKeepsPassword": {
-    "source": "706818f554dd76f8",
-    "value": "997b9baa39986e17",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8def222fe2ac9d4e",
+    "value": "c80d7dcf04b2bdf7",
+    "by": "human"
   },
   "settings.signIn.connectFooter.networkOwner": {
-    "source": "35d53daf7660da2a",
-    "value": "2a70b103e7c14940",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9f9a3c9d0f6a5875",
+    "value": "2d3718120e035488",
+    "by": "human"
   },
   "settings.signIn.connectFooter.networkOwnerKeepsPassword": {
-    "source": "9ba5b276d147aada",
-    "value": "7a64678b4c7d662a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ea91c9a824f8abb1",
+    "value": "82b5230aa3f9bb44",
+    "by": "human"
   },
   "settings.signIn.connectNetworkDescriptionKeepsPassword": {
     "source": "85fb8a48b3a1a66d",
@@ -27765,16 +27739,14 @@
     "model": "claude-opus-5-5"
   },
   "settings.signIn.disconnectMessage": {
-    "source": "e5f9d52d6d68ff36",
-    "value": "9e7b6de78c711e2e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7695f887f6065b52",
+    "value": "b067ad4c241bed34",
+    "by": "human"
   },
   "settings.signIn.disconnectMessageAllowed": {
-    "source": "08d2db78638d75de",
-    "value": "fd4517ad7f3c3f1d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0d4ea3fd13cf063d",
+    "value": "924400cc863ccf67",
+    "by": "human"
   },
   "settings.signIn.disconnectTitleUnnamed": {
     "source": "e7bf2e39be69914b",
@@ -27813,10 +27785,9 @@
     "model": "claude-opus-5-5"
   },
   "settings.signIn.enterSiloPassword": {
-    "source": "d8b0db42a69061ce",
-    "value": "d67bbd7dc1653f09",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7d6db4626b4b74b6",
+    "value": "1860d77ce5504e11",
+    "by": "human"
   },
   "settings.signIn.fillAllFields": {
     "source": "daa794d556f2b07b",
@@ -27861,10 +27832,9 @@
     "model": "claude-opus-5-5"
   },
   "settings.signIn.noLocalPasswordAdministrator": {
-    "source": "7aa0e8bc98ef0936",
-    "value": "fe3010b85882627b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "89884e5fbe8b83c7",
+    "value": "fc00308b1adf27a6",
+    "by": "human"
   },
   "settings.signIn.noProviders": {
     "source": "3c9e918efd00b194",
@@ -27927,10 +27897,9 @@
     "model": "claude-opus-5-5"
   },
   "settings.signIn.siloPassword": {
-    "source": "92e13844024e4a45",
-    "value": "4de97b87935f4151",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a43dd2acdfecf1e6",
+    "value": "e568681a37f0d700",
+    "by": "human"
   },
   "settings.signIn.thisSignIn": {
     "source": "6edc89a77f379ca8",
@@ -27963,10 +27932,9 @@
     "model": "claude-opus-5-5"
   },
   "settings.signIn.wrongSiloPassword": {
-    "source": "e2f07b025eba8f15",
-    "value": "319902f7eb781718",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2003967a08f18464",
+    "value": "1c1c76ccc758a58c",
+    "by": "human"
   },
   "settings.signOut": {
     "source": "735d3d4009b1632a",
@@ -30272,10 +30240,9 @@
     "model": "claude-opus-5-5"
   },
   "setup.advanced.hint": {
-    "source": "77d5b37d5cc13ba9",
-    "value": "05a3ec3cefa95eec",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ee491eaed9110afd",
+    "value": "ff32a1dd6a68a172",
+    "by": "human"
   },
   "setup.advanced.show": {
     "source": "496859de5d7265db",
@@ -30284,10 +30251,9 @@
     "model": "claude-opus-5-5"
   },
   "setup.body": {
-    "source": "532c4bda8c96a4f4",
-    "value": "20e1f539b4010de5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "6a29318c6efbcdf6",
+    "value": "9c0737974fb664db",
+    "by": "human"
   },
   "setup.cleartext.body": {
     "source": "1bafbd35c1d106d5",
@@ -30392,10 +30358,9 @@
     "model": "claude-opus-5-5"
   },
   "setup.error.httpsOnly": {
-    "source": "cceb540cdce8e1d2",
-    "value": "d6d10d142ed2244e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "13f75299b5130958",
+    "value": "5b81b01ab3b255c7",
+    "by": "human"
   },
   "setup.error.invalidAddress": {
     "source": "a2242b0165636441",
@@ -30416,10 +30381,9 @@
     "model": "claude-opus-5-5"
   },
   "setup.error.unreachable": {
-    "source": "a9ff6a30f828367c",
-    "value": "f02b214ec58e6590",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8dea8f7cb22d8b24",
+    "value": "0d21ce217b387d46",
+    "by": "human"
   },
   "setup.error.unsupportedScheme": {
     "source": "901bc589d0f5cedf",
@@ -30595,10 +30559,9 @@
     "model": "claude-opus-5-5"
   },
   "setup.recovery.leadNotRecognized": {
-    "source": "3341623727d95b6d",
-    "value": "53c1c2f863be2159",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1dbb5c36dc5032a2",
+    "value": "8f3ffbf167bc3bdf",
+    "by": "human"
   },
   "setup.recovery.leadUpdate": {
     "source": "4a6ed51c4a6497aa",
@@ -30636,10 +30599,9 @@
     "by": "human"
   },
   "setup.recovery.stillNotRecognized": {
-    "source": "d63e8c9cb5e0e577",
-    "value": "ce607fa772de34de",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5c504614868ae1d9",
+    "value": "ca3145b85ee8e73c",
+    "by": "human"
   },
   "setup.recovery.stillServerUpdate": {
     "source": "7dcc4356badc1a82",
@@ -30718,10 +30680,9 @@
     "model": "claude-opus-5-5"
   },
   "setup.tv.headline": {
-    "source": "3aa4d366b3c389dd",
-    "value": "11c03712bcbd9fa2",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "3aefc01dd5efaf61",
+    "value": "979cdea9048b2de8",
+    "by": "human"
   },
   "shell.card.boxSet": {
     "source": "9ad8a2a8f0fecc4a",
@@ -31868,10 +31829,9 @@
     "model": "claude-opus-5-5"
   },
   "signIn.passwordChange.error.noSiloPassword": {
-    "source": "57d66ebb7e731c5e",
-    "value": "ad20b65cf6598fe5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "407047e5e23cde91",
+    "value": "31f28a98c457d580",
+    "by": "human"
   },
   "signIn.passwordChange.error.notChanged": {
     "source": "f605d80c08bd5ad7",
@@ -34041,10 +34001,9 @@
     "model": "claude-opus-5-5"
   },
   "tvSignIn.error.networkEmailInUse": {
-    "source": "7afb2faae5977adc",
-    "value": "bd59da000e69d592",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c4ec98ff2f5e76a7",
+    "value": "8bd72c541fc7dbb6",
+    "by": "human"
   },
   "tvSignIn.error.networkIdentityRequired": {
     "source": "9316e1f11484b389",
@@ -34325,10 +34284,9 @@
     "model": "claude-opus-5-5"
   },
   "tvSignIn.signup.body": {
-    "source": "e5a25fed2a1c7157",
-    "value": "f6298ab2cebd50e3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4d40dfc4742c5923",
+    "value": "e9ec0dc6e6742da2",
+    "by": "human"
   },
   "tvSignIn.signup.phoneCard": {
     "source": "648a8174106e7c1b",
@@ -34689,10 +34647,9 @@
     "by": "human"
   },
   "update.body": {
-    "source": "b732e85757a3b7b8",
-    "value": "e507ee49b7f3e142",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f72f8e44af31a09a",
+    "value": "629282e692a38437",
+    "by": "human"
   },
   "update.headline": {
     "source": "1e32d6797b26e787",
@@ -34713,10 +34670,9 @@
     "model": "claude-opus-5-5"
   },
   "update.originBody": {
-    "source": "50a472b25f492249",
-    "value": "70830187427099e0",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f6065791b75b107e",
+    "value": "8799fae48a356266",
+    "by": "human"
   },
   "update.serverRequired": {
     "source": "2bb6151c5073f87d",
@@ -35390,10 +35346,9 @@
     "model": "claude-opus-5-5"
   },
   "watchParty.error.otherServerSignIn": {
-    "source": "42cca5dbaf14671a",
-    "value": "ee5dc9b78c23ba00",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f7d03731a84b0123",
+    "value": "ac6a8c055274d533",
+    "by": "human"
   },
   "watchParty.error.partyChanged": {
     "source": "d3c8f0c4b6d1b8fc",
@@ -35876,10 +35831,9 @@
     "model": "claude-opus-5-5"
   },
   "watchParty.invite.body": {
-    "source": "9af4d945c520bfc2",
-    "value": "801272ff38d3ac58",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "fcce35247bdd3673",
+    "value": "b59f11c6af70d34a",
+    "by": "human"
   },
   "watchParty.invite.copied": {
     "source": "2cc3aa325f6e9071",
@@ -37684,10 +37638,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.access.policy.baseline.intro": {
-    "source": "3072cd4ddaed19f8",
-    "value": "90fee1e288134210",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "65adfc79ed73da64",
+    "value": "9512459c0b786c86",
+    "by": "human"
   },
   "web.admin.access.policy.baseline.loadFailed": {
     "source": "0c9c9e1c955fd48f",
@@ -38140,10 +38093,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.access.policy.editor.disabledNote": {
-    "source": "a022c83d744db94f",
-    "value": "b109ac3cce3f97c8",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d9aecf360ada0408",
+    "value": "983d5fc3e737f23f",
+    "by": "human"
   },
   "web.admin.access.policy.editor.editsNotSaved": {
     "source": "25ea0eb86801559c",
@@ -38578,10 +38530,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.access.policy.pipeline.baseline.title": {
-    "source": "8eea50edae3f1e6f",
-    "value": "a6a6521030f28be6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "cea9d06dc8c16f89",
+    "value": "fcf486a80cbb1e6a",
+    "by": "human"
   },
   "web.admin.access.policy.pipeline.log.detail": {
     "source": "12efa87840d124b0",
@@ -38770,10 +38721,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.access.policy.subtitle": {
-    "source": "079876ccbc1c4395",
-    "value": "4f5b4df4734b8811",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "30b956509d23876a",
+    "value": "c25319a6342a4748",
+    "by": "human"
   },
   "web.admin.access.policy.tab.baseline": {
     "source": "b41898ddef1f39f0",
@@ -40720,10 +40670,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.activity.reason.noLibraryMatch": {
-    "source": "02893d0f732eb9f3",
-    "value": "06e49fd27d95b013",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "3414e724f0427281",
+    "value": "b05d6fe9eb3abb27",
+    "by": "human"
   },
   "web.admin.autoscan.activity.reason.pathAmbiguous": {
     "source": "a572bf5e86644dcb",
@@ -40744,10 +40693,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.activity.reason.pathNotInspectable": {
-    "source": "cae220843fff80fb",
-    "value": "bd1133b4a39ebda0",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "620dce8bd33b5b52",
+    "value": "094c34ee6b2db40d",
+    "by": "human"
   },
   "web.admin.autoscan.activity.reason.pathOutsideLibrary": {
     "source": "238b17287e14d2d1",
@@ -40756,10 +40704,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.activity.reason.pathPermissionDenied": {
-    "source": "74c98d9926f8d52c",
-    "value": "bf9bde2ed5efd754",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "3890d7b6c755c0f0",
+    "value": "07497f2dd0a535d5",
+    "by": "human"
   },
   "web.admin.autoscan.activity.reason.pathRequired": {
     "source": "fc38ed2ef7e3d6f3",
@@ -41284,10 +41231,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.connections.picker.reuseHelp": {
-    "source": "ec3c47ab70907235",
-    "value": "52dd8e0f02aaa700",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4aa988b2f9a28d90",
+    "value": "9a1f3b1a8603424b",
+    "by": "human"
   },
   "web.admin.autoscan.connections.picker.reuseOption": {
     "source": "9fb42abb8aa694ee",
@@ -41332,10 +41278,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.page.subtitle": {
-    "source": "8c9903cde5a561e0",
-    "value": "220a2137fc2419a9",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c88626f4410c8ef8",
+    "value": "99047e319bf8eb41",
+    "by": "human"
   },
   "web.admin.autoscan.page.switchLabel": {
     "source": "f64430d96825a4e9",
@@ -41368,10 +41313,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.pathMapping.poll.description": {
-    "source": "aac9f1ff6113b0b5",
-    "value": "b6c82bcca7d6c187",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "841504b1a5381bf3",
+    "value": "f14463bc32eddb95",
+    "by": "human"
   },
   "web.admin.autoscan.pathMapping.poll.empty": {
     "source": "0c6e6e6fee0a289b",
@@ -41404,16 +41348,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.pathMapping.toLabel": {
-    "source": "6dcab320a4803530",
-    "value": "4d0c3c0c72199158",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "78f34b67c2b7bfb6",
+    "value": "9fc71b999f9c0d79",
+    "by": "human"
   },
   "web.admin.autoscan.pathMapping.webhook.description": {
-    "source": "09a538593a0d528c",
-    "value": "babe3d2cd479d1c1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "da944c75392167ca",
+    "value": "6d344146928fc4d8",
+    "by": "human"
   },
   "web.admin.autoscan.pathMapping.webhook.empty": {
     "source": "8b2c2fcfc76472c0",
@@ -41506,10 +41448,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.rewrites.unmatched": {
-    "source": "05b7469d3a5a7ebf",
-    "value": "81e11d4cb5746f73",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "84243c5b21eeb90a",
+    "value": "92de7e384ca1dc08",
+    "by": "human"
   },
   "web.admin.autoscan.rewrites.weak": {
     "source": "839834273e13ebc7",
@@ -41518,10 +41459,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.sourceDialog.addDescription": {
-    "source": "99a84982321a36a0",
-    "value": "5088a0c3ef0cf041",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "99ee160454976677",
+    "value": "6b2254c7f008483f",
+    "by": "human"
   },
   "web.admin.autoscan.sourceDialog.addSource": {
     "source": "c101f352381496d7",
@@ -41566,16 +41506,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.sourceDialog.delivery.pollDescription": {
-    "source": "9e1afe5a3cb7d6fd",
-    "value": "e423b46386e79a07",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "81297ba347bc3ef7",
+    "value": "626bd3550cb8e25d",
+    "by": "human"
   },
   "web.admin.autoscan.sourceDialog.delivery.pollTitle": {
-    "source": "a44fbbbe589a39f7",
-    "value": "ed83b36f50eea697",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "696f1241e266ac4f",
+    "value": "477572d9e662ed0d",
+    "by": "human"
   },
   "web.admin.autoscan.sourceDialog.delivery.webhookDescription": {
     "source": "ca443b30811c96ec",
@@ -41584,16 +41522,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.sourceDialog.delivery.webhookTitle": {
-    "source": "8920da3377d67065",
-    "value": "710c4f48a869d96b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "046137e691b68ad7",
+    "value": "630ea03c8954d520",
+    "by": "human"
   },
   "web.admin.autoscan.sourceDialog.deliveryLabel": {
-    "source": "fd83cc8b05c0f69d",
-    "value": "8aa235ba0f10e37d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5b206c439dd4f919",
+    "value": "f351d7b63e5421a2",
+    "by": "human"
   },
   "web.admin.autoscan.sourceDialog.editTitle": {
     "source": "714d5541c6f94c13",
@@ -41674,10 +41610,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.sourceDialog.pluginLabel": {
-    "source": "d98b6807399497ac",
-    "value": "000b44d677bc840d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "af44400ee8c13864",
+    "value": "983371c1ac713cf5",
+    "by": "human"
   },
   "web.admin.autoscan.sourceDialog.problem.chooseServer": {
     "source": "c12976962695568b",
@@ -42298,10 +42233,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.webhook.instructions.otherTriggers": {
-    "source": "08c1f01920a11b74",
-    "value": "17833d6f36a2e0e6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ab7ee7a3138c3f15",
+    "value": "010df0e3267d0013",
+    "by": "human"
   },
   "web.admin.autoscan.webhook.instructions.pasteURL": {
     "source": "922d80e51a4999a0",
@@ -42316,10 +42250,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.webhook.instructions.testDelivery": {
-    "source": "0bdcd287ac241a35",
-    "value": "e271e9dbe79af266",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a30c2feac5712db4",
+    "value": "7c94b7ca4a5fb56b",
+    "by": "human"
   },
   "web.admin.autoscan.webhook.instructions.triggersStep": {
     "source": "bcd3cdc6494ee154",
@@ -42370,22 +42303,19 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.webhook.trigger.anyFileDelete": {
-    "source": "a61d71f0f2f3f97f",
-    "value": "58af4c1d5721bd20",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "bc39098c61592141",
+    "value": "8e0ffda4a5765ed4",
+    "by": "human"
   },
   "web.admin.autoscan.webhook.trigger.anyTitleDelete": {
-    "source": "484fa150ed7ac5c8",
-    "value": "71cba7853014c5ae",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "455c4297a91b037e",
+    "value": "952173d986adb8ce",
+    "by": "human"
   },
   "web.admin.autoscan.webhook.trigger.episodeFileDelete": {
-    "source": "22ecd00cef7eb66c",
-    "value": "f783ef16307da358",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "bc229861f35cb9cb",
+    "value": "a33282b5972c2757",
+    "by": "human"
   },
   "web.admin.autoscan.webhook.trigger.fileImport": {
     "source": "d892269f4ef6062d",
@@ -42400,28 +42330,24 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.autoscan.webhook.trigger.movieDelete": {
-    "source": "30757739ea170250",
-    "value": "215fec782b69860c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ef0734420e7e3c75",
+    "value": "313b689c9fb939c6",
+    "by": "human"
   },
   "web.admin.autoscan.webhook.trigger.movieFileDelete": {
-    "source": "dd1aa494c08dc75d",
-    "value": "501e250f2cc21259",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0b3699a6d0c04ea7",
+    "value": "6282718864a3af11",
+    "by": "human"
   },
   "web.admin.autoscan.webhook.trigger.rename": {
-    "source": "3afad33086f7d441",
-    "value": "a475f9229cfe879e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f26fe225b8d4a0ba",
+    "value": "0ce802c264039a89",
+    "by": "human"
   },
   "web.admin.autoscan.webhook.trigger.seriesDelete": {
-    "source": "569167792c27d540",
-    "value": "b89ed2aef5c82b6a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d6a635b3f3900358",
+    "value": "75faaaa8321be976",
+    "by": "human"
   },
   "web.admin.autoscan.webhook.triggerHint.listAnd": {
     "source": "ec2f7ebf7573e8ce",
@@ -42532,10 +42458,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.backups.command.groupDescription": {
-    "source": "cc464a38bcd4a387",
-    "value": "c882ca00da6cc42e",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "a348eb88e87b9e8e",
+    "value": "d54d553f6db693e7",
+    "by": "human"
   },
   "web.admin.backups.command.hintBucket": {
     "source": "cb36057546d6950f",
@@ -42592,10 +42517,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.content.introDescription": {
-    "source": "206d5cd426602ca8",
-    "value": "9ee6b28e4b615321",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "44e6765fcfbdb553",
+    "value": "253a3bbc6968e076",
+    "by": "human"
   },
   "web.admin.backups.content.subtitles": {
     "source": "390289dc61e4cf51",
@@ -42784,10 +42708,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.error.noAnswer": {
-    "source": "45da35fd7233b251",
-    "value": "d38e512df8e5cff1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9517bddfba1067cd",
+    "value": "090426cdae4dc16e",
+    "by": "human"
   },
   "web.admin.backups.error.notFound": {
     "source": "dd3f7710704d443f",
@@ -42796,10 +42719,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.header.subtitle": {
-    "source": "77cefc76318b4421",
-    "value": "edf1e8524c1070f7",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5553ec84d1450f86",
+    "value": "97e2224a32cd0b2d",
+    "by": "human"
   },
   "web.admin.backups.header.title": {
     "source": "f7729852fc69e52a",
@@ -42862,10 +42784,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.key.explanation": {
-    "source": "638ef18d5fe00130",
-    "value": "67e619e7422ebc0f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "fd6dbe61b00544f2",
+    "value": "87f79b191372bc3b",
+    "by": "human"
   },
   "web.admin.backups.key.heading": {
     "source": "142964810acaedb8",
@@ -42988,10 +42909,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.location.bucketDescription": {
-    "source": "900b1de943274346",
-    "value": "cdf2e384cd412c85",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "7b0424460a9b6359",
+    "value": "1cd1bee69be7e0a1",
+    "by": "human"
   },
   "web.admin.backups.location.change": {
     "source": "5d712ba8c2d59f6f",
@@ -43006,10 +42926,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.location.localDescription": {
-    "source": "08e098886a070d8c",
-    "value": "c7deae5740b57976",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c934c56a2339d984",
+    "value": "76a876979603f4d3",
+    "by": "human"
   },
   "web.admin.backups.location.noneDescription": {
     "source": "2752f9f632b212d5",
@@ -43504,10 +43423,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.choose.recoveryPoint": {
-    "source": "a83b5017e4e0ae62",
-    "value": "4f35d227aadab741",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "b3f926cf152feeb1",
+    "value": "f2da66a8b1c9576a",
+    "by": "human"
   },
   "web.admin.backups.restore.choose.review": {
     "source": "af44d7b924cfc5d7",
@@ -43534,10 +43452,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.choose.summaryHeading": {
-    "source": "f9922a42c6ba76f4",
-    "value": "15d2cee174c32c23",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5a77034ad2dbda7d",
+    "value": "25418dfeb2e779c2",
+    "by": "human"
   },
   "web.admin.backups.restore.counts.blockedLong": {
     "source": "11fbddcfbc379be6",
@@ -43666,10 +43583,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.heading.withVersion": {
-    "source": "250a30753fab197e",
-    "value": "0bc72c7e0b440b6d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "41e840e07f28cbb5",
+    "value": "3407be22f5bfac46",
+    "by": "human"
   },
   "web.admin.backups.restore.itemName.account": {
     "source": "dbc01ca482a5424f",
@@ -44110,22 +44026,19 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.reason.ambiguousAccount": {
-    "source": "805b9347a0867f47",
-    "value": "a5f5f6a2eedb3cfc",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8513beaa6009f41a",
+    "value": "f35086ca54549fbf",
+    "by": "human"
   },
   "web.admin.backups.restore.reason.ambiguousName": {
-    "source": "436eace372a7e970",
-    "value": "3e56f2ff5441e18e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0ab2588fe5f395ee",
+    "value": "b3d81f67500ce1b4",
+    "by": "human"
   },
   "web.admin.backups.restore.reason.ambiguousProfile": {
-    "source": "67f33e07a660ec45",
-    "value": "fbded755dd2aef8c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ac809732b24c0a8b",
+    "value": "acdf121ac243c49c",
+    "by": "human"
   },
   "web.admin.backups.restore.reason.changedSincePreview": {
     "source": "7f549e2edb850101",
@@ -44332,10 +44245,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.reportError.beforeRestoreBackupFailed": {
-    "source": "736e3c2f4ab1828a",
-    "value": "64c795321d988efe",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "cbfe289a45b28159",
+    "value": "dea487e34ef8918d",
+    "by": "human"
   },
   "web.admin.backups.restore.reportError.busy": {
     "source": "c6f20d64aa03b375",
@@ -44368,10 +44280,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.review.duration": {
-    "source": "f43822d315bf5b1e",
-    "value": "33dab16473c39396",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "3b5814e0323db564",
+    "value": "580d1cd24de26d83",
+    "by": "human"
   },
   "web.admin.backups.restore.review.leftOut": {
     "source": "6c7b76a75de1ae19",
@@ -44392,10 +44303,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.review.refused": {
-    "source": "87f42ba1ddceedd9",
-    "value": "5fcd23b1df48ee59",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "03c507d81f48d5f0",
+    "value": "9806190adc3a109b",
+    "by": "human"
   },
   "web.admin.backups.restore.review.reloadPreview": {
     "source": "b08c251acb14e961",
@@ -44416,10 +44326,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.review.unauthenticated": {
-    "source": "a674657e5ad4af9d",
-    "value": "0b1e124c38dec1d2",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5309b5e34d85cedf",
+    "value": "615f569a52c4d715",
+    "by": "human"
   },
   "web.admin.backups.restore.row.collectionAdds": {
     "source": "6f68745f5ea5c137",
@@ -44656,10 +44565,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.run.backsUpFirst": {
-    "source": "8d13c966e16593b3",
-    "value": "4cc07930862c37d0",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5d7085b628cebc37",
+    "value": "82cda8b5b92054a1",
+    "by": "human"
   },
   "web.admin.backups.restore.run.canceled": {
     "source": "e647feb3834bd115",
@@ -44782,10 +44690,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.run.stopDescription": {
-    "source": "f38cee0286a873c0",
-    "value": "06ffb57efbcedf65",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c163b1fc087a4c5a",
+    "value": "27cb394907da35ea",
+    "by": "human"
   },
   "web.admin.backups.restore.run.stopTitle": {
     "source": "cde320edf2e8b0a9",
@@ -45004,10 +44911,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.restore.unverifiedBody": {
-    "source": "9cfc7e0445c9dbb0",
-    "value": "2fb51f812b9b016e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a19c13df06087c1d",
+    "value": "44d023a3e3b2c2f1",
+    "by": "human"
   },
   "web.admin.backups.restore.unverifiedTitle": {
     "source": "da1c1826dc53dcc7",
@@ -45148,10 +45054,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.retention.keeps": {
-    "source": "8257c5753ca41757",
-    "value": "5156b5e8e42e1982",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2dbe7e63cb67304a",
+    "value": "3f3a998a50e6f6ac",
+    "by": "human"
   },
   "web.admin.backups.retention.manyDeleted": {
     "source": "22fdc3f32764e1de",
@@ -45376,10 +45281,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.settings.loadFailed": {
-    "source": "62fdd88affbf5fe0",
-    "value": "0eb8dc5e8b6d85f3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "395528f6e9ca162c",
+    "value": "a4f14ff3cb6c6385",
+    "by": "human"
   },
   "web.admin.backups.settings.loading": {
     "source": "d1a08cba3c77f51e",
@@ -45532,10 +45436,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.table.siloVersion": {
-    "source": "46efcb74b76b918b",
-    "value": "98eac1c585ef8913",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ae04ba6299994374",
+    "value": "66cda3a200be38a6",
+    "by": "human"
   },
   "web.admin.backups.table.size": {
     "source": "63bc6c71a5c8b8fc",
@@ -45652,10 +45555,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.upload.description": {
-    "source": "a3cd9887e9276c18",
-    "value": "6af982aaeb59d0b6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "57092022849a4620",
+    "value": "9681d76b39cd3e2c",
+    "by": "human"
   },
   "web.admin.backups.upload.drop": {
     "source": "9cf19624ab04b138",
@@ -45742,10 +45644,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.upload.noAnswer": {
-    "source": "af1e2ff49becf78f",
-    "value": "adc883aa6af2db3e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "68e363af9bd5246d",
+    "value": "a514f202957af197",
+    "by": "human"
   },
   "web.admin.backups.upload.noAnswerShort": {
     "source": "43cf755a53eb777f",
@@ -45766,10 +45667,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.upload.openedFromWithVersion": {
-    "source": "8547a4e282630567",
-    "value": "ca37b146adf1570a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2380221c8239505e",
+    "value": "a2eb3b66f559a47c",
+    "by": "human"
   },
   "web.admin.backups.upload.progress": {
     "source": "cc8befed5a35c76a",
@@ -45814,16 +45714,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.upload.rejected.newerSiloTitle": {
-    "source": "16d8ae17dd8292c1",
-    "value": "2b0c954d6420934b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d5195c5022139f46",
+    "value": "48b8188be5a78e68",
+    "by": "human"
   },
   "web.admin.backups.upload.rejected.notRestoreSetBody": {
-    "source": "d75ba656046e2f7c",
-    "value": "f7c66aeb5d5ffa5b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a7834fa0b9ddcd71",
+    "value": "5a4a9671c37c36a9",
+    "by": "human"
   },
   "web.admin.backups.upload.rejected.notRestoreSetTitle": {
     "source": "7489248d5b0e71e6",
@@ -45934,10 +45832,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.backups.uploads.siloVersion": {
-    "source": "dc4d789286668bb0",
-    "value": "6a9ef73c2146fcef",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5b7fd14aa2eb1ff3",
+    "value": "9af3f79c982cb908",
+    "by": "human"
   },
   "web.admin.backups.uploads.unfinished": {
     "source": "a5e111409635967d",
@@ -46372,10 +46269,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.catalogMaintenance.import.exportJobHelp": {
-    "source": "54b12e70725672e5",
-    "value": "e732f9a624b705da",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "942fc0ca3ae1dea0",
+    "value": "02b6f7a020a37e32",
+    "by": "human"
   },
   "web.admin.catalogMaintenance.import.filePathHelp": {
     "source": "f5fbaedff83e2362",
@@ -46420,10 +46316,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.catalogMaintenance.import.remoteUrlHelp": {
-    "source": "79e52191ab9b4ed9",
-    "value": "2546ecd81f74c0d6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "192a6c73df3d9b61",
+    "value": "cf07442636265727",
+    "by": "human"
   },
   "web.admin.catalogMaintenance.import.remoteUrlLabel": {
     "source": "e90ab46714663521",
@@ -47176,10 +47071,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.adminUserSignIn.link.description": {
-    "source": "74016a34143e47ca",
-    "value": "a77d0212705b2b77",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "004e4c2713851b51",
+    "value": "ce01ec1259dcf89f",
+    "by": "human"
   },
   "web.admin.common.adminUserSignIn.link.email": {
     "source": "c744e25ca902dfca",
@@ -47236,10 +47130,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.adminUserSignIn.link.subjectHint": {
-    "source": "0618bd6f0fb53b86",
-    "value": "c90db039b1431e16",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1717438e6037c2d0",
+    "value": "c0399aa256f90203",
+    "by": "human"
   },
   "web.admin.common.adminUserSignIn.link.subjectPlaceholder": {
     "source": "6b627fd2364c11c7",
@@ -47266,16 +47159,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.adminUserSignIn.password.off": {
-    "source": "e272bcfb631c969d",
-    "value": "c738e9ca35ca1d1c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ab401ebce18ed7bb",
+    "value": "bf8ef0b5b428b4a4",
+    "by": "human"
   },
   "web.admin.common.adminUserSignIn.password.on": {
-    "source": "ec5105546036a5a1",
-    "value": "cafb976a22fb6170",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a9fae5079fd5989e",
+    "value": "8a47add81a94e3d0",
+    "by": "human"
   },
   "web.admin.common.adminUserSignIn.password.set": {
     "source": "8d33c628c957d476",
@@ -47302,10 +47193,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.adminUserSignIn.password.waitsForServer": {
-    "source": "e5c301293882f784",
-    "value": "fb32cdad98705b8f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7d2e39565340b4d3",
+    "value": "72e5b488e3c852a1",
+    "by": "human"
   },
   "web.admin.common.adminUserSignIn.provider.notEnabled": {
     "source": "d0adbc54eb41bef2",
@@ -47326,10 +47216,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.adminUserSignIn.unlinkConfirm.text": {
-    "source": "fed8287056355ccf",
-    "value": "8a8edb0022eda702",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c733a28a5fdd6e4d",
+    "value": "21623f7f8e4d1658",
+    "by": "human"
   },
   "web.admin.common.adminUserSignIn.unlinkConfirm.title": {
     "source": "bca0eecf25397ba3",
@@ -47596,10 +47485,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.connectionCheck.result.embeddingLockOutOfRange": {
-    "source": "6cea13f0c429a716",
-    "value": "ba7d08516819444c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "fc378fdec301f223",
+    "value": "2e9197ebb121220a",
+    "by": "human"
   },
   "web.admin.common.connectionCheck.result.embeddingLockUnreadable": {
     "source": "e00684baf4eb35b8",
@@ -47626,10 +47514,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.connectionCheck.result.embeddingTooManyDimensions": {
-    "source": "e6c18d54ade15775",
-    "value": "b9a874cfb9736363",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e4b2f42d50e7b13d",
+    "value": "0a2790e19c8b7c39",
+    "by": "human"
   },
   "web.admin.common.connectionCheck.result.failed": {
     "source": "38ba0f01df3192e7",
@@ -47686,10 +47573,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.connectionCheck.result.speechNoTimestamps": {
-    "source": "a209242eecbc744b",
-    "value": "c6d8976d8ecc1e72",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "bd04906237978bd3",
+    "value": "ae04eedfe206d8aa",
+    "by": "human"
   },
   "web.admin.common.connectionCheck.result.speechNotFound": {
     "source": "9a81adae55268b1e",
@@ -47806,16 +47692,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.connectionCheck.result.textAIUnreachable": {
-    "source": "67948ef2066f4e35",
-    "value": "658a4c4777e81f51",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ce2244a708b40b4d",
+    "value": "b6a7af2e8be5ff2a",
+    "by": "human"
   },
   "web.admin.common.connectionCheck.result.textAIUnusableResponse": {
-    "source": "bced84cf73b6d304",
-    "value": "325d9ffeb92f25e6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "6e8ea59e0c6d0a4b",
+    "value": "4ec0895a388219df",
+    "by": "human"
   },
   "web.admin.common.deviceConnections.bufferingAction.accepted": {
     "source": "9b80424c14290cba",
@@ -48634,10 +48518,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.libraryEditor.boxSets.lookupNote": {
-    "source": "8837d0008d8d0fd6",
-    "value": "878373770e638464",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "61548bf3d6b0526d",
+    "value": "b9b727b28a6a7b9c",
+    "by": "human"
   },
   "web.admin.common.libraryEditor.boxSets.minMovies": {
     "source": "7d3aadb63375dd93",
@@ -49282,10 +49165,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.libraryEditor.section.foldersDescription": {
-    "source": "e0fba454d8a8d388",
-    "value": "f050a22299b3154e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "83645b3c4e99dbb7",
+    "value": "a52e9314fd3c65a8",
+    "by": "human"
   },
   "web.admin.common.libraryEditor.section.general": {
     "source": "348ea2f385b1d244",
@@ -50080,10 +49962,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.restartServer.confirmDescription": {
-    "source": "ee5fdc7d58c92176",
-    "value": "49499e07856e3c6a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9a56d23b1a575aad",
+    "value": "b31bd64c01e92019",
+    "by": "human"
   },
   "web.admin.common.restartServer.confirmTitle": {
     "source": "d13da625bdb60d1c",
@@ -50098,10 +49979,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.common.restartServer.shuttingDown": {
-    "source": "26383d6f5f9c9399",
-    "value": "cafa823c494e74fa",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7c9117d661f41597",
+    "value": "6a66ecc8710c9b35",
+    "by": "human"
   },
   "web.admin.common.scans.entireLibrary": {
     "source": "a3c89b911c518afa",
@@ -53734,10 +53614,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.dashboard.widgets.serverResources.siloProcess": {
-    "source": "1d9faca7ca49ab54",
-    "value": "3fcf8b93155abe6e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "585d6890ca58dc80",
+    "value": "ada22dfade0b8daa",
+    "by": "human"
   },
   "web.admin.dashboard.widgets.serverResources.title": {
     "source": "a0431e4633c179dd",
@@ -55558,16 +55437,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.downloads.deviceCopies.revokeDialog.description": {
-    "source": "8767f9d090b2155e",
-    "value": "46a7996717306ec9",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "71427daadb71c8a5",
+    "value": "d56867323dd97d44",
+    "by": "human"
   },
   "web.admin.downloads.deviceCopies.revokeDialog.descriptionProfile": {
-    "source": "12916426528e3429",
-    "value": "163d941d0cb6e183",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "02e724e25add773d",
+    "value": "a174855a6c1c838a",
+    "by": "human"
   },
   "web.admin.downloads.deviceCopies.revokeDialog.deviceFallback": {
     "source": "b264740683c4007c",
@@ -56008,10 +55885,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.downloads.location.budgetHelp": {
-    "source": "1a5c69fb740bd6a8",
-    "value": "785de01b4910ddad",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9f5b7c25ab498082",
+    "value": "a3e613ce9b8dc962",
+    "by": "human"
   },
   "web.admin.downloads.location.budgetInput": {
     "source": "95f4aac279aec747",
@@ -57358,10 +57234,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.downloads.preparedFiles.dialog.inUseNote": {
-    "source": "3dbfa0f056a716f7",
-    "value": "2eec85ff9cf097a9",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "6d2035633823b1c8",
+    "value": "1db25ec42f201248",
+    "by": "human"
   },
   "web.admin.downloads.preparedFiles.dialog.includeInUse": {
     "source": "4aafe8aa3974fb76",
@@ -57844,10 +57719,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.downloads.presentation.warning.untracked.body": {
-    "source": "2922279a61c69d32",
-    "value": "a051ebdc9cbc328d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e2df22546be421c3",
+    "value": "54bd4f14f508ea2b",
+    "by": "human"
   },
   "web.admin.downloads.presentation.warning.untracked.title": {
     "source": "17463de9d5378c82",
@@ -57940,28 +57814,24 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.downloads.storage.card.recordsDrift": {
-    "source": "5d1376e08af2f339",
-    "value": "445245099b9e2692",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d50d5861fb1657c4",
+    "value": "749193f5953f4399",
+    "by": "human"
   },
   "web.admin.downloads.storage.card.recordsMatch": {
-    "source": "92e2587081635c7e",
-    "value": "0f507c0c98430d65",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5fb65a6369bf02b6",
+    "value": "6c0cc4328ccecf98",
+    "by": "human"
   },
   "web.admin.downloads.storage.card.recordsMatchMeasured": {
-    "source": "34b9151d9496257e",
-    "value": "6470018215d58575",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "fde5156dabbe0604",
+    "value": "53c82a15caeffc21",
+    "by": "human"
   },
   "web.admin.downloads.storage.card.recordsUntracked": {
-    "source": "79e82c64c2287a01",
-    "value": "9a90e9797c100406",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2377c4a6103993e5",
+    "value": "1e58b0047633b9e3",
+    "by": "human"
   },
   "web.admin.downloads.storage.card.sharesScratch": {
     "source": "a1fccbdf8d3752d1",
@@ -58126,10 +57996,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.downloads.storage.stats.untrackedDetail": {
-    "source": "6a60c4729fb13eca",
-    "value": "9e9c05724d44eb11",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "efe381e12423d0de",
+    "value": "8ea9fba747e9682c",
+    "by": "human"
   },
   "web.admin.downloads.storage.status.disabled": {
     "source": "67e387b8bbca2611",
@@ -58156,10 +58025,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.downloads.storage.untracked.confirmDescription": {
-    "source": "4996c6ebc702f230",
-    "value": "c4b17312c10f72ab",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "620c7babae17d17a",
+    "value": "a972ccc4ae92d55c",
+    "by": "human"
   },
   "web.admin.downloads.storage.untracked.confirmTitle": {
     "source": "4e95506dff115ca4",
@@ -59398,10 +59266,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.historyImport.discover.mapPrompt": {
-    "source": "70d36de4c46a6707",
-    "value": "f55df8fd49b2f700",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "df1b76d35e75eaf2",
+    "value": "8fe0b97ca7037f6e",
+    "by": "human"
   },
   "web.admin.historyImport.discover.noMatches": {
     "source": "c27fe516b44946a9",
@@ -59452,10 +59319,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.historyImport.discover.siloUser": {
-    "source": "eceeca62b2769522",
-    "value": "a7bc603162c74390",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ece3018c2161c37f",
+    "value": "e2faab478ccda75b",
+    "by": "human"
   },
   "web.admin.historyImport.discover.start": {
     "source": "04049bda7934f927",
@@ -59536,10 +59402,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.historyImport.mappings.column.siloUser": {
-    "source": "69e76d9e6db93ef5",
-    "value": "a7bc603162c74390",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8b16c689dbca74a8",
+    "value": "e2faab478ccda75b",
+    "by": "human"
   },
   "web.admin.historyImport.mappings.column.sourceUser": {
     "source": "1b13e67e5fb2cbe6",
@@ -59668,10 +59533,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.historyImport.page.subtitle": {
-    "source": "4d70cb2d959ef16a",
-    "value": "f77ab5187355ac86",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2d86eb789b1fa06c",
+    "value": "ff040ae8cad55e38",
+    "by": "human"
   },
   "web.admin.historyImport.page.title": {
     "source": "b2db3b576532c28d",
@@ -59686,10 +59550,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.historyImport.plexLimits.intro": {
-    "source": "c64c0005648402b8",
-    "value": "6a36012661770800",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4d954d2308c214ec",
+    "value": "53ee0fe0d7391522",
+    "by": "human"
   },
   "web.admin.historyImport.plexLimits.markedWatched": {
     "source": "ab656930b3fb1584",
@@ -60274,10 +60137,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.historyImport.tokenDialog.apiKeyIntro": {
-    "source": "46ebe962babb2532",
-    "value": "e210c371415b4d9a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "96d7acd844b9e520",
+    "value": "e0692da7e32bdd57",
+    "by": "human"
   },
   "web.admin.historyImport.tokenDialog.email": {
     "source": "bdad6298a26b74a4",
@@ -60418,10 +60280,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.homeRows.more.restoreHelp": {
-    "source": "554331408645097b",
-    "value": "b7a8eeb45f895d60",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "af9e7e462707e33f",
+    "value": "a2ebf3165b8eafdf",
+    "by": "human"
   },
   "web.admin.homeRows.more.select": {
     "source": "00d6eb5b253fa8e3",
@@ -60520,10 +60381,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.homeRows.restore.pageUnknown": {
-    "source": "c45f42b08def7ce1",
-    "value": "941e93de5bb7ff2a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f1d4ee99f0cd13c6",
+    "value": "be3df33c7956d477",
+    "by": "human"
   },
   "web.admin.homeRows.row.cantCopyToLibraries": {
     "source": "9e40db99a72f67a6",
@@ -61342,22 +61202,19 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.insights.devices.protocol.silo": {
-    "source": "9eb78d06be5b4f0b",
-    "value": "4fe38100ca2d5d22",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f0981473c7095cf0",
+    "value": "d2765731a4e0cb54",
+    "by": "human"
   },
   "web.admin.insights.devices.protocol.subtitle": {
-    "source": "458e434fe061bdbb",
-    "value": "fedea8471367efd1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a5e5144bd973e494",
+    "value": "17c41f2085a4cc56",
+    "by": "human"
   },
   "web.admin.insights.devices.protocol.title": {
-    "source": "a3a64a76ae16d487",
-    "value": "d7a89093570cfa65",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c306acf6fac5d780",
+    "value": "0e5ce9560803672a",
+    "by": "human"
   },
   "web.admin.insights.devices.protocol.total": {
     "source": "1b6853a0427821c2",
@@ -63292,10 +63149,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.libraries.toast.ignoredDescription": {
-    "source": "cfbed6fb6ce20c71",
-    "value": "0c746cc76e338303",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "b0c190cbc5474787",
+    "value": "03e8f7eb613b72f8",
+    "by": "human"
   },
   "web.admin.libraries.toast.importFailed": {
     "source": "991b8139d70f08d5",
@@ -63436,10 +63292,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.libraries.toast.restoredDescription": {
-    "source": "8132763a51ec08df",
-    "value": "dec843d49fbf939f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "34df8da3e70749ef",
+    "value": "018ef7b60667211e",
+    "by": "human"
   },
   "web.admin.libraries.toast.rootOverrideRemoveFailed": {
     "source": "5cf7adcb692ef124",
@@ -63538,10 +63393,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.libraries.unmatched.ignoreTitle": {
-    "source": "291693f321335738",
-    "value": "402c391bac31525b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "b72dc05bd968406a",
+    "value": "b4aa6da6bd1ae364",
+    "by": "human"
   },
   "web.admin.libraries.unmatched.restore": {
     "source": "648c3c9cbe6b6645",
@@ -63556,10 +63410,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.libraries.unmatched.restoreTitle": {
-    "source": "0238bfdb564737c2",
-    "value": "5fb5ba76d8675e5b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c5f8c897e15e7382",
+    "value": "b7dfef31f3ee4a56",
+    "by": "human"
   },
   "web.admin.libraries.unmatched.searchAwaiting": {
     "source": "1724a3a97bb63856",
@@ -65680,16 +65533,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.nodes.process.residentLabel": {
-    "source": "c2d0ca1e576c83f7",
-    "value": "31346e7473ee1e48",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f91e3d8a4fa03c6f",
+    "value": "3f2f63ad8fe1ea52",
+    "by": "human"
   },
   "web.admin.nodes.process.residentTitle": {
-    "source": "2e35a88e5475e69a",
-    "value": "a318cb11747663c5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "86e94c90348ffcd3",
+    "value": "636c8fb102112c03",
+    "by": "human"
   },
   "web.admin.nodes.process.unmeasured": {
     "source": "b1fccecb54aa677d",
@@ -66304,10 +66155,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.detail.catalogErrorDescription": {
-    "source": "754e4e850ae05b3e",
-    "value": "55bb76ce2b94368e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d95ae0038e33151e",
+    "value": "c545264b2480ee83",
+    "by": "human"
   },
   "web.admin.plugins.detail.catalogErrorTitle": {
     "source": "50bbaa123ddf39bc",
@@ -66328,10 +66178,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.detail.installationsErrorDescription": {
-    "source": "bbe68649f13cf18f",
-    "value": "f260f6aaa280b2f8",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "836de13a7233428c",
+    "value": "59dfb71dd9d11bab",
+    "by": "human"
   },
   "web.admin.plugins.detail.installationsErrorTitle": {
     "source": "86e8408d9e629e19",
@@ -66376,10 +66225,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.detail.notFoundDescription": {
-    "source": "ceabd57a90ae81b6",
-    "value": "00fdc829ee620b0a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "cbfe60781442a085",
+    "value": "ae62c4bcb8c8f634",
+    "by": "human"
   },
   "web.admin.plugins.detail.notFoundTitle": {
     "source": "dab0b1d37662dd5b",
@@ -66406,22 +66254,19 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.detail.pausedCommunity": {
-    "source": "fd662ec36c703c34",
-    "value": "7d47da90d1476fa4",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "13065a7ac0ed892a",
+    "value": "50157a9da6e1a5f9",
+    "by": "human"
   },
   "web.admin.plugins.detail.pausedRepository": {
-    "source": "209c42bd5df25933",
-    "value": "3483040420ecd8fa",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ec6bd84cc671b6af",
+    "value": "6fd9c1e74365dfa3",
+    "by": "human"
   },
   "web.admin.plugins.detail.pausedRepositoryUnnamed": {
-    "source": "069d9f8a11d4d420",
-    "value": "040f4900d58ceff7",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4207c7a4f1576aa4",
+    "value": "65148c678c6f8289",
+    "by": "human"
   },
   "web.admin.plugins.detail.policyAuto": {
     "source": "d01053780cd037b8",
@@ -66460,28 +66305,24 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.detail.runtimeBackoff": {
-    "source": "57958d32309f42b9",
-    "value": "efa90fc47a0eb17e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2d680d235d7ddcde",
+    "value": "2ea1c7e3410e6b77",
+    "by": "human"
   },
   "web.admin.plugins.detail.runtimeBackoffNext": {
-    "source": "1dff69e866a8d541",
-    "value": "11c97f2f29af0e07",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9ae523f99110011e",
+    "value": "f2aae88f05ad2f1a",
+    "by": "human"
   },
   "web.admin.plugins.detail.runtimeFailed": {
-    "source": "1500f425cedc6fa4",
-    "value": "1e1ef8bc878d87f5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8ca52f52f386b0fb",
+    "value": "be7c0cd0b8e1530a",
+    "by": "human"
   },
   "web.admin.plugins.detail.startFailed": {
-    "source": "4afabb715d4c54d1",
-    "value": "1b978d5af0cf9389",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ccbc408a14ed4ad3",
+    "value": "ed39ea4bd929b8f1",
+    "by": "human"
   },
   "web.admin.plugins.detail.tierNotice": {
     "source": "50a72116787b784d",
@@ -66496,10 +66337,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.detail.uninstallDescription": {
-    "source": "deb169f7811dd1c9",
-    "value": "3a7667239d6a8b85",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c9867e8a86ab134b",
+    "value": "b722503274d10b37",
+    "by": "human"
   },
   "web.admin.plugins.detail.uninstallMenu": {
     "source": "e9ac37e2a77e11ad",
@@ -66520,10 +66360,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.detail.updateFailed": {
-    "source": "a943fd8a0b016b8c",
-    "value": "194e5480053ded93",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "50d6abc4e403afae",
+    "value": "83504a80687a9343",
+    "by": "human"
   },
   "web.admin.plugins.detail.updateFailedStays": {
     "source": "729781c356adf59b",
@@ -66934,10 +66773,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.page.subtitle": {
-    "source": "77cb82ce2e2cace9",
-    "value": "4de354f44c381fe6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "94a04dd20cd7a55d",
+    "value": "6d61e6c7dc7d1dd4",
+    "by": "human"
   },
   "web.admin.plugins.page.title": {
     "source": "dce29f47982712ab",
@@ -67150,10 +66988,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.repositories.description": {
-    "source": "92bde22a7b943914",
-    "value": "e11f29acfcb79dea",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "82c805a46d2ee655",
+    "value": "e181229050970702",
+    "by": "human"
   },
   "web.admin.plugins.repositories.disable": {
     "source": "826d22aceb693003",
@@ -67390,10 +67227,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.plugins.source.unverifiedNotice": {
-    "source": "3b097ee141007c06",
-    "value": "f2213e93af841d23",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e69e4f5dd5e7dcd0",
+    "value": "13e12acbe3e2d197",
+    "by": "human"
   },
   "web.admin.plugins.status.missing": {
     "source": "1900e31c3e8a4c82",
@@ -67648,10 +67484,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.recommendations.external.skipNoLock": {
-    "source": "d65c4feb65084a81",
-    "value": "c787464712196c94",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ff330469460dcde6",
+    "value": "7d43d7ba30ac13dd",
+    "by": "human"
   },
   "web.admin.recommendations.external.skipNoProvider": {
     "source": "e6d7680f211bb50d",
@@ -67810,10 +67645,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.recommendations.lock.body": {
-    "source": "63f693649b78f52e",
-    "value": "b5834f5a3b24b15e",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "352d44e75afa3394",
+    "value": "8ca11b86b63c3e65",
+    "by": "human"
   },
   "web.admin.recommendations.lock.model": {
     "source": "b439a8a3e862b938",
@@ -68626,10 +68460,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.requests.discoverPage.notice.default": {
-    "source": "af0f4fc5b54bfce6",
-    "value": "5e186abebbc7f12d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "44d88f48492034a2",
+    "value": "ab364fd2e5005fae",
+    "by": "human"
   },
   "web.admin.requests.discoverPage.notice.full": {
     "source": "64946aea876fb98e",
@@ -68674,16 +68507,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.requests.discoverPage.restore.description": {
-    "source": "82bea213ac6934d9",
-    "value": "919a4d11c44b4b0d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "46ebb083be84eadb",
+    "value": "cd42d8fa0518e214",
+    "by": "human"
   },
   "web.admin.requests.discoverPage.restore.followsDefaults": {
-    "source": "9d8e69055eb1585a",
-    "value": "bf4b75b97897310c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "673332c270073ca7",
+    "value": "f360e3db3000b3da",
+    "by": "human"
   },
   "web.admin.requests.discoverPage.restore.title": {
     "source": "bbd125f12d3acf66",
@@ -69694,10 +69525,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.requests.rowDialog.tmdbListLinkHelp": {
-    "source": "dd895e4470f4caad",
-    "value": "2ae62d67c4b7bfa8",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4fb098d6650f7d13",
+    "value": "6eb1984e1ad957a8",
+    "by": "human"
   },
   "web.admin.requests.target.failed": {
     "source": "2b928ee75605f541",
@@ -70090,10 +69920,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.sessions.playback.toast.pauseFallback": {
-    "source": "b356d2490bec5275",
-    "value": "0c314828040b610e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7e7635778c8c41c6",
+    "value": "bb466388be3da6b2",
+    "by": "human"
   },
   "web.admin.sessions.playback.toast.pauseSent": {
     "source": "005a6dd3c69ea6ee",
@@ -70108,16 +69937,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.sessions.playback.toast.replayedFallback": {
-    "source": "1176fed267af285c",
-    "value": "2ad7707ccb73cebd",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d5874e60a3d3b68c",
+    "value": "358541410fbbc955",
+    "by": "human"
   },
   "web.admin.sessions.playback.toast.resumeFallback": {
-    "source": "8cb7b7d2eec5ebeb",
-    "value": "1ffc469b502b2b4c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "eb896a319d0c21d4",
+    "value": "6c070904954b2465",
+    "by": "human"
   },
   "web.admin.sessions.playback.toast.resumeSent": {
     "source": "0653d26d2c28b09a",
@@ -70126,10 +69953,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.sessions.playback.toast.stopFallback": {
-    "source": "c876db6032bef713",
-    "value": "6aa8532b49315a58",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "3f8f5d48bb8e79ce",
+    "value": "c04c5418506c8794",
+    "by": "human"
   },
   "web.admin.sessions.playback.toast.stopSent": {
     "source": "be2348c967aabca6",
@@ -70138,10 +69964,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.sessions.playback.toast.terminateFallback": {
-    "source": "5c88b78829685610",
-    "value": "97318d6397a4e78d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "98349e167dbf4012",
+    "value": "b4bea73a3026ed3a",
+    "by": "human"
   },
   "web.admin.sessions.playback.toast.terminateReceipt": {
     "source": "be97ef55ec2baba7",
@@ -70246,10 +70071,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.ai.chatgptConnection.deadline": {
-    "source": "f02f17f49f2d0719",
-    "value": "48ddbe702c458ef5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "daa645ceb1db3d95",
+    "value": "3f773882b049323b",
+    "by": "human"
   },
   "web.admin.settings.ai.chatgptConnection.dialogDescription": {
     "source": "68baf96371ad1334",
@@ -70294,10 +70118,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.ai.chatgptConnection.disconnectedLocally": {
-    "source": "063d4c870dfe9d2f",
-    "value": "862ba72284b4d42a",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "bffe01f69f805c13",
+    "value": "a014ee0e9938aa40",
+    "by": "human"
   },
   "web.admin.settings.ai.chatgptConnection.gotIt": {
     "source": "381829d8403e2cc7",
@@ -70378,10 +70201,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.ai.chatgptConnection.step1": {
-    "source": "e12d6a53ab8c9e4a",
-    "value": "60345ce7758e08e5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "b3486980c62834ff",
+    "value": "81c04f121bd6ab20",
+    "by": "human"
   },
   "web.admin.settings.ai.chatgptConnection.step2": {
     "source": "f9997e17d6be9314",
@@ -70414,10 +70236,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.ai.chatgptConnection.welcomeDescription": {
-    "source": "8ef56f50c932ae21",
-    "value": "0ab0ee745bf74d5d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7a2182dd6991aa8b",
+    "value": "52fe98b76f89166e",
+    "by": "human"
   },
   "web.admin.settings.ai.chatgptConnection.welcomeTitle": {
     "source": "889bfe8c88aaffb2",
@@ -70780,10 +70601,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.ai.providers.baseUrlLocal": {
-    "source": "d447a9f1402c187d",
-    "value": "2948889496132022",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "a88e315ccc753b52",
+    "value": "9f96015e1c80fa2f",
+    "by": "human"
   },
   "web.admin.settings.ai.providers.baseUrlProxy": {
     "source": "3243ffc7d769cd28",
@@ -71458,10 +71278,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.appearance.restoreDialog.description": {
-    "source": "02172cb739b189d0",
-    "value": "b14706b394a8993e",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "2d38d056be2f34b6",
+    "value": "67b199da1557caca",
+    "by": "human"
   },
   "web.admin.settings.appearance.restoreDialog.title": {
     "source": "df7d64c40f5826e9",
@@ -71644,10 +71463,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.compatibilityProxies.advanced.webDirDescription": {
-    "source": "566245ac0be1381d",
-    "value": "d81aafb88b2fd1cc",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c28756b3986427bc",
+    "value": "13960bccb05ee64b",
+    "by": "human"
   },
   "web.admin.settings.compatibilityProxies.advanced.webVersion": {
     "source": "d37644949cde48cd",
@@ -72238,10 +72056,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.email.mailServerDescription": {
-    "source": "2726e19747bc354c",
-    "value": "edd267499a9f23ee",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a32778ebc2ed5e1c",
+    "value": "d3e591814a74855b",
+    "by": "human"
   },
   "web.admin.settings.email.password": {
     "source": "f36cfac896f02674",
@@ -72394,10 +72211,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.general.network.lanDiscovery.description": {
-    "source": "cbce609ad99abc8f",
-    "value": "d17c60f9e8ca0621",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "2cd076631a8360e7",
+    "value": "86fcf3e91f6140e7",
+    "by": "human"
   },
   "web.admin.settings.general.network.lanDiscovery.label": {
     "source": "f916bc0762cea2ec",
@@ -72418,10 +72234,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.general.network.publicUrl.description": {
-    "source": "116e7f00435b03fb",
-    "value": "702f92dd9b4b021c",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "38e40eb562032616",
+    "value": "397b9abb32992ca9",
+    "by": "human"
   },
   "web.admin.settings.general.network.publicUrl.label": {
     "source": "7d7d8e1ec8fdd085",
@@ -72922,10 +72737,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.invitations.create.emailOptionBody": {
-    "source": "8c6ef1d26174f812",
-    "value": "975430bcac5981c0",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "26f0492556e7099d",
+    "value": "61ae76b1b7c3a3b7",
+    "by": "human"
   },
   "web.admin.settings.invitations.create.emailOptionUnavailable": {
     "source": "0f31006630793540",
@@ -73714,10 +73528,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.lib.externalSignIn.checkStatus.unavailable": {
-    "source": "3048437f51ef9a74",
-    "value": "172259f1de014bb0",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "8846f8234ad64227",
+    "value": "08e0609345d14bfc",
+    "by": "human"
   },
   "web.admin.settings.lib.externalSignIn.checkStatus.unsupported": {
     "source": "bf134bf37590225a",
@@ -73762,10 +73575,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.lib.externalSignIn.problem.identityLinkedElsewhere": {
-    "source": "b31bb62962b1fa60",
-    "value": "d8d4a0723750695b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4c9d90866c01eed9",
+    "value": "f383a09cb0fcfe67",
+    "by": "human"
   },
   "web.admin.settings.lib.externalSignIn.problem.lastSignInMethod": {
     "source": "57f5b893cee85951",
@@ -73900,10 +73712,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.description": {
-    "source": "9ceaa7fa8443cefd",
-    "value": "6607f9892748d7a1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e0f5561ea5b5fcdc",
+    "value": "674f0742495cd2aa",
+    "by": "human"
   },
   "web.admin.settings.libraryMetadata.scanning.imageWorkers.label": {
     "source": "79f886eb009ce72b",
@@ -73924,10 +73735,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.description": {
-    "source": "b4b7df3aee7f4f5d",
-    "value": "cb32eee1207a6afe",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "8fe8e4e324962b1a",
+    "value": "f3201507b7b780bc",
+    "by": "human"
   },
   "web.admin.settings.libraryMetadata.scanning.matcherWorkers.label": {
     "source": "4666213bbdff9233",
@@ -73966,10 +73776,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.description": {
-    "source": "baca5640cdbe145a",
-    "value": "6722c0a0b42f04b2",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c224aebbc17f2e6a",
+    "value": "123491cbddb4761d",
+    "by": "human"
   },
   "web.admin.settings.libraryMetadata.scanning.scannerWorkers.label": {
     "source": "f4a5daefb4325c12",
@@ -74278,10 +74087,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.markers.provider.priorityDescription": {
-    "source": "eb1a6f7dd176ff2d",
-    "value": "9108b800cabca5a3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "db882606e69bfc6a",
+    "value": "68f6de518b02c963",
+    "by": "human"
   },
   "web.admin.settings.markers.provider.priorityInvalid": {
     "source": "e8f1c485414f1235",
@@ -75106,10 +74914,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.network.provider.description": {
-    "source": "46acd2a16bfd336d",
-    "value": "8d975244eb0f94ba",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "af3602d7a1108e23",
+    "value": "49c679bfc817e290",
+    "by": "human"
   },
   "web.admin.settings.network.provider.noHosts": {
     "source": "7703bc3cd65ace21",
@@ -75322,10 +75129,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.nodeRouting.presets.standard": {
-    "source": "9e40db1c91e62ac1",
-    "value": "2de279c33b2971c3",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "4b8331765d20dbca",
+    "value": "4a70630d34f3ca35",
+    "by": "human"
   },
   "web.admin.settings.nodeRouting.preview.apiOnly": {
     "source": "a4436685a6a9c6f8",
@@ -75418,10 +75224,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.notifications.deliveryDescription": {
-    "source": "2eb735051c21d8c8",
-    "value": "a2dde0efe0fa82ee",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "e83fa826ad6d53c5",
+    "value": "b6c54f6613d553c0",
+    "by": "human"
   },
   "web.admin.settings.notifications.digestHour": {
     "source": "6e37fc5316f0e934",
@@ -75568,10 +75373,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.notifications.discord.guideBot": {
-    "source": "a66a28883521a264",
-    "value": "2bd5c1f6265a10a6",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "2608427692c193c9",
+    "value": "764a14abb9b6ee7f",
+    "by": "human"
   },
   "web.admin.settings.notifications.discord.guideCreate": {
     "source": "26d78edc897b7f29",
@@ -75706,10 +75510,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.notifications.email.mailMissingStatus": {
-    "source": "46e7bb62dcccd711",
-    "value": "5eadb8b0cecdc550",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "b054df862f830a8a",
+    "value": "4e391d34100a2e5e",
+    "by": "human"
   },
   "web.admin.settings.notifications.email.mailReady": {
     "source": "f380445af2205dab",
@@ -75868,22 +75671,19 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.notifications.relay.expirationUnknown": {
-    "source": "6b22bc5ea8db3e57",
-    "value": "aab9c0d1002109bf",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "1fac3ff75c1c5b6b",
+    "value": "df22ef5fe371616f",
+    "by": "human"
   },
   "web.admin.settings.notifications.relay.expired": {
-    "source": "8958fb0ae7dde6f3",
-    "value": "6ce581569c496ef4",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "4fe83dd2d8faa426",
+    "value": "2a62936d8aca2c61",
+    "by": "human"
   },
   "web.admin.settings.notifications.relay.expires": {
-    "source": "bcc101465b03b2f4",
-    "value": "a7746b67e4632d6d",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "c9bb3d5e70ac34a7",
+    "value": "767cdd2c3b36b9cb",
+    "by": "human"
   },
   "web.admin.settings.notifications.relay.noCredential": {
     "source": "7566a94a10e64cff",
@@ -75892,10 +75692,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.notifications.relay.notRegistered": {
-    "source": "8e4310f93743aec6",
-    "value": "4ad5465b0dba8058",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "42690bfa9b2b415b",
+    "value": "04d90058594631a3",
+    "by": "human"
   },
   "web.admin.settings.notifications.relay.ready": {
     "source": "20b25b7089738342",
@@ -76024,10 +75823,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.notifications.serverChannels.deleteDescription": {
-    "source": "b563f4dc6b799e04",
-    "value": "224fc11b73a0d6cc",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "e07ed72e4353ee7a",
+    "value": "4bcd90d9d89b0d7a",
+    "by": "human"
   },
   "web.admin.settings.notifications.serverChannels.deleteTitle": {
     "source": "46b921d94c9f60b4",
@@ -76276,10 +76074,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.notifications.serverChannelsCard.mentionRequesterDescription": {
-    "source": "a2dd9d5c62b1b687",
-    "value": "ce70493aa273e577",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1bcee0cc36e7d63d",
+    "value": "6608120f008144f3",
+    "by": "human"
   },
   "web.admin.settings.notifications.serverChannelsCard.title": {
     "source": "4fd090e19cdc974b",
@@ -76468,10 +76265,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.playback.hwAccel.description": {
-    "source": "d9aabe0c2d6d808e",
-    "value": "474012bc903dca39",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "62fc07b056cc254c",
+    "value": "177b6b713f145f9b",
+    "by": "human"
   },
   "web.admin.settings.playback.hwAccel.detected": {
     "source": "94f028f3aacec144",
@@ -76510,10 +76306,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.playback.hwAccel.needsNativeMac": {
-    "source": "045b3a72e7369d58",
-    "value": "ab84a2e80527d838",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "89edba5370022c67",
+    "value": "f4c191c756cadff3",
+    "by": "human"
   },
   "web.admin.settings.playback.hwAccel.needsNativeMacNode": {
     "source": "9f3fb298223cd5e2",
@@ -76654,10 +76449,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.playback.markers.modeDescription": {
-    "source": "d79c89dc037c56bd",
-    "value": "7c4a619775fa9485",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "fb58a2e203196104",
+    "value": "def453c4ef2b8d09",
+    "by": "human"
   },
   "web.admin.settings.playback.markers.modeLocal": {
     "source": "fdab19243750ee9e",
@@ -76690,10 +76484,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.playback.markers.onlineStorageStored": {
-    "source": "011fff768c67f267",
-    "value": "81ec7d43a8dc3d69",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f685b3ee8cb26e11",
+    "value": "3a1b302b9648fc61",
+    "by": "human"
   },
   "web.admin.settings.playback.markers.providersLink": {
     "source": "4ea5062a6ec0abfb",
@@ -76726,10 +76519,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.playback.pausedPlayback.timeoutDescription": {
-    "source": "460424a9220d5224",
-    "value": "f53a006b60abe81f",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "da0dd2929cc08ee6",
+    "value": "d3e62748447222d8",
+    "by": "human"
   },
   "web.admin.settings.playback.previews.chapterExecution": {
     "source": "68ab3a9819bc91e6",
@@ -77038,10 +76830,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.playback.transcoding.enabledDescription": {
-    "source": "e46035b7644e9057",
-    "value": "3dcf905b907a36db",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "0ea4d1a7a4c7a15a",
+    "value": "c06740e8a4905374",
+    "by": "human"
   },
   "web.admin.settings.playback.transcoding.ffmpegPath": {
     "source": "bf92a4156ebdb0d0",
@@ -77320,10 +77111,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.providers.subtitles.clearDescription": {
-    "source": "55d4dd3d57065bc0",
-    "value": "41b0bb21346826be",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "13b9dfa7f853c6ee",
+    "value": "ee586bf0a949ce13",
+    "by": "human"
   },
   "web.admin.settings.providers.subtitles.clearTitle": {
     "source": "64c5e5a474a9f0b3",
@@ -77662,10 +77452,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.redis.db.description": {
-    "source": "1e728b61bc259f62",
-    "value": "4dcfabd228c7de5f",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "2680e00d6db43808",
+    "value": "9a76e043e1ab851e",
+    "by": "human"
   },
   "web.admin.settings.redis.db.label": {
     "source": "a34e0aecb79e9d35",
@@ -79492,10 +79281,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.requests.routing.standardDescription": {
-    "source": "a2b22c0ca2b5158a",
-    "value": "6700e54a018e2ff2",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "dc262771bfc78145",
+    "value": "6fd69d4ae7e58f65",
+    "by": "human"
   },
   "web.admin.settings.requests.routingMode.advanced": {
     "source": "5abcdcf94ce1df16",
@@ -79564,10 +79352,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.requests.routingMode.standardBlocked": {
-    "source": "c7644e5aec41b16e",
-    "value": "5a3172dbb4b7a790",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "b99b0638346fb5e9",
+    "value": "57147f2ec9a6fc4b",
+    "by": "human"
   },
   "web.admin.settings.requests.routingMode.standardDescription": {
     "source": "8207724f04437de8",
@@ -79708,16 +79495,14 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.requests.serverEditor.deleteDescription": {
-    "source": "1217e024f71105ae",
-    "value": "0af6c06d009a47fc",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "95bbda2296727e7e",
+    "value": "52a15311171c6b59",
+    "by": "human"
   },
   "web.admin.settings.requests.serverEditor.deleteDescriptionClearsFallback": {
-    "source": "5b3409fc7742a7b0",
-    "value": "88006426dba7c265",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "8672ff68d96b3082",
+    "value": "268dcb8f9a85b2bf",
+    "by": "human"
   },
   "web.admin.settings.requests.serverEditor.deleteFailed": {
     "source": "d59d955bef6f837b",
@@ -79738,10 +79523,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.requests.serverEditor.description": {
-    "source": "dd28bd584e7da99b",
-    "value": "92e2d623887b00a4",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "d2185d6c6a63a963",
+    "value": "1610334b310f1ce4",
+    "by": "human"
   },
   "web.admin.settings.requests.serverEditor.detected": {
     "source": "05de2a5050b173ce",
@@ -80782,10 +80566,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.search.general.setting.siloPublicUrl": {
-    "source": "f636165e4434ec2b",
-    "value": "ab686dabe0e7e623",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "bef144a633ca3990",
+    "value": "3568c2f35cb661a5",
+    "by": "human"
   },
   "web.admin.settings.search.general.setting.trustedProxies": {
     "source": "b65e984a7bcbf10b",
@@ -81004,10 +80787,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.search.meili.index.description": {
-    "source": "c4881774b4a48c47",
-    "value": "9e935304caed1655",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "3233108f1c0cfa1e",
+    "value": "3e85300e6a7ae8a0",
+    "by": "human"
   },
   "web.admin.settings.search.meili.index.label": {
     "source": "eca611106726b756",
@@ -81052,10 +80834,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.search.meili.semantic.enablingWarning": {
-    "source": "f406a1fe134bdef7",
-    "value": "b67ad9014a4b2b0d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "be4a92e7bfdd645f",
+    "value": "a7e7dd2ab2484ed1",
+    "by": "human"
   },
   "web.admin.settings.search.meili.semantic.label": {
     "source": "d38c8972f802530e",
@@ -81922,10 +81703,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.search.signIn.description": {
-    "source": "1d801bb25893ade5",
-    "value": "938470b776b64fcd",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "26c65656a63ebecf",
+    "value": "801b6f96d86ecac4",
+    "by": "human"
   },
   "web.admin.settings.search.signIn.label": {
     "source": "25c41f1c9688a3f0",
@@ -82036,10 +81816,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.search.signIn.setting.siloPasswords": {
-    "source": "896531c0de28d2be",
-    "value": "4de97b87935f4151",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2375215ca0fc50b8",
+    "value": "e568681a37f0d700",
+    "by": "human"
   },
   "web.admin.settings.search.signIn.setting.singleSignOn": {
     "source": "b27c10aba0faddbe",
@@ -82804,10 +82583,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.network.autoProvisionOn": {
-    "source": "c696922bca36a31c",
-    "value": "8998123a0d1fe5a5",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "37afc3fee607526e",
+    "value": "d20765c06d26dfc4",
+    "by": "human"
   },
   "web.admin.settings.signIn.network.changeFailed": {
     "source": "6d00236c8f447ef5",
@@ -82840,10 +82618,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.network.howRoles": {
-    "source": "f56bc7a797ae1f49",
-    "value": "9e8d7d3f841417a3",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "398cfeb488c680da",
+    "value": "cf4d166d9aec117d",
+    "by": "human"
   },
   "web.admin.settings.signIn.network.howSharedTv": {
     "source": "595b0274b3e48115",
@@ -82900,10 +82677,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.page.demoAccountDescription": {
-    "source": "61ecd72e134ddf17",
-    "value": "0dadf8fb272356c4",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f08832945eb2d206",
+    "value": "45c77c4497e42b7e",
+    "by": "human"
   },
   "web.admin.settings.signIn.page.demoAccountLabel": {
     "source": "8e2965b93de80155",
@@ -82924,10 +82700,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.page.emailMatchDescription": {
-    "source": "ad021c5bb0b904ac",
-    "value": "81b88c42fb9187d3",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "997d1f29c7d90c49",
+    "value": "b9eaa7bbed49fa9d",
+    "by": "human"
   },
   "web.admin.settings.signIn.page.emailMatchLabel": {
     "source": "3c07ab65752ad1c3",
@@ -82936,16 +82711,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.page.emailMatchWarning": {
-    "source": "4f04737abbc4a765",
-    "value": "0e356a00edeb161c",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "2f6f1171598836e8",
+    "value": "adb1aa75af817a8a",
+    "by": "human"
   },
   "web.admin.settings.signIn.page.externalUnavailable": {
-    "source": "6c7aa880f5c09d7b",
-    "value": "b686b26e7e14846c",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "06a4154da08efd6d",
+    "value": "132c19969ce9e39d",
+    "by": "human"
   },
   "web.admin.settings.signIn.page.loading": {
     "source": "88077a353c6907f5",
@@ -83038,10 +82811,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.page.passwordsGroup": {
-    "source": "b036e9df05e9c0f4",
-    "value": "4de97b87935f4151",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e07c601a17b625fb",
+    "value": "e568681a37f0d700",
+    "by": "human"
   },
   "web.admin.settings.signIn.page.publicSignupsDescription": {
     "source": "d451588c52e2b385",
@@ -83128,10 +82900,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.passwordsOff.matchExplain": {
-    "source": "808791ff98ec24cc",
-    "value": "103395e354dbf26d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8fcee04b852d6226",
+    "value": "681a9bc84ac6b39b",
+    "by": "human"
   },
   "web.admin.settings.signIn.passwordsOff.matchHeading": {
     "source": "b043722c8c4b7b9e",
@@ -83212,10 +82983,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.provider.autoProvision.description": {
-    "source": "8fe82170efec983c",
-    "value": "c7183600411e6d89",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "7a87114e7b46ed2f",
+    "value": "7d76748827fda854",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.autoProvision.label": {
     "source": "d43ea9fb054f82ca",
@@ -83242,16 +83012,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.provider.binding.turnOffDescription": {
-    "source": "d2a5c1a29572d740",
-    "value": "2f8ec0a39d328b7b",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "1918c3b7a8bf01ce",
+    "value": "ae9144d9f71d7762",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.binding.turnOffDescriptionBreakGlass": {
-    "source": "fb3415ef4ab4c98a",
-    "value": "58c21c97bedc6308",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "188f212be5d725f1",
+    "value": "d16af33420c4f96f",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.binding.turnOffTitle": {
     "source": "293d1b06d4ea8e6e",
@@ -83260,10 +83028,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.provider.binding.turnedOff": {
-    "source": "7ce560856a9681fa",
-    "value": "72151d65b59b0527",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "1bce9bc888b84a8b",
+    "value": "cc48e3fafbad5b15",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.binding.turnedOffBreakGlass": {
     "source": "c2ac050b5873123c",
@@ -83404,16 +83171,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.provider.none.activeOn": {
-    "source": "3fa486782c762efb",
-    "value": "36cff525d3deec24",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "b80de387f43bd9dc",
+    "value": "fad235c48c5ee15f",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.none.description": {
-    "source": "c74e3edc465aef04",
-    "value": "5a45e4a266deeafc",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a7ce26059a638d24",
+    "value": "43a13cd8e02c7df0",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.none.turnOffActive": {
     "source": "263dd047f02fb367",
@@ -83422,10 +83187,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.provider.register.description": {
-    "source": "a2c42fa11bfebf68",
-    "value": "bbe126b5f5057e18",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "83734fe20a057aa7",
+    "value": "f9c02ed7a274aa43",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.register.postLogoutUri": {
     "source": "02484c6ef1394bea",
@@ -83470,10 +83234,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.provider.register.title": {
-    "source": "f8270ac74f996bb1",
-    "value": "388f87d88f2c5d44",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "59768b572746bb2a",
+    "value": "67400629428f4a0e",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.slot.groupLabel": {
     "source": "8343b6de9b4d926e",
@@ -83488,10 +83251,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.provider.slot.noneDetail": {
-    "source": "799fe26a9e0bf1e7",
-    "value": "73870fc6ef839211",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "785dc9625f4a62e0",
+    "value": "5b2ed732c9b05da4",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.slot.noneTitle": {
     "source": "00ffe28bba77bc07",
@@ -83584,10 +83346,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.signIn.provider.test.lookUpNote": {
-    "source": "d209881ecbe84a5d",
-    "value": "eb6e927c310e2f8b",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "dfddf9bf839a7f9c",
+    "value": "973d715426b1b5d6",
+    "by": "human"
   },
   "web.admin.settings.signIn.provider.test.run": {
     "source": "af25f4923c676fe2",
@@ -83704,10 +83465,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.settings.storage.backendDescription": {
-    "source": "a0bbb83f4245395f",
-    "value": "eaefd76967df8cf2",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "93f16c75ef1eaf19",
+    "value": "393ff3147a265e0a",
+    "by": "human"
   },
   "web.admin.settings.storage.backendLocal": {
     "source": "7e0ef43ba6cc1d6b",
@@ -83764,10 +83524,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.storage.dialog.description": {
-    "source": "fca2aef7f427bdb8",
-    "value": "6b4f73a70511683f",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "06e8dbb35558cb55",
+    "value": "a20ec03e1885f2f2",
+    "by": "human"
   },
   "web.admin.settings.storage.dialog.localPath": {
     "source": "91aa86e0721be7b4",
@@ -83992,10 +83751,9 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.storage.manualRestart.body": {
-    "source": "e2db8dca28d16563",
-    "value": "f71e2256322c3b0c",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "ac04d907f526d25d",
+    "value": "e134cf613d30f2e4",
+    "by": "human"
   },
   "web.admin.settings.storage.manualRestart.title": {
     "source": "e216b0e6447e33dc",
@@ -84370,28 +84128,24 @@
     "model": "gemini-4-neon"
   },
   "web.admin.settings.storage.s3.locationChangePrivate": {
-    "source": "df75da660676b413",
-    "value": "ba4215bfadbd934c",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "0dba4434e3fe146b",
+    "value": "1c5f1e441f49596d",
+    "by": "human"
   },
   "web.admin.settings.storage.s3.locationChangeS3": {
-    "source": "a49c190bd3a60e1c",
-    "value": "fb420d7d01375dc5",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "e344cd06bd76a883",
+    "value": "4c93eef280981b34",
+    "by": "human"
   },
   "web.admin.settings.storage.s3.locationUnlockedPrivate": {
-    "source": "e6664ddbf23b67aa",
-    "value": "6420a7452432ffd4",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "dadac33fad961c6d",
+    "value": "87eda16ed54e66e7",
+    "by": "human"
   },
   "web.admin.settings.storage.s3.locationUnlockedPublic": {
-    "source": "10b129bef1a5a4bf",
-    "value": "7aa1deb656d9bb70",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "8e6fa62a2fa37a11",
+    "value": "eb154f67403c0b5d",
+    "by": "human"
   },
   "web.admin.settings.storage.s3.pathStyle": {
     "source": "5bbad6dae7f946bb",
@@ -86122,10 +85876,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.tasks.task.backfill_attachment_bitrate.description": {
-    "source": "60ed8480238fcd01",
-    "value": "7e7c70c1b22e47f9",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5333063e143120b5",
+    "value": "f2d1838d22c07cb9",
+    "by": "human"
   },
   "web.admin.tasks.task.backfill_attachment_bitrate.name": {
     "source": "3694982608ce1812",
@@ -86146,10 +85899,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.tasks.task.backfill_hdr10_plus.description": {
-    "source": "e9c0765add7c9f09",
-    "value": "179c531e07ddb3b2",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c525fd08d82dddf8",
+    "value": "337d3c0680556341",
+    "by": "human"
   },
   "web.admin.tasks.task.backfill_hdr10_plus.name": {
     "source": "4d89b2415e737928",
@@ -86158,10 +85910,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.tasks.task.backfill_matroska_track_numbers.description": {
-    "source": "7015df0e33fd0194",
-    "value": "47fd668b7af9ac14",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1d3bad25c9779bd7",
+    "value": "d8aa61c232053b49",
+    "by": "human"
   },
   "web.admin.tasks.task.backfill_matroska_track_numbers.name": {
     "source": "c4a4b18fb515f536",
@@ -86566,10 +86317,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.tasks.task.reconcile_requests.description": {
-    "source": "38791a606eb83a3b",
-    "value": "34a72eab02caaa75",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2a077287b3d6750a",
+    "value": "8eb2aafa03497400",
+    "by": "human"
   },
   "web.admin.tasks.task.reconcile_requests.name": {
     "source": "f829cc5c53bab986",
@@ -88090,10 +87840,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.detail.appKeys.confirm.denyDescription": {
-    "source": "3aa4523e8839a669",
-    "value": "e730a25a5f51e338",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8ecc8de5eaafa50b",
+    "value": "fec8821f6d0198b8",
+    "by": "human"
   },
   "web.admin.users.detail.appKeys.confirm.personKey": {
     "source": "1145598ab0cde03c",
@@ -88102,10 +87851,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.detail.appKeys.confirm.personKeyDescription": {
-    "source": "ee67f85f8d9fe833",
-    "value": "2068f5783808e201",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "bb663dfe38e51882",
+    "value": "82fbe4cf4b014557",
+    "by": "human"
   },
   "web.admin.users.detail.appKeys.confirm.personKeyTitle": {
     "source": "65712e420df9e337",
@@ -88114,10 +87862,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.detail.appKeys.confirm.removeDescription": {
-    "source": "c0baad778af88629",
-    "value": "57a9531a4f8b5bce",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d82e4e2905361040",
+    "value": "985b7e44f7772577",
+    "by": "human"
   },
   "web.admin.users.detail.appKeys.confirm.withdrawDescription": {
     "source": "06625b644a52cbd6",
@@ -88126,16 +87873,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.detail.appKeys.description": {
-    "source": "7f8a58759ad97f1e",
-    "value": "2616061cc4041cc2",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2ff8a244c17f458e",
+    "value": "817d6f8bb0d01bba",
+    "by": "human"
   },
   "web.admin.users.detail.appKeys.empty": {
-    "source": "a3ffdca32fa83cb8",
-    "value": "2256085e1bbefc6e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8eb7acce926bf50b",
+    "value": "d2e7e712fd893257",
+    "by": "human"
   },
   "web.admin.users.detail.appKeys.loadFailed": {
     "source": "76d0265a67ea6e39",
@@ -88144,10 +87889,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.detail.appKeys.off": {
-    "source": "34b1b0702a5c68d7",
-    "value": "e7a41979532ffac1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7d72a80be0ef2966",
+    "value": "14834f2c994986d1",
+    "by": "human"
   },
   "web.admin.users.detail.appKeys.ownerOnly": {
     "source": "9d6941dee230ecc9",
@@ -88156,16 +87900,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.detail.appKeys.personKey.description": {
-    "source": "05606fbf1f114532",
-    "value": "c9fec199acc3a634",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "365476425fcfc6ca",
+    "value": "6f9c35f99d40986a",
+    "by": "human"
   },
   "web.admin.users.detail.appKeys.personKey.none": {
-    "source": "9a0076ff04682da6",
-    "value": "3a1c2effe63faf7d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "aedabe511b62a5aa",
+    "value": "bf1f60b7b55f3883",
+    "by": "human"
   },
   "web.admin.users.detail.appKeys.personKey.remove": {
     "source": "ea11a80f2da5c62c",
@@ -91018,10 +90760,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.list.subtitle": {
-    "source": "f8c6af63e2f1aae7",
-    "value": "bdf5f906fc5c146f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c7df51ef9c9ad0fd",
+    "value": "84f678cc3106a861",
+    "by": "human"
   },
   "web.admin.users.list.tab.invitations": {
     "source": "584bc443771a7c26",
@@ -91306,10 +91047,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.passwordResetDialog.linkHintNoUrl": {
-    "source": "dd6ec2d5fbabb9b6",
-    "value": "0157efc4e044d981",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7c838d424f998cad",
+    "value": "b1e807991e941fe2",
+    "by": "human"
   },
   "web.admin.users.passwordResetDialog.linkOption": {
     "source": "483aaecc98d2c0fb",
@@ -91390,16 +91130,14 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.setPasswordDialog.description": {
-    "source": "a198fbbddc87fb86",
-    "value": "fb18680bd6084231",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0dd8fac39f760775",
+    "value": "7b7f48245b97b981",
+    "by": "human"
   },
   "web.admin.users.setPasswordDialog.descriptionServerOff": {
-    "source": "ace7a92880b0444c",
-    "value": "909823b15a1ab3f8",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c136b2b9a50b8dac",
+    "value": "5bc10cb144860d8f",
+    "by": "human"
   },
   "web.admin.users.setPasswordDialog.done": {
     "source": "73671081b099fad7",
@@ -91486,10 +91224,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.signInLinkDialog.description": {
-    "source": "3d6750aeb4d4b5cf",
-    "value": "5eccd62f3708934d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "fb69b63d9641255b",
+    "value": "7af3e639c274c431",
+    "by": "human"
   },
   "web.admin.users.signInLinkDialog.emailAction": {
     "source": "7a060b896d46d474",
@@ -91540,10 +91277,9 @@
     "model": "claude-opus-5-5"
   },
   "web.admin.users.signInLinkDialog.providerRequired": {
-    "source": "edfe3319206ca4e2",
-    "value": "879e029e7fcbdccf",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e6dc2f03bd2f7b34",
+    "value": "55b66dbb170911be",
+    "by": "human"
   },
   "web.admin.users.signInLinkDialog.title": {
     "source": "a17c6b6303e0a291",
@@ -91834,10 +91570,9 @@
     "model": "claude-opus-5-5"
   },
   "web.audiobooks.player.intervalsShared": {
-    "source": "6551edca36a2494d",
-    "value": "5d0e6aa3aee5d045",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "fa26082224d8925f",
+    "value": "db3b8190ec7a2f1b",
+    "by": "human"
   },
   "web.audiobooks.player.narratedBy": {
     "source": "75db2178a775f9c6",
@@ -92194,10 +91929,9 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.activate.remotePlaybackApproveInApp": {
-    "source": "d8448532885e9d96",
-    "value": "dbd2d2456d05e618",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "3683c861b3d8c03b",
+    "value": "6c9788d42311b5cc",
+    "by": "human"
   },
   "web.auth.activate.remotePlaybackCantApprove": {
     "source": "0d349ed5d838d42a",
@@ -92284,16 +92018,14 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.activate.result.remoteApproved": {
-    "source": "146ff613c6a0b139",
-    "value": "68cac1fb5bb5dea3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1d55a45c5e0c8a21",
+    "value": "1145c4eb6537084e",
+    "by": "human"
   },
   "web.auth.activate.result.remoteCanceled": {
-    "source": "b1664b6165530fef",
-    "value": "77f5845d3a92007d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0120c24fd983abe9",
+    "value": "f23ffed700e6cf0f",
+    "by": "human"
   },
   "web.auth.activate.result.remoteDeclined": {
     "source": "8725a3afa22c5b07",
@@ -92302,10 +92034,9 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.activate.result.remoteExpired": {
-    "source": "447b663ba81e4207",
-    "value": "2fb6e9e22a1ffe29",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "242b67c15f00d6ad",
+    "value": "0353a6d224f592dd",
+    "by": "human"
   },
   "web.auth.activate.result.tvAlreadySignedIn": {
     "source": "aa4b4efccb86fc82",
@@ -92398,28 +92129,24 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.appCode.failed": {
-    "source": "4cc8f307081a0cac",
-    "value": "569dd6e70c9b9396",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1289081140550f48",
+    "value": "e27ccabb5ff011a7",
+    "by": "human"
   },
   "web.auth.appCode.instructions": {
-    "source": "36247102eae973f9",
-    "value": "7e1380ca24385139",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4dc56500b8ec1792",
+    "value": "7ae24d1d56e44953",
+    "by": "human"
   },
   "web.auth.appCode.noScanCode": {
-    "source": "f23f2db73072af9a",
-    "value": "400d50dc58b22d26",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "6d56fd521799abfa",
+    "value": "31ebd500c6b80161",
+    "by": "human"
   },
   "web.auth.appCode.open": {
-    "source": "698ec4cf0ae9985b",
-    "value": "85f15f416efff29a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d18c7848ba7d08c2",
+    "value": "584e4bd678d6dc12",
+    "by": "human"
   },
   "web.auth.appCode.renew": {
     "source": "38e4d029a73f57a7",
@@ -92428,22 +92155,19 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.appCode.scanCodeLabel": {
-    "source": "ddef44c2290337a9",
-    "value": "050fe2e35dd94f9b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "00ee2cfc84b412ee",
+    "value": "f6eda0bf59c974e8",
+    "by": "human"
   },
   "web.auth.appCode.scanCodeUnavailable": {
-    "source": "fb3d4fb9b5d6db06",
-    "value": "8d229cb75534d0fc",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "869346344bb6585f",
+    "value": "bd3aad9d2e01f5b8",
+    "by": "human"
   },
   "web.auth.appCode.scanHint": {
-    "source": "1df5ad21bd46fd2b",
-    "value": "d0ba24bac184e506",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1eb2b7d143e67961",
+    "value": "1e25a1b02db5af21",
+    "by": "human"
   },
   "web.auth.appCode.serverAddress": {
     "source": "1b0113fdfd3c66e0",
@@ -92458,16 +92182,14 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.appCode.title": {
-    "source": "6404ddab86a888e7",
-    "value": "85f15f416efff29a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "56783c48a0f9fd3a",
+    "value": "584e4bd678d6dc12",
+    "by": "human"
   },
   "web.auth.appCode.typeInstructions": {
-    "source": "50f9914ff97adb84",
-    "value": "03a815a932187d51",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "251fbafcff5bebe4",
+    "value": "7490a416a49ffaf6",
+    "by": "human"
   },
   "web.auth.appCode.typeTitle": {
     "source": "84fcf3942b9037a6",
@@ -92662,10 +92384,9 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.invite.appProviderOnly": {
-    "source": "b5864d7a2e23f7e3",
-    "value": "32b22afe9b84ab8b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e3e4ffa582a7c785",
+    "value": "92e962d3bfac8e69",
+    "by": "human"
   },
   "web.auth.invite.created": {
     "source": "d2acb37eee2cca83",
@@ -92686,10 +92407,9 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.invite.descriptionWithApp": {
-    "source": "a94b070cdc622d09",
-    "value": "d24b4a1f6a3bd01e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5152505d35300e15",
+    "value": "a0c79a053aaf316f",
+    "by": "human"
   },
   "web.auth.invite.emailOptional": {
     "source": "16cc5b25c4885cdf",
@@ -92716,16 +92436,14 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.invite.joinWithApp": {
-    "source": "13300e3f390a9f82",
-    "value": "8c688ee6dca4593f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c67aa2545e27ed15",
+    "value": "b677873fe3a71299",
+    "by": "human"
   },
   "web.auth.invite.joinWithAppInstead": {
-    "source": "6dc0a32a8c9aab32",
-    "value": "93e5172ff02fbcd6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "90f17893383a564e",
+    "value": "eac66d162eee2ad8",
+    "by": "human"
   },
   "web.auth.invite.loadFailed": {
     "source": "b97d3705fdd68e5e",
@@ -93022,10 +92740,9 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.login.providerAutomaticHint": {
-    "source": "b901665043fed72f",
-    "value": "790055a48f03f8dd",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d72ffc9c0db39027",
+    "value": "da8a50ecddb6e60e",
+    "by": "human"
   },
   "web.auth.login.providerLabel": {
     "source": "4502a25b9bd6950a",
@@ -93256,10 +92973,9 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.openInApp": {
-    "source": "4d6323a23763d6a1",
-    "value": "2bf567328168e2e3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f2e85162a91fffc9",
+    "value": "ba1da7d38c7ed208",
+    "by": "human"
   },
   "web.auth.password": {
     "source": "bbb0a6d8151792b3",
@@ -93520,22 +93236,19 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.signInLink.failed": {
-    "source": "58ef23ef71b0a5cc",
-    "value": "23fd1b4abf0f6b04",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "67cc97fe39f7a95c",
+    "value": "dcf76a5955d7c308",
+    "by": "human"
   },
   "web.auth.signInLink.installFirst": {
-    "source": "32ebf3c50e295fb6",
-    "value": "0f679f8ab4f43cf0",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "cb332bb943380c5a",
+    "value": "efcfc630dc76a3ec",
+    "by": "human"
   },
   "web.auth.signInLink.intro": {
-    "source": "ddc705bf5c83a758",
-    "value": "b96d780f44932264",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "fc900fbef35330d5",
+    "value": "cbc2b620d5a2ed19",
+    "by": "human"
   },
   "web.auth.signInLink.keepOpen": {
     "source": "760134d15f4274de",
@@ -93550,10 +93263,9 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.signInLink.leaveDescription": {
-    "source": "85f86107013f69ad",
-    "value": "04933ec6caf134e8",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "61527a8a99316992",
+    "value": "1e1c5d51937a6269",
+    "by": "human"
   },
   "web.auth.signInLink.leaveTitle": {
     "source": "4feec01300b4b471",
@@ -93562,22 +93274,19 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.signInLink.noCodeAdministrator": {
-    "source": "5b0150ddeec0875e",
-    "value": "afcacbc2f22df724",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "eac3bcdec26415ad",
+    "value": "0df59d93022efdda",
+    "by": "human"
   },
   "web.auth.signInLink.noCodeAppKeysOff": {
-    "source": "a65d9a2f04cb8246",
-    "value": "2ac6606a6980b843",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "31a79bf993be4ea5",
+    "value": "30822d447f407195",
+    "by": "human"
   },
   "web.auth.signInLink.passwordDescription": {
-    "source": "356580c60fd0efc2",
-    "value": "9646f139849d65ea",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0b9fca0825d1b30a",
+    "value": "862116d34e45bc2f",
+    "by": "human"
   },
   "web.auth.signInLink.passwordSet": {
     "source": "b4b0ce6b4c0a2b5c",
@@ -93586,10 +93295,9 @@
     "model": "claude-opus-5-5"
   },
   "web.auth.signInLink.passwordSetLostDevices": {
-    "source": "6167299a1273b607",
-    "value": "9c2014206f48af05",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "400a2324ac3a9f70",
+    "value": "0fc8c767507e8ff2",
+    "by": "human"
   },
   "web.auth.signInLink.passwordTitle": {
     "source": "0232b886fe3a6610",
@@ -100978,10 +100686,9 @@
     "model": "claude-opus-5-5"
   },
   "web.common.signingSecret.description": {
-    "source": "57a61ae4ff8c01f1",
-    "value": "f287290715c8576c",
-    "by": "opus",
-    "model": "gemini-4-neon"
+    "source": "9218875390f8841f",
+    "value": "7452b55a98a96076",
+    "by": "human"
   },
   "web.common.signingSecret.saved": {
     "source": "0cc787c9ebdf02c9",
@@ -105358,10 +105065,9 @@
     "model": "claude-opus-5-5"
   },
   "web.home.addRow.seasonal.sourceRecommendations": {
-    "source": "a8593af5730a10b0",
-    "value": "71a02d77229c3211",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d22008fc6885f983",
+    "value": "ad63dfaa53f0f91a",
+    "by": "human"
   },
   "web.home.addRow.seasonal.sourceRecommendationsHint": {
     "source": "33a3f9671143e1da",
@@ -105682,10 +105388,9 @@
     "model": "claude-opus-5-5"
   },
   "web.home.layout.description": {
-    "source": "3cb571b742caf850",
-    "value": "b66631e69a1e25f6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0b0209c2520b007e",
+    "value": "8cba7e798030956f",
+    "by": "human"
   },
   "web.home.layout.fileLabel": {
     "source": "cfd188a9c6ba502d",
@@ -105862,10 +105567,9 @@
     "model": "claude-opus-5-5"
   },
   "web.home.layout.transfer.newerVersion": {
-    "source": "12b1a33dc64862ec",
-    "value": "e2b89d3593e0904d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a19749b0ef20d51b",
+    "value": "c0d1ebe3493a0603",
+    "by": "human"
   },
   "web.home.layout.transfer.noProfile": {
     "source": "603bb6789305938f",
@@ -105874,10 +105578,9 @@
     "model": "claude-opus-5-5"
   },
   "web.home.layout.transfer.notExport": {
-    "source": "a1e3d162f3e8930b",
-    "value": "7e73089794ae48fb",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2facf385736a6391",
+    "value": "35b2bdde1a1015aa",
+    "by": "human"
   },
   "web.home.layout.transfer.pageTooLarge": {
     "source": "88a27a02780d62b9",
@@ -106144,10 +105847,9 @@
     "model": "claude-opus-5-5"
   },
   "web.home.rows.delete.description": {
-    "source": "9fdc1ab4b4d7ea28",
-    "value": "994a615ffc750826",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c0f22f2be977b3fa",
+    "value": "72c18b1828418f5b",
+    "by": "human"
   },
   "web.home.rows.delete.reloadRow": {
     "source": "7866d1576c56b176",
@@ -106162,10 +105864,9 @@
     "model": "claude-opus-5-5"
   },
   "web.home.rows.deleteMany.description": {
-    "source": "3647da96699792bb",
-    "value": "cec552189cc7144a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d891697a46553727",
+    "value": "d82b64d076cd3f63",
+    "by": "human"
   },
   "web.home.rows.deleteMany.title": {
     "source": "071ebb76e18e96da",
@@ -107506,16 +107207,14 @@
     "model": "claude-opus-5-5"
   },
   "web.home.rows.restore.allFromHome": {
-    "source": "b3dddc3ddf79b746",
-    "value": "e4f3d8a8f549d7b0",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "473a11f0bb12c936",
+    "value": "308102f49b8e4529",
+    "by": "human"
   },
   "web.home.rows.restore.allFromLibrary": {
-    "source": "971b4a69fdf0de3a",
-    "value": "ed0666041cfc8055",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "33549b6641aa2110",
+    "value": "c6b4867919000205",
+    "by": "human"
   },
   "web.home.rows.restore.alsoEveryLibrary": {
     "source": "c0b125ffd3041ac1",
@@ -107524,10 +107223,9 @@
     "model": "claude-opus-5-5"
   },
   "web.home.rows.restore.alsoHelp": {
-    "source": "64021670a000a304",
-    "value": "7f4f84ddfb5be037",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a41cc63cff4bbf62",
+    "value": "4ed807a06c095831",
+    "by": "human"
   },
   "web.home.rows.restore.alsoOtherLibraries": {
     "source": "d7c62e71772609ce",
@@ -107560,10 +107258,9 @@
     "model": "claude-opus-5-5"
   },
   "web.home.rows.restore.description": {
-    "source": "5118b703f8b170d1",
-    "value": "f7ca3f0c49893ea7",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d7681a4d3d30139b",
+    "value": "f1c99cab893a6de9",
+    "by": "human"
   },
   "web.home.rows.restore.homeAndLibrariesUnchanged": {
     "source": "ead7d7056f416704",
@@ -107626,16 +107323,14 @@
     "model": "claude-opus-5-5"
   },
   "web.home.rows.restore.rows": {
-    "source": "656b1b8f448ab03f",
-    "value": "ad949b3e00244cec",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ff5a3ff14a4fc56a",
+    "value": "efe44ab062a7422d",
+    "by": "human"
   },
   "web.home.rows.restore.rowsEmpty": {
-    "source": "b788c710c32c44b2",
-    "value": "20bd9060757e253f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "b42866bfc03cd5b9",
+    "value": "866aa675fde019a4",
+    "by": "human"
   },
   "web.home.rows.restore.title": {
     "source": "0f375a17579097b2",
@@ -112204,10 +111899,9 @@
     "model": "claude-opus-5-5"
   },
   "web.player.connection.lostDetail": {
-    "source": "fbf6988f8f36facf",
-    "value": "5aed6e9a308098ae",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5aaea83abbd10c6c",
+    "value": "ac8b149d07eac463",
+    "by": "human"
   },
   "web.player.connection.lostTitle": {
     "source": "0ab7b2574a5c4ddc",
@@ -112426,10 +112120,9 @@
     "model": "claude-opus-5-5"
   },
   "web.player.error.connectionLost.message": {
-    "source": "6b2a33a64a424ad5",
-    "value": "3d211c2f14264aa1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2ee2b61a195164a4",
+    "value": "5416ab97c6243c71",
+    "by": "human"
   },
   "web.player.error.conversionUnavailable.message": {
     "source": "28c13b8ec98303f5",
@@ -112438,10 +112131,9 @@
     "model": "claude-opus-5-5"
   },
   "web.player.error.conversionUnsupported.message": {
-    "source": "e828b4e436b21344",
-    "value": "1dcc29776d03a411",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d32472ef405b853e",
+    "value": "e5c5826a49b9799a",
+    "by": "human"
   },
   "web.player.error.conversionUnsupported.title": {
     "source": "a78fa7eaf75f0fdd",
@@ -112534,10 +112226,9 @@
     "model": "claude-opus-5-5"
   },
   "web.player.error.noPlayableVersion.message": {
-    "source": "f14c463327265216",
-    "value": "280ddf7e659056cf",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f1e7125ef8788edb",
+    "value": "30ce60a5c734e422",
+    "by": "human"
   },
   "web.player.error.noPlayableVersion.title": {
     "source": "b2fc69c373513d6b",
@@ -112618,22 +112309,19 @@
     "model": "claude-opus-5-5"
   },
   "web.player.error.serverError.start": {
-    "source": "71fd3582006c882d",
-    "value": "93d608759f1ba686",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e84852ec180db0c4",
+    "value": "c8734ab28555644a",
+    "by": "human"
   },
   "web.player.error.serverError.update": {
-    "source": "ddc16e613e6abc9e",
-    "value": "cfecbf415e7a15b1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "08b81f1babfaa1ac",
+    "value": "50071ecb392120d5",
+    "by": "human"
   },
   "web.player.error.serverUnreachable": {
-    "source": "f0af804507bf7755",
-    "value": "e6eb57b76066dd3e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "069a82792753fe1c",
+    "value": "fbdf9328bf30a347",
+    "by": "human"
   },
   "web.player.error.sessionExpired.message": {
     "source": "402cf5fbf24b6450",
@@ -112648,10 +112336,9 @@
     "model": "claude-opus-5-5"
   },
   "web.player.error.sourceMetadataIncomplete.message": {
-    "source": "c05d78a8d338dd15",
-    "value": "5ff6fc5b5b543876",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f1f1b8c3f301c87a",
+    "value": "1126997e2e2a6f43",
+    "by": "human"
   },
   "web.player.error.sourceMetadataIncomplete.title": {
     "source": "9af4d4d80574c9a0",
@@ -112672,10 +112359,9 @@
     "model": "claude-opus-5-5"
   },
   "web.player.error.sourceUnreadable.message": {
-    "source": "8ffab35a1c039a8d",
-    "value": "a3d81fa2f8a0cf59",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "849641b4795ac80b",
+    "value": "1321ddbcec018ef2",
+    "by": "human"
   },
   "web.player.error.sourceUnreadable.title": {
     "source": "b3029e150fafbfa1",
@@ -112696,10 +112382,9 @@
     "model": "claude-opus-5-5"
   },
   "web.player.error.subtitleUnusable.message": {
-    "source": "ceea960b58233499",
-    "value": "898abefdd31f7540",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "fad60a8d2d3a0c34",
+    "value": "03363b7f92ed522c",
+    "by": "human"
   },
   "web.player.error.transcodeLimitReached.title": {
     "source": "32604dba68daab68",
@@ -113620,10 +113305,9 @@
     "model": "claude-opus-5-5"
   },
   "web.player.unreadableFile.title": {
-    "source": "0637e8d2d29101e3",
-    "value": "fb5b062a847f760e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9ab53c1aea4deeab",
+    "value": "80da7bd5157c9aa6",
+    "by": "human"
   },
   "web.player.upNext.autoplay": {
     "source": "7ae4935ef3b073cd",
@@ -113800,10 +113484,9 @@
     "model": "claude-opus-5-5"
   },
   "web.player.watch.startFailed": {
-    "source": "e6259288fa75b0f9",
-    "value": "b421ef45a6ce716c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9926425db82b984f",
+    "value": "792294078a852673",
+    "by": "human"
   },
   "web.player.watch.subtitleTrackUnusable": {
     "source": "26de5942e6fcc90c",
@@ -116362,10 +116045,9 @@
     "model": "claude-opus-5-5"
   },
   "web.requests.hub.statusFailed": {
-    "source": "595c86766facc336",
-    "value": "6bea2325cd7a3afb",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7c0808137c069aef",
+    "value": "e1f02143c38a22a5",
+    "by": "human"
   },
   "web.requests.hub.statusHelp": {
     "source": "3e7100cba96b2945",
@@ -117466,10 +117148,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.accountSignIn.disconnectDescription": {
-    "source": "4541e817198fab79",
-    "value": "4a0518a776315c9a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9227b8a886c8851f",
+    "value": "04dcb8b08160c617",
+    "by": "human"
   },
   "web.settings.accountSignIn.disconnectTitle": {
     "source": "0527c2f1a3ad9bbc",
@@ -117508,10 +117189,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.accountSignIn.error.lastMethod": {
-    "source": "68b11bd43152948f",
-    "value": "867075197cd22f93",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d7d88fc81b4b892d",
+    "value": "0c457c59836ef17f",
+    "by": "human"
   },
   "web.settings.accountSignIn.error.networkIdentityRequired": {
     "source": "784d992e2c3edf94",
@@ -117520,10 +117200,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.accountSignIn.error.noLocalPassword": {
-    "source": "82760d6b6d4dffac",
-    "value": "49d04d1b172758a7",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5c8299282d30932b",
+    "value": "d1873b08cd5d04fb",
+    "by": "human"
   },
   "web.settings.accountSignIn.error.passwordExpired": {
     "source": "7a544a1313459528",
@@ -117568,10 +117247,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.accountSignIn.error.wrongPassword": {
-    "source": "c030ebddadd1a92a",
-    "value": "2f216478b63fbe8a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "a449b2d5ad3b7f6e",
+    "value": "3add0c42ccbe968f",
+    "by": "human"
   },
   "web.settings.accountSignIn.history.connected": {
     "source": "829568f9ceee9f20",
@@ -117604,28 +117282,24 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.accountSignIn.intro.credentials": {
-    "source": "974abd51fe914542",
-    "value": "6a8ab7b064c30178",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2a9bdedcfd5273d7",
+    "value": "6a08f3779c0bdd81",
+    "by": "human"
   },
   "web.settings.accountSignIn.intro.network": {
-    "source": "27feea3263b4fbd0",
-    "value": "dc5e02decba5433b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "568c9d89aebd883c",
+    "value": "5e544c3e9d29c207",
+    "by": "human"
   },
   "web.settings.accountSignIn.intro.networkOwner": {
-    "source": "fbf15cc29cbfdbe9",
-    "value": "fb645d95caf05b22",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "31353a0e7d57a266",
+    "value": "83936995aca9e73b",
+    "by": "human"
   },
   "web.settings.accountSignIn.intro.oauth": {
-    "source": "1bccdbfa072d4d0b",
-    "value": "647eed07fc815fad",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9f63324afc83d7c9",
+    "value": "d06459e6b2a4a8da",
+    "by": "human"
   },
   "web.settings.accountSignIn.linked": {
     "source": "0df57f29e265e85a",
@@ -117670,10 +117344,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.accountSignIn.siloPassword": {
-    "source": "38c9e49683783614",
-    "value": "4de97b87935f4151",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "45cfb70ad62bc6d9",
+    "value": "e568681a37f0d700",
+    "by": "human"
   },
   "web.settings.accountSignIn.title": {
     "source": "43eb2a1bb1dc5bf2",
@@ -117940,10 +117613,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.apiKeys.subtitle": {
-    "source": "edf589bb19da1670",
-    "value": "b840468a01dcfbe7",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "087317811721e328",
+    "value": "0f4cdf61f7846083",
+    "by": "human"
   },
   "web.settings.apiKeys.title": {
     "source": "190a34ad5fb6a2a1",
@@ -118006,10 +117678,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.confirm.approveDescription": {
-    "source": "081112fba72d71cd",
-    "value": "ddff3c06463065e8",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "bf7fc17439b684ab",
+    "value": "fb64ca4e2b0c75a0",
+    "by": "human"
   },
   "web.settings.appKeys.confirm.approveTitle": {
     "source": "68363fc7642f3455",
@@ -118024,10 +117695,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.confirm.denyDescription": {
-    "source": "2803524be82f150b",
-    "value": "6e361e3cc5426062",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d88c590fed7e0dd7",
+    "value": "5032131c67699422",
+    "by": "human"
   },
   "web.settings.appKeys.confirm.denyTitle": {
     "source": "cfa9b1294cfb9ac6",
@@ -118042,10 +117712,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.confirm.removeDescription": {
-    "source": "62c52513cfc3f55c",
-    "value": "2b21c44f42714f6f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d93f5b11470ca3cf",
+    "value": "c8bdff54d73fb330",
+    "by": "human"
   },
   "web.settings.appKeys.confirm.removeTitle": {
     "source": "398694b5394d2f38",
@@ -118084,10 +117753,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.description": {
-    "source": "551e2668c4a739c4",
-    "value": "4fa71629797434ed",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "cb867a71a5d6b429",
+    "value": "4ebe5c57ca77ef45",
+    "by": "human"
   },
   "web.settings.appKeys.devices.title": {
     "source": "40fe7e1f66778f17",
@@ -118096,10 +117764,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.empty": {
-    "source": "e6e25607fa7f0c7b",
-    "value": "d5fe6fa3d536d47e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4e6d9ca967de8107",
+    "value": "6b2d88d12d9da6b5",
+    "by": "human"
   },
   "web.settings.appKeys.footnote": {
     "source": "3caba7f70ea6e7e4",
@@ -118120,22 +117787,19 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.off": {
-    "source": "aaa1f90b12595c8c",
-    "value": "f3171049ff95468f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "cea22c6d23c0deb6",
+    "value": "1c2c6a481cd0fc36",
+    "by": "human"
   },
   "web.settings.appKeys.personKey.description": {
-    "source": "9f572362d39cd2bf",
-    "value": "388df21879d229a3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "effec9ab4d63e3ab",
+    "value": "f7796a132872e9de",
+    "by": "human"
   },
   "web.settings.appKeys.personKey.none": {
-    "source": "8d9c6cd68ea6eb4e",
-    "value": "918797e603b4531f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ba586c510ddc5e4a",
+    "value": "9b401ec8d8da3821",
+    "by": "human"
   },
   "web.settings.appKeys.personKey.title": {
     "source": "335f8830ae21e2bb",
@@ -118168,10 +117832,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.refreshLabel": {
-    "source": "4ade32d6ceef6f76",
-    "value": "96b2eabdf92183ac",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ed939431fac6e28d",
+    "value": "b60ac1fab396b062",
+    "by": "human"
   },
   "web.settings.appKeys.removed": {
     "source": "35d39f4a0409cedb",
@@ -118228,10 +117891,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.row.kindDevice": {
-    "source": "8ae6ffb82d84c9d6",
-    "value": "4fe38100ca2d5d22",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "f9c0a02b983d97e8",
+    "value": "d2765731a4e0cb54",
+    "by": "human"
   },
   "web.settings.appKeys.row.lastUsed": {
     "source": "4a9e802863befaf9",
@@ -118276,10 +117938,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.row.viaPersonKey": {
-    "source": "6ccc8ad8d59ed5b1",
-    "value": "4895d578f50b2d9e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8267b89b208f10c1",
+    "value": "af0b210be09afddd",
+    "by": "human"
   },
   "web.settings.appKeys.row.viaSession": {
     "source": "f96189bed7bdc405",
@@ -118306,28 +117967,24 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.appKeys.signsBackIn": {
-    "source": "f064d7d2827d6cf6",
-    "value": "a804ee2790e74b60",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "de5d8ead650bc854",
+    "value": "17f382183c5178de",
+    "by": "human"
   },
   "web.settings.appKeys.title": {
-    "source": "53b68d5d9b9eeb7f",
-    "value": "2123fa85f7daeb23",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "87cd4724e4460bca",
+    "value": "3b3b28aec8fe613b",
+    "by": "human"
   },
   "web.settings.appKeys.unavailable": {
-    "source": "95cc7cbfe3980f6a",
-    "value": "af456e9c66227837",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "18334fb4e0a18c3b",
+    "value": "5233d5146b43c767",
+    "by": "human"
   },
   "web.settings.appKeys.waiting.description": {
-    "source": "a618ec80dc57496d",
-    "value": "bf5535fc3952ab15",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "67a65f3e5caa50bb",
+    "value": "bc3c107c264a5c2b",
+    "by": "human"
   },
   "web.settings.appKeys.waiting.title": {
     "source": "aa5e8bfeea340b0b",
@@ -118516,10 +118173,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.appType.silo": {
-    "source": "965a543b8c2447e9",
-    "value": "d48444e86b479459",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "34375a3b50e7fbd7",
+    "value": "0b1ca9b5f2ad3d3d",
+    "by": "human"
   },
   "web.settings.connectApps.appTypeLabel": {
     "source": "a1983ed718400756",
@@ -118606,10 +118262,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.jellyfinFormatNote": {
-    "source": "6a404712d8c2a742",
-    "value": "3152963a9e1c1c45",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "8590704d161ae3f1",
+    "value": "d26d8af414a7abc6",
+    "by": "human"
   },
   "web.settings.connectApps.loadFailed.body": {
     "source": "ea4acde49b04bb5e",
@@ -118624,22 +118279,19 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.network.hint": {
-    "source": "2d6b67f345cc8096",
-    "value": "494c611a17fc20a4",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7339c94027d0b13f",
+    "value": "651eb23151873161",
+    "by": "human"
   },
   "web.settings.connectApps.noJellyfinSignIn.externalProvider": {
-    "source": "67a7c423782062ac",
-    "value": "07cdc39345911c73",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "26603802d82d4323",
+    "value": "2d0950da7616cd19",
+    "by": "human"
   },
   "web.settings.connectApps.noJellyfinSignIn.passwordSignInOff": {
-    "source": "cb4b242db673c45f",
-    "value": "b3a2fb405c6b7e96",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5dcd5593754ba758",
+    "value": "01a50974749ca465",
+    "by": "human"
   },
   "web.settings.connectApps.noJellyfinSignIn.title": {
     "source": "1020738313d32768",
@@ -118648,22 +118300,19 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.noSiloSignIn.body": {
-    "source": "dc29a990f121c600",
-    "value": "1b2ef6cdf341d524",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "86982e665390d1d3",
+    "value": "996e1826bb0160c9",
+    "by": "human"
   },
   "web.settings.connectApps.noSiloSignIn.recoveryBody": {
-    "source": "32847f0bb022ba2a",
-    "value": "4e1eeb28c9064c2d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7ebab0d280d4d586",
+    "value": "a5012496f9305397",
+    "by": "human"
   },
   "web.settings.connectApps.noSiloSignIn.recoveryTitle": {
-    "source": "ab33ff3cc67f3a7d",
-    "value": "df4e30b73aa7693f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0b028a21d9f9e2bc",
+    "value": "3ef5515908a33fa4",
+    "by": "human"
   },
   "web.settings.connectApps.noSiloSignIn.title": {
     "source": "759deb4851488590",
@@ -118672,10 +118321,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.password.directoryHint": {
-    "source": "2417884bd63cf645",
-    "value": "ff47b8a8f679318d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "cc15acd09c2fcb16",
+    "value": "5c63c9b9874d2341",
+    "by": "human"
   },
   "web.settings.connectApps.password.pin": {
     "source": "6eb202bbb501c7cb",
@@ -118726,10 +118374,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.provider.hint": {
-    "source": "f61ff42d9f6c6c67",
-    "value": "8c0d40e50d387855",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c254f192bfc8e50b",
+    "value": "a1b4c56d7c379d11",
+    "by": "human"
   },
   "web.settings.connectApps.provider.noPublicAddress": {
     "source": "d3e532a6c787d04d",
@@ -118744,10 +118391,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.scope.jellyfinBody": {
-    "source": "33cb9b802270cfcf",
-    "value": "b17858204b6a1fb1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4e00ebc340d568f1",
+    "value": "e17cafa0afb87aa7",
+    "by": "human"
   },
   "web.settings.connectApps.scope.jellyfinTitle": {
     "source": "ac8435f2c288c0af",
@@ -118756,22 +118402,19 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.scope.siloBody": {
-    "source": "7637d2e8684caea2",
-    "value": "85cd53909b718a0d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "44bc86cd42370319",
+    "value": "abf79200c09c8c84",
+    "by": "human"
   },
   "web.settings.connectApps.scope.siloBodyTyped": {
-    "source": "ff4071f4bb77b5c4",
-    "value": "de013d62dc37b007",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1d5b41a8fe021028",
+    "value": "c6e4adea8ac4a53f",
+    "by": "human"
   },
   "web.settings.connectApps.scope.siloTitle": {
-    "source": "571463945a652028",
-    "value": "ba0568309058a8dc",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9e9ff637e8ad75dd",
+    "value": "ec34ba7b04183b90",
+    "by": "human"
   },
   "web.settings.connectApps.server.compatHint": {
     "source": "ea172b077ede0af6",
@@ -118816,10 +118459,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.troubleshooting.hashPasswordAnswer": {
-    "source": "62b190fbd5598beb",
-    "value": "7e4034af53ce9711",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "517b1a403aee6800",
+    "value": "481b928f941fd8ca",
+    "by": "human"
   },
   "web.settings.connectApps.troubleshooting.hashPasswordQuestion": {
     "source": "4ff5370c435c03ba",
@@ -118858,10 +118500,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.connectApps.troubleshooting.siloAddressQuestion": {
-    "source": "e1dd0aec96c144b9",
-    "value": "1d22e42cd6f184a1",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "368f61f26b8a65c2",
+    "value": "5388bb63474af887",
+    "by": "human"
   },
   "web.settings.connectApps.troubleshooting.title": {
     "source": "314fb0ae9abba331",
@@ -118942,10 +118583,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.device.capabilitiesFailed.body": {
-    "source": "82b05272490e0e24",
-    "value": "b941c75fb1e90e17",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ee3a96a259791414",
+    "value": "00523a124f24f542",
+    "by": "human"
   },
   "web.settings.device.capabilitiesFailed.checking": {
     "source": "99cda4bff3eca13b",
@@ -119050,10 +118690,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.device.privacyNote": {
-    "source": "3b47b797bc71bdc7",
-    "value": "ea81f28b39be1b99",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "33aaf9a8fd79c4f7",
+    "value": "376f961066956568",
+    "by": "human"
   },
   "web.settings.device.rename": {
     "source": "db60cf0a84946afd",
@@ -119974,10 +119613,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.historyImport.subtitle": {
-    "source": "db6d0a2d06107158",
-    "value": "e02d7ea89f1cf33d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "02c3413b1062d054",
+    "value": "fac375d2547394e1",
+    "by": "human"
   },
   "web.settings.historyImport.summary.empty": {
     "source": "bc5566d96385ca2a",
@@ -120256,10 +119894,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.interface.menuDescription": {
-    "source": "149f97f8b0c890e1",
-    "value": "8d677c6e5cc465d6",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "31d061d7157432d0",
+    "value": "27673416ce46b9de",
+    "by": "human"
   },
   "web.settings.interface.menuDeviceOverride": {
     "source": "afc3d4e47395474c",
@@ -120454,10 +120091,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.interface.unsupportedDescription": {
-    "source": "fbaf932bc7daef13",
-    "value": "008e1fed3e7fec6a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "bb48b625938965b9",
+    "value": "5827f7a5f390690c",
+    "by": "human"
   },
   "web.settings.interface.unsupportedTitle": {
     "source": "2ab07e89a6c22b01",
@@ -120508,10 +120144,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.layout.subtitle": {
-    "source": "b170cc1db0490526",
-    "value": "7c072d668f1b62a9",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0ab80d4176c08ff7",
+    "value": "fb25bd61b564d946",
+    "by": "human"
   },
   "web.settings.layout.title": {
     "source": "267e616ed0708543",
@@ -120814,10 +120449,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.nav.connectApps.description": {
-    "source": "5f3539d083df72f6",
-    "value": "8e72615a0e90b85c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "fd964d10e0ac26db",
+    "value": "ad3899935d634fc9",
+    "by": "human"
   },
   "web.settings.nav.devices.description": {
     "source": "bf0617d002d8151c",
@@ -121330,10 +120964,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.notifications.discord.description": {
-    "source": "423769366766da25",
-    "value": "e5cc130b1baf5052",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9ac5a81dc2da0cb4",
+    "value": "680ce9eec99bf7cb",
+    "by": "human"
   },
   "web.settings.notifications.discord.enableHint": {
     "source": "ce5da3ac4c30a09c",
@@ -121630,10 +121263,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.notifications.push.description": {
-    "source": "42b4c7425fe5a10a",
-    "value": "c5a287bdf88acb3c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "840eda9cc4d0b146",
+    "value": "201df6e12ce077e3",
+    "by": "human"
   },
   "web.settings.notifications.push.disable": {
     "source": "54f3d05857b3887c",
@@ -122050,52 +121682,44 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.openInSilo.action": {
-    "source": "3c7938d8db9d0f7a",
-    "value": "a6cdda46da34928d",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "df85b74fda2fdf52",
+    "value": "29b93016336fe1fb",
+    "by": "human"
   },
   "web.settings.openInSilo.codeInstructions": {
-    "source": "8fc5e98d3d8c7548",
-    "value": "8900bac0639895fe",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "09f4589d2935f213",
+    "value": "f022ef09bc3c5a33",
+    "by": "human"
   },
   "web.settings.openInSilo.codeTitle": {
-    "source": "d37370f42794f440",
-    "value": "e2a41363e6860e8b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "39c24579cf95a9a2",
+    "value": "857c80dd40d6b076",
+    "by": "human"
   },
   "web.settings.openInSilo.description": {
-    "source": "671227b6f7662f71",
-    "value": "665b510798a31347",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "be025bbc5145358e",
+    "value": "a115e0f4b8db9447",
+    "by": "human"
   },
   "web.settings.openInSilo.loadFailed": {
-    "source": "8f2773ec7d3076eb",
-    "value": "5880bbef3dafb499",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "aad63823917bcc85",
+    "value": "4a7a76952d51cd32",
+    "by": "human"
   },
   "web.settings.openInSilo.mainProfileOnly": {
-    "source": "e2440338330ba7f0",
-    "value": "44f6fba10911fda9",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "734e0a6ca5093020",
+    "value": "961d7c9f99c9e9d2",
+    "by": "human"
   },
   "web.settings.openInSilo.pinDescription": {
-    "source": "29df975a26718236",
-    "value": "37eb8290b3575921",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "61af5500332d6e81",
+    "value": "4c60f1ff8bf60c81",
+    "by": "human"
   },
   "web.settings.openInSilo.title": {
-    "source": "39e259ad6e3aa5ce",
-    "value": "4fe38100ca2d5d22",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "01ef276f7fc138af",
+    "value": "d2765731a4e0cb54",
+    "by": "human"
   },
   "web.settings.overlays.accent.amber": {
     "source": "cccde3af3c6a9ec7",
@@ -123238,10 +122862,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.playback.maxBitrate.description": {
-    "source": "5902d36686d64217",
-    "value": "f1add62eb2cbbcf3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "4962054b11e02cb9",
+    "value": "993c8be82b0e2e7e",
+    "by": "human"
   },
   "web.settings.playback.maxBitrate.saveFailed": {
     "source": "2187ceb87b838393",
@@ -123352,10 +122975,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.playback.seek.description": {
-    "source": "465c86ddfc63d312",
-    "value": "a2d6c12c6ea236dc",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "562ac2c93995683d",
+    "value": "9765b1b76dabc214",
+    "by": "human"
   },
   "web.settings.playback.seek.discoveryFailed": {
     "source": "1785179d689673a2",
@@ -123454,16 +123076,14 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.playback.skipping.introModeUnknown": {
-    "source": "bf8f24d9cc827f96",
-    "value": "d81476412bd22057",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "47b179ab4322a0fe",
+    "value": "a6614815e08cd685",
+    "by": "human"
   },
   "web.settings.playback.skipping.recapDescription": {
-    "source": "dafe530dae2f7231",
-    "value": "cc88cd0edd5eb4dd",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "68ba55e260fb6a2c",
+    "value": "cb0c521c899a3f44",
+    "by": "human"
   },
   "web.settings.playback.skipping.title": {
     "source": "e9c8443e4a4342e6",
@@ -124396,10 +124016,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.signInAgain.useApp": {
-    "source": "9c78d60ffbabf8f0",
-    "value": "c679ffa83bbae252",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "392900ccf27f741f",
+    "value": "534791997e8b4c68",
+    "by": "human"
   },
   "web.settings.signedInSessions.loadFailed": {
     "source": "7d31dd1248b1fb9f",
@@ -124588,10 +124207,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.subtitleAppearance.subtitles.description": {
-    "source": "9c839df1bcca5ade",
-    "value": "60e9937d072514ca",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "cbc4b91a258d5aa9",
+    "value": "ff8c6164a681fadf",
+    "by": "human"
   },
   "web.settings.subtitleAppearance.subtitles.forcedDescription": {
     "source": "c611ea7d46283f35",
@@ -125698,10 +125316,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.watchProviders.toggle.watchlistOrder.description": {
-    "source": "ba8df690a64fc138",
-    "value": "86d0475d20a6b92f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "c1dcc5945d783514",
+    "value": "a27c8ab201898313",
+    "by": "human"
   },
   "web.settings.watchProviders.toggle.watchlistOrder.label": {
     "source": "4ad8959196fb7df0",
@@ -125740,10 +125357,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.webhooks.add.description": {
-    "source": "12f7debfebf4a47d",
-    "value": "b3c108c01491154e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "6945b372a1b6b7aa",
+    "value": "233c209945ffc47a",
+    "by": "human"
   },
   "web.settings.webhooks.add.embyNamePlaceholder": {
     "source": "2a137ef4b11c775e",
@@ -126148,10 +125764,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.webhooks.mapping.description": {
-    "source": "b9911daf61c7ebb1",
-    "value": "3396fa0d1be9e3ec",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "b54c4ff5f3a7ed25",
+    "value": "3695c6749a963541",
+    "by": "human"
   },
   "web.settings.webhooks.mapping.empty": {
     "source": "675faf2852f320de",
@@ -126328,10 +125943,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.webhooks.setup.emby.noteFavorites": {
-    "source": "f3897b4c5acdae44",
-    "value": "9ee9932e35d60b7a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5338520aecbd8d19",
+    "value": "c46e388eef54518a",
+    "by": "human"
   },
   "web.settings.webhooks.setup.emby.noteMarkPlayed": {
     "source": "75907de50bccab00",
@@ -126340,10 +125954,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.webhooks.setup.emby.notePlaybackOther": {
-    "source": "fb5a25a54bcce7d2",
-    "value": "c8d7ac0d8ea4549c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "0fea74a82e98509a",
+    "value": "c4deeafcbc63e6a1",
+    "by": "human"
   },
   "web.settings.webhooks.setup.emby.notePlaybackStop": {
     "source": "9e482d087357d149",
@@ -126418,10 +126031,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.webhooks.setup.jellyfin.step4": {
-    "source": "37f092454784bf0c",
-    "value": "4b9417673884929a",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ee965b178658fdb3",
+    "value": "dd81b5fa1795ac65",
+    "by": "human"
   },
   "web.settings.webhooks.setup.jellyfin.step5": {
     "source": "cce52beac9a2975c",
@@ -126454,10 +126066,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.webhooks.setup.plex.step4": {
-    "source": "1ade73ec9002950b",
-    "value": "ef37f731f71d8971",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "3ca8999fd4fef092",
+    "value": "1b180752bab16890",
+    "by": "human"
   },
   "web.settings.webhooks.setup.title": {
     "source": "000377df09188f4b",
@@ -126538,10 +126149,9 @@
     "model": "claude-opus-5-5"
   },
   "web.settings.yourData.import.notAnExport": {
-    "source": "669b53fb4b69c6d1",
-    "value": "3593a5f43657548f",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d37ca6f444af66f6",
+    "value": "a6fb84cdef6fb165",
+    "by": "human"
   },
   "web.settings.yourData.import.title": {
     "source": "f8f426fdaf11afea",
@@ -126712,16 +126322,14 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.connect.lede": {
-    "source": "15617b2beb5c2428",
-    "value": "42778fd2edef1232",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1cb451534cfb4615",
+    "value": "efede4c34ae451ab",
+    "by": "human"
   },
   "web.setup.connect.sectionCaption": {
-    "source": "8c2661b340010eb3",
-    "value": "28213ee96058bd67",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "b6a960ac39038906",
+    "value": "a22c7e592489c912",
+    "by": "human"
   },
   "web.setup.connect.sectionTitle": {
     "source": "dab6c7d20b67cc12",
@@ -126736,10 +126344,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.connect.summarySiloOnly": {
-    "source": "74a3cea1fdb27505",
-    "value": "d8819f0069c5dd21",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d5dd38116f14e766",
+    "value": "f42b153e291bf9d3",
+    "by": "human"
   },
   "web.setup.connect.title": {
     "source": "c07de6efe4da44c4",
@@ -126754,10 +126361,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.done.ledeEmpty": {
-    "source": "c6c15b5113f10506",
-    "value": "795f9b6977642b52",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "3782ed0f5e5adfab",
+    "value": "c3b4ec047864b8d2",
+    "by": "human"
   },
   "web.setup.done.ledeLibraries": {
     "source": "bdd722ac22ee5d5b",
@@ -126790,10 +126396,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.done.start": {
-    "source": "a13bf79a04426664",
-    "value": "4e0ecef3c764e3a3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ab9817cf8c1d649e",
+    "value": "d6cf4502d4df779f",
+    "by": "human"
   },
   "web.setup.done.starting": {
     "source": "e03c58d996359e8b",
@@ -126802,10 +126407,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.done.title": {
-    "source": "619cc56d63625172",
-    "value": "ddc27c989749ca57",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "595617cd993f6bef",
+    "value": "1073761de5d11593",
+    "by": "human"
   },
   "web.setup.features.downloads": {
     "source": "626e1e9fdb4380cc",
@@ -126970,10 +126574,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.features.storageStoredDescription": {
-    "source": "bad989bb733dec1d",
-    "value": "c69a4bc1be74e1a3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "9befa3a2d0cc39fc",
+    "value": "6521998d5f85e30a",
+    "by": "human"
   },
   "web.setup.features.summaryNone": {
     "source": "88536c29ed161302",
@@ -127036,10 +126639,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.library.deleteDescription": {
-    "source": "893c5dce60f1faf2",
-    "value": "b43c8aaf9360766e",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "d30e57a0989918dd",
+    "value": "e6ba3b4488c0f298",
+    "by": "human"
   },
   "web.setup.library.deleteLabel": {
     "source": "c4dd77ff3b76d845",
@@ -127084,10 +126686,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.library.lede": {
-    "source": "a9b76443e5e68784",
-    "value": "3f3ca0117f86aa2b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e0f589a7f647d95c",
+    "value": "3a9351edd3a4ed28",
+    "by": "human"
   },
   "web.setup.library.listTitle": {
     "source": "21f2a0b0c8a483e1",
@@ -127222,10 +126823,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.playback.lede": {
-    "source": "e1ab64b48648dea0",
-    "value": "d575eff0d961589c",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "879a304164296efe",
+    "value": "20b68184c91dd10b",
+    "by": "human"
   },
   "web.setup.playback.pathsTitle": {
     "source": "0e53a98b1aa437b2",
@@ -127258,10 +126858,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.playback.toneMapCaption": {
-    "source": "bb21258c0b4d2c26",
-    "value": "2e033a66579d5c82",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "7fde5cdadace9416",
+    "value": "b07ad59c2fb06eed",
+    "by": "human"
   },
   "web.setup.playback.toneMapTitle": {
     "source": "54d228c30250d5d5",
@@ -127282,10 +126881,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.playback.transcodingDescription": {
-    "source": "7be3d20ee21fe214",
-    "value": "713b8e06a9c796e2",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "ac0bf5ab2c420e4c",
+    "value": "697daeb0bce413a2",
+    "by": "human"
   },
   "web.setup.playback.transcodingLabel": {
     "source": "964fac8ca38bbd6d",
@@ -127408,10 +127006,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.server.trustedProxiesDescription": {
-    "source": "ced60481dbb2fe1c",
-    "value": "c577b6b4c90e4fee",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e05c64b07e4c9ea5",
+    "value": "250e4fac2373d086",
+    "by": "human"
   },
   "web.setup.server.trustedProxiesLabel": {
     "source": "c19b381c828acf95",
@@ -127426,10 +127023,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.storage.applyingBody": {
-    "source": "4aaef34e3828cfd5",
-    "value": "0e3a009445be9103",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "adc1890998f1ec0e",
+    "value": "031c6290737fd7e7",
+    "by": "human"
   },
   "web.setup.storage.applyingTitle": {
     "source": "df032c2a5b646fd9",
@@ -127462,10 +127058,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.storage.backendDescription": {
-    "source": "e5cfcf07446d6b8e",
-    "value": "a17d3088bda38d35",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "131fcabf0dae0c99",
+    "value": "5cf646e5a4c275da",
+    "by": "human"
   },
   "web.setup.storage.backendLabel": {
     "source": "018ccb2ab78c616c",
@@ -127618,10 +127213,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.storage.privateLocked": {
-    "source": "7964804f1462999f",
-    "value": "b59a425b2ed59342",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "2b8f55e4c22aaf9c",
+    "value": "aac7b99f48308488",
+    "by": "human"
   },
   "web.setup.storage.privateTitle": {
     "source": "5f417b794a6f7098",
@@ -127714,16 +127308,14 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.storage.restartSlowBody": {
-    "source": "7f12e71f86a4cdaa",
-    "value": "bb822f7580d38a0b",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "1dbdcdb3cedda268",
+    "value": "a0f00c00f1edd4bf",
+    "by": "human"
   },
   "web.setup.storage.restartSlowTitle": {
-    "source": "a52ba27345d4ba35",
-    "value": "c6f93a173cf6aa16",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "813f77ac7b9a2b51",
+    "value": "9d060c3119f0166f",
+    "by": "human"
   },
   "web.setup.storage.saveFailed": {
     "source": "698aa13f5cc53faf",
@@ -127840,10 +127432,9 @@
     "model": "claude-opus-5-5"
   },
   "web.setup.subtitles.lede": {
-    "source": "4939a4629925145c",
-    "value": "5090bfb2d5f55ec2",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "37a5fd66ec2bf0f9",
+    "value": "d8ea583e14a84f4b",
+    "by": "human"
   },
   "web.setup.subtitles.listLoadFailed": {
     "source": "0626e9825eae6481",
@@ -128584,10 +128175,9 @@
     "model": "claude-opus-5-5"
   },
   "web.subtitles.sync.failure.noAudio": {
-    "source": "43c56b4d2de666a9",
-    "value": "abf25e7bfa16a8cd",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "5a59b4b695702e04",
+    "value": "551cff961b49d147",
+    "by": "human"
   },
   "web.subtitles.sync.failure.subtitleChanged": {
     "source": "1dd61a59dcceb5cb",
@@ -130234,10 +129824,9 @@
     "model": "claude-opus-5-5"
   },
   "web.watchTogether.invite.body": {
-    "source": "2ce049021aa8342e",
-    "value": "723ed41210e53661",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "e2f0d7a087466a23",
+    "value": "be0dcd2f8dd99264",
+    "by": "human"
   },
   "web.watchTogether.invite.continueBrowser": {
     "source": "1b19f60b708ee7ed",
@@ -130258,10 +129847,9 @@
     "model": "claude-opus-5-5"
   },
   "web.watchTogether.invite.openApp": {
-    "source": "edfa0f785ddba85a",
-    "value": "2bf567328168e2e3",
-    "by": "opus",
-    "model": "claude-opus-5-5"
+    "source": "996445cf1c2055f5",
+    "value": "ba1da7d38c7ed208",
+    "by": "human"
   },
   "web.watchTogether.invite.title": {
     "source": "63c114046d2e8085",
