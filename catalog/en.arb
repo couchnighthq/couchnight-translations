@@ -163,7 +163,7 @@
       "android"
     ]
   },
-  "account.error.diagnosticsCleanupFailed": "You're signed out, but Silo couldn't erase local diagnostics. Remove this server in Settings > Accounts to retry cleanup.",
+  "account.error.diagnosticsCleanupFailed": "You're signed out, but CouchNight couldn't erase local diagnostics. Remove this server in Settings > Accounts to retry cleanup.",
   "@account.error.diagnosticsCleanupFailed": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): message in the Account Update alert when the sign-out finished but the diagnostics saved on the device couldn't be erased. Settings > Accounts names the settings page where servers are removed.",
     "x-platforms": [
@@ -177,14 +177,14 @@
       "apple"
     ]
   },
-  "account.error.removeServerFailed": "Silo couldn't remove the saved server. Please try again.",
+  "account.error.removeServerFailed": "CouchNight couldn't remove the saved server. Please try again.",
   "@account.error.removeServerFailed": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): message in the Account Update alert when removing a saved server, with its accounts, failed.",
     "x-platforms": [
       "apple"
     ]
   },
-  "account.error.signOutRefused": "Silo couldn't sign out of that account. Try again.",
+  "account.error.signOutRefused": "CouchNight couldn't sign out of that account. Try again.",
   "@account.error.signOutRefused": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): message in the Account Update alert when signing out of an account was refused and nothing changed.",
     "x-platforms": [
@@ -910,21 +910,21 @@
       "apple"
     ]
   },
-  "android.settings.appLanguageFooter": "The language of Silo’s menus and buttons for this profile, on every device. Audio, subtitle and metadata languages are separate settings.",
+  "android.settings.appLanguageFooter": "The language of CouchNight’s menus and buttons for this profile, on every device. Audio, subtitle and metadata languages are separate settings.",
   "@android.settings.appLanguageFooter": {
     "description": "Android phone and TV: help text under the App language setting (phone Settings → Interface, TV Settings → General).",
     "x-platforms": [
       "android"
     ]
   },
-  "app.name": "Silo",
+  "app.name": "CouchNight",
   "@app.name": {
     "description": "The app's name, shown on both phone and TV. Brand name, normally not translated.",
     "x-platforms": [
       "android"
     ]
   },
-  "apple.infoPlist.ios.nsLocalNetworkUsageDescription": "Silo uses your local network to find Silo servers, and to set up, find, and control Silo on your TV.",
+  "apple.infoPlist.ios.nsLocalNetworkUsageDescription": "CouchNight uses your local network to find Silo servers, and to set up, find, and control CouchNight on your TV.",
   "@apple.infoPlist.ios.nsLocalNetworkUsageDescription": {
     "description": "iOS permission prompt text the system shows when Silo first asks for this access. Keep it in step with iosApp/iosApp/Info.plist.",
     "x-platforms": [
@@ -932,7 +932,7 @@
     ],
     "x-plistKey": "NSLocalNetworkUsageDescription"
   },
-  "apple.infoPlist.macos.nsLocalNetworkUsageDescription": "Silo uses your local network to find Silo servers.",
+  "apple.infoPlist.macos.nsLocalNetworkUsageDescription": "CouchNight uses your local network to find Silo servers.",
   "@apple.infoPlist.macos.nsLocalNetworkUsageDescription": {
     "description": "macOS permission prompt text the system shows when Silo first asks for this access. Keep it in step with iosApp/macOS-Info.plist.",
     "x-platforms": [
@@ -940,7 +940,7 @@
     ],
     "x-plistKey": "NSLocalNetworkUsageDescription"
   },
-  "apple.infoPlist.tvos.nsLocalNetworkUsageDescription": "Silo uses your local network to find Silo servers, and to set up and control Silo on your Apple TV.",
+  "apple.infoPlist.tvos.nsLocalNetworkUsageDescription": "CouchNight uses your local network to find Silo servers, and to set up and control CouchNight on your Apple TV.",
   "@apple.infoPlist.tvos.nsLocalNetworkUsageDescription": {
     "description": "tvOS permission prompt text the system shows when Silo first asks for this access. Keep it in step with iosApp/iosApp/tvOS-Info.plist.",
     "x-platforms": [
@@ -2747,7 +2747,7 @@
       "android"
     ]
   },
-  "cast.picker.noneFound": "No Silo TVs Found",
+  "cast.picker.noneFound": "No CouchNight TVs Found",
   "@cast.picker.noneFound": {
     "description": "Android phone: Remote Control TV picker sheet; heading when the search found no TV running Silo. Apple iOS: Remote Control TV picker sheet; title of the empty state when no TV was found.",
     "x-platforms": [
@@ -2755,14 +2755,14 @@
       "android"
     ]
   },
-  "cast.picker.noneFoundHint": "Foreground Silo TVs on this network appear here.",
+  "cast.picker.noneFoundHint": "Foreground CouchNight TVs on this network appear here.",
   "@cast.picker.noneFoundHint": {
     "description": "Android phone: Remote Control TV picker sheet; hint under \"No Silo TVs Found\": TVs show up while Silo is open on them.",
     "x-platforms": [
       "android"
     ]
   },
-  "cast.picker.playOnSiloTv": "Play on Silo TV",
+  "cast.picker.playOnSiloTv": "Play on CouchNight TV",
   "@cast.picker.playOnSiloTv": {
     "description": "Android phone: Remote Control TV picker sheet; title when the sheet opens to send a title to a TV. Silo TV is the name of a TV running Silo.",
     "x-platforms": [
@@ -2804,7 +2804,7 @@
       "android"
     ]
   },
-  "cast.picker.rokuMissing": "{tv} isn't showing up. Open Silo on your Roku.",
+  "cast.picker.rokuMissing": "{tv} isn't showing up. Open CouchNight on your Roku.",
   "@cast.picker.rokuMissing": {
     "description": "Android phone: Remote Control TV picker sheet; note when the Roku the phone last used is not found. {tv}: the Roku's name.",
     "placeholders": {
@@ -2823,7 +2823,7 @@
       "android"
     ]
   },
-  "cast.picker.searching": "Searching for Silo TVs…",
+  "cast.picker.searching": "Searching for CouchNight TVs…",
   "@cast.picker.searching": {
     "description": "Android phone: Remote Control TV picker sheet; status while the phone looks for TVs running Silo. Apple iOS: Remote Control TV picker sheet while it searches.",
     "x-platforms": [
@@ -2846,7 +2846,7 @@
       "android"
     ]
   },
-  "cast.picker.updateTv": "Update Silo on this TV to use your profile",
+  "cast.picker.updateTv": "Update CouchNight on this TV to use your profile",
   "@cast.picker.updateTv": {
     "description": "Android phone: Remote Control TV picker sheet; line under a TV whose Silo app is too old. Apple iOS: Remote Control TV picker sheet; line under a TV whose Silo app is too old.",
     "x-platforms": [
@@ -3018,7 +3018,7 @@
       "android"
     ]
   },
-  "cast.remote.error.lostRoku": "Lost connection to {tv}. Open Silo on your Roku.",
+  "cast.remote.error.lostRoku": "Lost connection to {tv}. Open CouchNight on your Roku.",
   "@cast.remote.error.lostRoku": {
     "description": "Android phone: Remote Control error shown on the remote and the TV picker; the connection to a Roku dropped and reconnecting failed. {tv}: the Roku's name. Apple iOS: same Remote Control error on the remote after reconnecting to a Roku gave up.",
     "placeholders": {
@@ -3060,7 +3060,7 @@
       "android"
     ]
   },
-  "cast.remote.error.openSiloOnRoku": "Can't reach {tv}. Open Silo on your Roku.",
+  "cast.remote.error.openSiloOnRoku": "Can't reach {tv}. Open CouchNight on your Roku.",
   "@cast.remote.error.openSiloOnRoku": {
     "description": "Android phone: Remote Control error shown on the remote and the TV picker; the Roku did not answer, usually because the Silo app is not open on it. {tv}: the Roku's name.",
     "placeholders": {
@@ -3091,7 +3091,7 @@
       "android"
     ]
   },
-  "cast.remote.error.requiresPairing": "{tv} requires pairing. On the Roku, open Silo's profile menu, choose Connect a Phone, and scan its code with this phone's camera.",
+  "cast.remote.error.requiresPairing": "{tv} requires pairing. On the Roku, open CouchNight's profile menu, choose Connect a Phone, and scan its code with this phone's camera.",
   "@cast.remote.error.requiresPairing": {
     "description": "Android phone: Remote Control error shown on the remote and the TV picker; a Roku must be paired first. {tv}: the Roku's name. \"Connect a Phone\" is the name of the Roku app's menu item.",
     "placeholders": {
@@ -3158,7 +3158,7 @@
       "android"
     ]
   },
-  "cast.remote.error.updateBoth": "Update Silo on both devices to use Remote Control.",
+  "cast.remote.error.updateBoth": "Update CouchNight on both devices to use Remote Control.",
   "@cast.remote.error.updateBoth": {
     "description": "Android phone: Remote Control error shown on the remote and the TV picker; the phone and the TV speak different versions of the Remote Control protocol.",
     "x-platforms": [
@@ -4559,14 +4559,14 @@
       "apple"
     ]
   },
-  "collections.error.unconfirmedChange": "Silo couldn't confirm this change. Reload to check whether it was saved before trying again.",
+  "collections.error.unconfirmedChange": "CouchNight couldn't confirm this change. Reload to check whether it was saved before trying again.",
   "@collections.error.unconfirmedChange": {
     "description": "Apple iOS and tvOS: error in a collection or group sheet when the answer to an edit was lost. Reload is the button below it.",
     "x-platforms": [
       "apple"
     ]
   },
-  "collections.error.unconfirmedCreate": "Silo couldn't confirm this was created. Check the list before trying again.",
+  "collections.error.unconfirmedCreate": "CouchNight couldn't confirm this was created. Check the list before trying again.",
   "@collections.error.unconfirmedCreate": {
     "description": "Apple iOS and tvOS: error in the new-collection or new-group sheet when the answer to the create request was lost.",
     "x-platforms": [
@@ -5556,7 +5556,7 @@
       "roku"
     ]
   },
-  "companion.failed.update_required": "Update the server, or Silo on the phone, to sign in this Roku.",
+  "companion.failed.update_required": "Update the server, or CouchNight on the phone, to sign in this Roku.",
   "@companion.failed.update_required": {
     "description": "Roku error shown when the server or the phone app is too old for Roku sign-in. Silo is the app name.",
     "x-platforms": [
@@ -6366,7 +6366,7 @@
       "android"
     ]
   },
-  "connect.body": "Open Silo on a phone on this Wi-Fi network and choose {name}.",
+  "connect.body": "Open CouchNight on a phone on this Wi-Fi network and choose {name}.",
   "@connect.body": {
     "description": "Instruction on the Roku Connect a Phone screen. {name}: the name of this TV device as shown in the phone app.",
     "placeholders": {
@@ -6407,7 +6407,7 @@
       "roku"
     ]
   },
-  "connect.fallback": "Phone can't find this TV? Scan this code in the Silo app, or enter {address}.",
+  "connect.fallback": "Phone can't find this TV? Scan this code in the CouchNight app, or enter {address}.",
   "@connect.fallback": {
     "description": "Hint on the Roku Connect a Phone screen beside a QR code. {address}: the TV's network address and port to type in, such as 192.168.1.5:8080.",
     "placeholders": {
@@ -6419,7 +6419,7 @@
       "roku"
     ]
   },
-  "connect.headline": "Control Silo\nfrom your phone",
+  "connect.headline": "Control CouchNight\nfrom your phone",
   "@connect.headline": {
     "description": "Large headline on the Roku Connect a Phone screen. The line break is intentional.",
     "x-platforms": [
@@ -9837,7 +9837,7 @@
       "android"
     ]
   },
-  "diagnostics.capture.hostedFooter": "{days, plural, one {Reports include the Silo app version and build, Android version, device model, crash details, and diagnostic logs you review. A pseudonymous installation credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. Reports are never sent automatically and may be retained for up to # day.} other {Reports include the Silo app version and build, Android version, device model, crash details, and diagnostic logs you review. A pseudonymous installation credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. Reports are never sent automatically and may be retained for up to # days.}}",
+  "diagnostics.capture.hostedFooter": "{days, plural, one {Reports include the CouchNight app version and build, Android version, device model, crash details, and diagnostic logs you review. A pseudonymous installation credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. Reports are never sent automatically and may be retained for up to # day.} other {Reports include the CouchNight app version and build, Android version, device model, crash details, and diagnostic logs you review. A pseudonymous installation credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. Reports are never sent automatically and may be retained for up to # days.}}",
   "@diagnostics.capture.hostedFooter": {
     "description": "Android phone: privacy footer under the Diagnostics settings Capture section when reports go to Silo Diagnostics. {days}: how many days Silo Diagnostics may keep a report.",
     "placeholders": {
@@ -9849,7 +9849,7 @@
       "android"
     ]
   },
-  "diagnostics.capture.hostedFooterTv": "{days, plural, one {Reports include the Silo app version and build, Android version, device model, crash details, and diagnostic logs you review. A pseudonymous installation credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. Reports are never sent automatically and may be retained for up to # day. Full policy: {url}} other {Reports include the Silo app version and build, Android version, device model, crash details, and diagnostic logs you review. A pseudonymous installation credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. Reports are never sent automatically and may be retained for up to # days. Full policy: {url}}}",
+  "diagnostics.capture.hostedFooterTv": "{days, plural, one {Reports include the CouchNight app version and build, Android version, device model, crash details, and diagnostic logs you review. A pseudonymous installation credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. Reports are never sent automatically and may be retained for up to # day. Full policy: {url}} other {Reports include the CouchNight app version and build, Android version, device model, crash details, and diagnostic logs you review. A pseudonymous installation credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. Reports are never sent automatically and may be retained for up to # days. Full policy: {url}}}",
   "@diagnostics.capture.hostedFooterTv": {
     "description": "Android TV: privacy footer under the Diagnostics settings pane's Capture section when reports go to Silo Diagnostics. {days}: how many days Silo Diagnostics may keep a report; {url}: the privacy policy's web address, unchanged.",
     "placeholders": {
@@ -9914,7 +9914,7 @@
       "android"
     ]
   },
-  "diagnostics.consent.chooseDescription": "Choose what Silo should do when a crash, hang, or unclean shutdown report is available.",
+  "diagnostics.consent.chooseDescription": "Choose what CouchNight should do when a crash, hang, or unclean shutdown report is available.",
   "@diagnostics.consent.chooseDescription": {
     "description": "Apple TV Settings > Diagnostics > Crash Reports: explanation above the Ask, Always and Never choices.",
     "x-platforms": [
@@ -9930,7 +9930,7 @@
       "roku"
     ]
   },
-  "diagnostics.consent.message": "Silo sends a report to Silo Diagnostics, run by the Silo project, to help fix problems. It includes the app and Roku OS versions, device model, display and audio support, crash details, and this app’s logs from this launch and the one before. It leaves out your account, profile, server address, and library IDs. Reports are kept up to 30 days.",
+  "diagnostics.consent.message": "CouchNight sends a report to Silo Diagnostics, run by the Silo project, to help fix problems. It includes the app and Roku OS versions, device model, display and audio support, crash details, and this app’s logs from this launch and the one before. It leaves out your account, profile, server address, and library IDs. Reports are kept up to 30 days.",
   "@diagnostics.consent.message": {
     "description": "Body of the Roku diagnostics consent dialog, listing what the report includes and leaves out and how long it is kept.",
     "x-platforms": [
@@ -9980,7 +9980,7 @@
       "roku"
     ]
   },
-  "diagnostics.crash.title": "Silo Closed Unexpectedly",
+  "diagnostics.crash.title": "CouchNight Closed Unexpectedly",
   "@diagnostics.crash.title": {
     "description": "Title of the Roku dialog shown on launch after the app crashed.",
     "x-platforms": [
@@ -10139,7 +10139,7 @@
       "apple"
     ]
   },
-  "diagnostics.notice.keptRetry": "Report kept; Silo will retry.",
+  "diagnostics.notice.keptRetry": "Report kept; CouchNight will retry.",
   "@diagnostics.notice.keptRetry": {
     "description": "Apple Settings > Diagnostics (iPhone, iPad) and Apple TV Settings > Diagnostics: sending failed for a reason that may pass; the report stays on the device and is sent again later.",
     "x-platforms": [
@@ -10294,7 +10294,7 @@
       "android"
     ]
   },
-  "diagnostics.prompt.crashedCountHosted": "{count, plural, one {Silo crashed # time. You can review the report before sending it to the Silo Diagnostics team.} other {Silo crashed # times. You can review the reports before sending them to the Silo Diagnostics team.}}",
+  "diagnostics.prompt.crashedCountHosted": "{count, plural, one {CouchNight crashed # time. You can review the report before sending it to the Silo Diagnostics team.} other {CouchNight crashed # times. You can review the reports before sending them to the Silo Diagnostics team.}}",
   "@diagnostics.prompt.crashedCountHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when several reports of one kind are waiting: the app crashed this many times. Reports go to Silo Diagnostics, the Silo project's hosted service; Silo Diagnostics is a product name. {count}: how many reports (2 or more in practice).",
     "placeholders": {
@@ -10306,7 +10306,7 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.crashedCountSelfHosted": "{count, plural, one {Silo crashed # time. You can review the report before sending it to your server administrator.} other {Silo crashed # times. You can review the reports before sending them to your server administrator.}}",
+  "diagnostics.prompt.crashedCountSelfHosted": "{count, plural, one {CouchNight crashed # time. You can review the report before sending it to your server administrator.} other {CouchNight crashed # times. You can review the reports before sending them to your server administrator.}}",
   "@diagnostics.prompt.crashedCountSelfHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when several reports of one kind are waiting: the app crashed this many times. Reports go to the user's own Silo server, run by their server administrator. {count}: how many reports (2 or more in practice).",
     "placeholders": {
@@ -10318,14 +10318,14 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.crashedHosted": "Silo crashed recently. Sending a diagnostics report can help the Silo Diagnostics team understand what happened.",
+  "diagnostics.prompt.crashedHosted": "CouchNight crashed recently. Sending a diagnostics report can help the Silo Diagnostics team understand what happened.",
   "@diagnostics.prompt.crashedHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when one report is waiting. Reports go to Silo Diagnostics, the Silo project's hosted service; Silo Diagnostics is a product name.",
     "x-platforms": [
       "apple"
     ]
   },
-  "diagnostics.prompt.crashedSelfHosted": "Silo crashed recently. Sending a diagnostics report can help your server administrator understand what happened.",
+  "diagnostics.prompt.crashedSelfHosted": "CouchNight crashed recently. Sending a diagnostics report can help your server administrator understand what happened.",
   "@diagnostics.prompt.crashedSelfHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when one report is waiting. Reports go to the user's own Silo server, run by their server administrator.",
     "x-platforms": [
@@ -10346,7 +10346,7 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.manualCount": "{count, plural, one {Silo has # pending diagnostics report.} other {Silo has # pending diagnostics reports.}}",
+  "diagnostics.prompt.manualCount": "{count, plural, one {CouchNight has # pending diagnostics report.} other {CouchNight has # pending diagnostics reports.}}",
   "@diagnostics.prompt.manualCount": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when several manually captured reports are waiting. {count}: how many (2 or more in practice).",
     "placeholders": {
@@ -10358,14 +10358,14 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.manualOne": "Silo has a pending diagnostics report.",
+  "diagnostics.prompt.manualOne": "CouchNight has a pending diagnostics report.",
   "@diagnostics.prompt.manualOne": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when one manually captured report is waiting.",
     "x-platforms": [
       "apple"
     ]
   },
-  "diagnostics.prompt.mixedCount": "{count, plural, one {Silo has # pending report covering {types}. You can review it before sending.} other {Silo has # pending reports covering {types}. You can review them before sending.}}",
+  "diagnostics.prompt.mixedCount": "{count, plural, one {CouchNight has # pending report covering {types}. You can review it before sending.} other {CouchNight has # pending reports covering {types}. You can review them before sending.}}",
   "@diagnostics.prompt.mixedCount": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when waiting reports are of different kinds. {count}: how many reports (2 or more in practice). {types}: a comma-separated list of report kinds, each one of the diagnostics.prompt.type.* phrases, such as \"a crash, an unclean shutdown\".",
     "placeholders": {
@@ -10380,7 +10380,7 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.notRespondingCountHosted": "{count, plural, one {Silo was not responding # time. You can review the report before sending it to the Silo Diagnostics team.} other {Silo was not responding # times. You can review the reports before sending them to the Silo Diagnostics team.}}",
+  "diagnostics.prompt.notRespondingCountHosted": "{count, plural, one {CouchNight was not responding # time. You can review the report before sending it to the Silo Diagnostics team.} other {CouchNight was not responding # times. You can review the reports before sending them to the Silo Diagnostics team.}}",
   "@diagnostics.prompt.notRespondingCountHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when several reports of one kind are waiting: the app stopped responding this many times. Reports go to Silo Diagnostics, the Silo project's hosted service; Silo Diagnostics is a product name. {count}: how many reports (2 or more in practice).",
     "placeholders": {
@@ -10392,7 +10392,7 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.notRespondingCountSelfHosted": "{count, plural, one {Silo was not responding # time. You can review the report before sending it to your server administrator.} other {Silo was not responding # times. You can review the reports before sending them to your server administrator.}}",
+  "diagnostics.prompt.notRespondingCountSelfHosted": "{count, plural, one {CouchNight was not responding # time. You can review the report before sending it to your server administrator.} other {CouchNight was not responding # times. You can review the reports before sending them to your server administrator.}}",
   "@diagnostics.prompt.notRespondingCountSelfHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when several reports of one kind are waiting: the app stopped responding this many times. Reports go to the user's own Silo server, run by their server administrator. {count}: how many reports (2 or more in practice).",
     "placeholders": {
@@ -10404,21 +10404,21 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.notRespondingHosted": "Silo was not responding recently. Sending a diagnostics report can help the Silo Diagnostics team understand what happened.",
+  "diagnostics.prompt.notRespondingHosted": "CouchNight was not responding recently. Sending a diagnostics report can help the Silo Diagnostics team understand what happened.",
   "@diagnostics.prompt.notRespondingHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when one report is waiting. Reports go to Silo Diagnostics, the Silo project's hosted service; Silo Diagnostics is a product name.",
     "x-platforms": [
       "apple"
     ]
   },
-  "diagnostics.prompt.notRespondingSelfHosted": "Silo was not responding recently. Sending a diagnostics report can help your server administrator understand what happened.",
+  "diagnostics.prompt.notRespondingSelfHosted": "CouchNight was not responding recently. Sending a diagnostics report can help your server administrator understand what happened.",
   "@diagnostics.prompt.notRespondingSelfHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when one report is waiting. Reports go to the user's own Silo server, run by their server administrator.",
     "x-platforms": [
       "apple"
     ]
   },
-  "diagnostics.prompt.privacyNotice": "The report includes the Silo app version and build, Android version, device model, crash details, and diagnostic logs. Its pseudonymous credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. It never sends automatically and may be retained for up to 30 days.",
+  "diagnostics.prompt.privacyNotice": "The report includes the CouchNight app version and build, Android version, device model, crash details, and diagnostic logs. Its pseudonymous credential is not linked to an account on your self-hosted server. Username, email, profile, server address, and playback session IDs are omitted. It never sends automatically and may be retained for up to 30 days.",
   "@diagnostics.prompt.privacyNotice": {
     "description": "Android phone and TV: privacy notice in the crash prompt when the report would go to Silo Diagnostics.",
     "x-platforms": [
@@ -10493,7 +10493,7 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.title": "Silo encountered a problem",
+  "diagnostics.prompt.title": "CouchNight encountered a problem",
   "@diagnostics.prompt.title": {
     "description": "Android phone and TV: title of the prompt shown after a crash or freeze, offering to review and send a diagnostics report.",
     "x-platforms": [
@@ -10514,7 +10514,7 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.type.notResponding": "a period when Silo was not responding",
+  "diagnostics.prompt.type.notResponding": "a period when CouchNight was not responding",
   "@diagnostics.prompt.type.notResponding": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: phrase for one report kind inside the list in diagnostics.prompt.mixedCount. Lowercase, to read inside a sentence.",
     "x-platforms": [
@@ -10528,7 +10528,7 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.uncleanShutdownCountHosted": "{count, plural, one {Silo did not shut down cleanly # time. You can review the report before sending it to the Silo Diagnostics team.} other {Silo did not shut down cleanly # times. You can review the reports before sending them to the Silo Diagnostics team.}}",
+  "diagnostics.prompt.uncleanShutdownCountHosted": "{count, plural, one {CouchNight did not shut down cleanly # time. You can review the report before sending it to the Silo Diagnostics team.} other {CouchNight did not shut down cleanly # times. You can review the reports before sending them to the Silo Diagnostics team.}}",
   "@diagnostics.prompt.uncleanShutdownCountHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when several reports of one kind are waiting: the app did not shut down cleanly this many times. Reports go to Silo Diagnostics, the Silo project's hosted service; Silo Diagnostics is a product name. {count}: how many reports (2 or more in practice).",
     "placeholders": {
@@ -10540,7 +10540,7 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.uncleanShutdownCountSelfHosted": "{count, plural, one {Silo did not shut down cleanly # time. You can review the report before sending it to your server administrator.} other {Silo did not shut down cleanly # times. You can review the reports before sending them to your server administrator.}}",
+  "diagnostics.prompt.uncleanShutdownCountSelfHosted": "{count, plural, one {CouchNight did not shut down cleanly # time. You can review the report before sending it to your server administrator.} other {CouchNight did not shut down cleanly # times. You can review the reports before sending them to your server administrator.}}",
   "@diagnostics.prompt.uncleanShutdownCountSelfHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when several reports of one kind are waiting: the app did not shut down cleanly this many times. Reports go to the user's own Silo server, run by their server administrator. {count}: how many reports (2 or more in practice).",
     "placeholders": {
@@ -10552,14 +10552,14 @@
       "apple"
     ]
   },
-  "diagnostics.prompt.uncleanShutdownHosted": "Silo did not shut down cleanly last time. Sending a diagnostics report can help the Silo Diagnostics team understand what happened.",
+  "diagnostics.prompt.uncleanShutdownHosted": "CouchNight did not shut down cleanly last time. Sending a diagnostics report can help the Silo Diagnostics team understand what happened.",
   "@diagnostics.prompt.uncleanShutdownHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when one report is waiting. Reports go to Silo Diagnostics, the Silo project's hosted service; Silo Diagnostics is a product name.",
     "x-platforms": [
       "apple"
     ]
   },
-  "diagnostics.prompt.uncleanShutdownSelfHosted": "Silo did not shut down cleanly last time. Sending a diagnostics report can help your server administrator understand what happened.",
+  "diagnostics.prompt.uncleanShutdownSelfHosted": "CouchNight did not shut down cleanly last time. Sending a diagnostics report can help your server administrator understand what happened.",
   "@diagnostics.prompt.uncleanShutdownSelfHosted": {
     "description": "Apple diagnostics prompt (iPhone, iPad, Apple TV), shown after a problem report is captured: message when one report is waiting. Reports go to the user's own Silo server, run by their server administrator.",
     "x-platforms": [
@@ -11957,7 +11957,7 @@
       "android"
     ]
   },
-  "downloads.error.monitoringUncertain": "Silo couldn't confirm the monitoring change. Check this series again once you're back online.",
+  "downloads.error.monitoringUncertain": "CouchNight couldn't confirm the monitoring change. Check this series again once you're back online.",
   "@downloads.error.monitoringUncertain": {
     "description": "Apple iOS/macOS: error message in the series download sheet when the connection dropped while saving monitoring.",
     "x-platforms": [
@@ -12021,7 +12021,7 @@
       "android"
     ]
   },
-  "downloads.error.registrationUncertain": "Silo couldn't confirm the download started. It will appear in Downloads if the server created it.",
+  "downloads.error.registrationUncertain": "CouchNight couldn't confirm the download started. It will appear in Downloads if the server created it.",
   "@downloads.error.registrationUncertain": {
     "description": "Apple iOS/macOS: error message when the connection dropped while starting a download.",
     "x-platforms": [
@@ -12199,7 +12199,7 @@
       "apple"
     ]
   },
-  "downloads.manager.backgroundFootnote": "Downloads keep going when you leave Silo or lock your phone. Closing Silo from the app switcher pauses them until you open it again.",
+  "downloads.manager.backgroundFootnote": "Downloads keep going when you leave CouchNight or lock your phone. Closing CouchNight from the app switcher pauses them until you open it again.",
   "@downloads.manager.backgroundFootnote": {
     "description": "Apple iOS/macOS: Downloads tab (page on macOS); iPhone/iPad note under the downloads in progress.",
     "x-platforms": [
@@ -14205,7 +14205,7 @@
       "apple"
     ]
   },
-  "downloads.settings.heldProgressFooter": "{count, plural, one {{count_text} offline watch position may not have reached the server. Silo won't send them again. Playing the download again replaces them.} other {{count_text} offline watch positions may not have reached the server. Silo won't send them again. Playing the download again replaces them.}}",
+  "downloads.settings.heldProgressFooter": "{count, plural, one {{count_text} offline watch position may not have reached the server. CouchNight won't send them again. Playing the download again replaces them.} other {{count_text} offline watch positions may not have reached the server. CouchNight won't send them again. Playing the download again replaces them.}}",
   "@downloads.settings.heldProgressFooter": {
     "description": "Apple iOS/macOS: Downloads settings screen; footer of Offline Progress. {count}: how many; {count_text}: the same number as written by the app (a count that can pass 999 goes in as text).",
     "placeholders": {
@@ -14241,7 +14241,7 @@
       "apple"
     ]
   },
-  "downloads.settings.oldVersion": "Not used by this version of Silo",
+  "downloads.settings.oldVersion": "Not used by this version of CouchNight",
   "@downloads.settings.oldVersion": {
     "description": "Apple iOS/macOS: Downloads settings screen; Other Download Data row detail: data left by an older version of the app.",
     "x-platforms": [
@@ -14255,7 +14255,7 @@
       "apple"
     ]
   },
-  "downloads.settings.otherDataFooter": "Saved for other servers, other profiles, or by other versions of Silo. It doesn't appear in Downloads for this profile.",
+  "downloads.settings.otherDataFooter": "Saved for other servers, other profiles, or by other versions of CouchNight. It doesn't appear in Downloads for this profile.",
   "@downloads.settings.otherDataFooter": {
     "description": "Apple iOS/macOS: Downloads settings screen; footer of the Other Download Data section.",
     "x-platforms": [
@@ -15294,7 +15294,7 @@
       "apple"
     ]
   },
-  "errors.apple.servers.persistenceFailed": "Silo couldn't save the server list. Please try again.",
+  "errors.apple.servers.persistenceFailed": "CouchNight couldn't save the server list. Please try again.",
   "@errors.apple.servers.persistenceFailed": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error on the server list and server setup screens when the list of saved servers could not be stored on the device.",
     "x-platforms": [
@@ -15308,14 +15308,14 @@
       "apple"
     ]
   },
-  "errors.apple.subtitles.jobOutcomeUnknown": "Silo couldn't confirm that the subtitle job started. If it did, the subtitles will appear in the subtitle list when it finishes.",
+  "errors.apple.subtitles.jobOutcomeUnknown": "CouchNight couldn't confirm that the subtitle job started. If it did, the subtitles will appear in the subtitle list when it finishes.",
   "@errors.apple.subtitles.jobOutcomeUnknown": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error on the AI subtitle creation screen when the server's answer to starting a subtitle job was lost or unusable.",
     "x-platforms": [
       "apple"
     ]
   },
-  "errors.apple.subtitles.jobUnresolved": "An earlier request for these subtitles may still be running, so Silo didn't send it again.",
+  "errors.apple.subtitles.jobUnresolved": "An earlier request for these subtitles may still be running, so CouchNight didn't send it again.",
   "@errors.apple.subtitles.jobUnresolved": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error on the AI subtitle creation screen when an identical earlier request has no confirmed result, so the new one was held.",
     "x-platforms": [
@@ -16140,7 +16140,7 @@
       "apple"
     ]
   },
-  "firstRun.tour.error.unsupportedSetting": "This version of Silo cannot save the {setting} setting yet.",
+  "firstRun.tour.error.unsupportedSetting": "This version of CouchNight cannot save the {setting} setting yet.",
   "@firstRun.tour.error.unsupportedSetting": {
     "description": "Apple first-run feature tour: error when a tour step asks to change a setting this app version can't write. {setting}: the setting's technical key as the server sent it (for example playback.quality).",
     "placeholders": {
@@ -18894,7 +18894,7 @@
       "roku"
     ]
   },
-  "launch.offer.body": "Silo can skip Who's Watching and open this profile when it starts on this Roku. You can change this later in Settings > General > Profile Selection.",
+  "launch.offer.body": "CouchNight can skip Who's Watching and open this profile when it starts on this Roku. You can change this later in Settings > General > Profile Selection.",
   "@launch.offer.body": {
     "description": "Body of the Roku auto-open dialog. Mentions a path in Roku settings, Settings > General > Profile Selection; keep that path consistent with the app's settings labels.",
     "x-platforms": [
@@ -20703,7 +20703,7 @@
       "roku"
     ]
   },
-  "newProfile.unconfirmed.body": "Silo didn't get an answer from the server. Check the profile list before trying again.",
+  "newProfile.unconfirmed.body": "CouchNight didn't get an answer from the server. Check the profile list before trying again.",
   "@newProfile.unconfirmed.body": {
     "description": "Body of the Roku dialog shown when the create-profile request got no server reply; advises checking the profile list before retrying. Apple (iPhone, iPad, Mac, Apple TV): same alert body on the New Profile form.",
     "x-platforms": [
@@ -20825,7 +20825,7 @@
       "android"
     ]
   },
-  "notifications.channel.description": "Private Silo notification alerts",
+  "notifications.channel.description": "Private CouchNight notification alerts",
   "@notifications.channel.description": {
     "description": "Phone: description of Silo's notification channel, shown in the system's app notification settings.",
     "x-platforms": [
@@ -20942,28 +20942,28 @@
       "android"
     ]
   },
-  "notifications.push.episodeBody": "Open Silo to watch.",
+  "notifications.push.episodeBody": "Open CouchNight to watch.",
   "@notifications.push.episodeBody": {
     "description": "Phone: body of a new-episode push notification when the episode number and title are unknown.",
     "x-platforms": [
       "android"
     ]
   },
-  "notifications.push.genericBody": "Open Silo to check notifications.",
+  "notifications.push.genericBody": "Open CouchNight to check notifications.",
   "@notifications.push.genericBody": {
     "description": "Phone: body of a push notification whose content the app could not load or attribute to a profile.",
     "x-platforms": [
       "android"
     ]
   },
-  "notifications.push.genericTitle": "Silo notification",
+  "notifications.push.genericTitle": "CouchNight notification",
   "@notifications.push.genericTitle": {
     "description": "Phone: title of a push notification whose content the app could not load or attribute to a profile.",
     "x-platforms": [
       "android"
     ]
   },
-  "notifications.push.otherBody": "Open Silo to view it.",
+  "notifications.push.otherBody": "Open CouchNight to view it.",
   "@notifications.push.otherBody": {
     "description": "Phone: body of a push notification of a type the app does not know, when it carries no text of its own.",
     "x-platforms": [
@@ -21800,7 +21800,7 @@
       "apple"
     ]
   },
-  "pairing.error.updateBoth": "Update Silo on both devices to continue.",
+  "pairing.error.updateBoth": "Update CouchNight on both devices to continue.",
   "@pairing.error.updateBoth": {
     "description": "Apple (iPhone, iPad) nearby-TV pairing card: error when the phone and TV app versions can't pair with each other.",
     "x-platforms": [
@@ -21895,7 +21895,7 @@
       "android"
     ]
   },
-  "pairing.failure.updateRequired": "{server} or the Silo app on {tv} needs an update first.",
+  "pairing.failure.updateRequired": "{server} or the CouchNight app on {tv} needs an update first.",
   "@pairing.failure.updateRequired": {
     "description": "Phone and tablet: nearby-TV setup card, when the server or the TV app is too old. {server}: the server name, {tv}: the TV's name.",
     "placeholders": {
@@ -22043,7 +22043,7 @@
       "apple"
     ]
   },
-  "pairing.summary.updateRequired": "{server}: the server or Silo needs to be updated first.",
+  "pairing.summary.updateRequired": "{server}: the server or CouchNight needs to be updated first.",
   "@pairing.summary.updateRequired": {
     "description": "Apple (iPhone, iPad) nearby-TV pairing card: result line when the server or an app is too old. {server}: the server's name, followed by \" — \" and the account name when there is one (for example Home — sam).",
     "placeholders": {
@@ -22878,7 +22878,7 @@
       "apple"
     ]
   },
-  "pin.error.missingProof": "Silo couldn't verify that profile's PIN. Please try again.",
+  "pin.error.missingProof": "CouchNight couldn't verify that profile's PIN. Please try again.",
   "@pin.error.missingProof": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error shown when the server asks for a profile PIN check that the app could not complete.",
     "x-platforms": [
@@ -23066,14 +23066,14 @@
       "apple"
     ]
   },
-  "player.aiTranslate.explainer": "Pick a language. Silo translates an existing subtitle when it can, or transcribes the audio.",
+  "player.aiTranslate.explainer": "Pick a language. CouchNight translates an existing subtitle when it can, or transcribes the audio.",
   "@player.aiTranslate.explainer": {
     "description": "Apple iOS: footer under the language list of the iPhone and iPad AI subtitles sheet. Silo is the app name.",
     "x-platforms": [
       "apple"
     ]
   },
-  "player.aiTranslate.explainerShort": "Choose a language. Silo translates existing subtitles or transcribes the audio.",
+  "player.aiTranslate.explainerShort": "Choose a language. CouchNight translates existing subtitles or transcribes the audio.",
   "@player.aiTranslate.explainerShort": {
     "description": "Apple tvOS: AI subtitles panel subheading above the language list. Silo is the app name.",
     "x-platforms": [
@@ -23895,21 +23895,21 @@
       "apple"
     ]
   },
-  "player.error.connectionLost": "Connection lost\nSilo couldn't reconnect to the server. Check your connection, then try again to continue where you left off.",
+  "player.error.connectionLost": "Connection lost\nCouchNight couldn't reconnect to the server. Check your connection, then try again to continue where you left off.",
   "@player.error.connectionLost": {
     "description": "Apple iOS/tvOS/macOS: video player error screen after reconnecting to the server failed; the first line is a heading, the second the explanation, shown above a Try again button.",
     "x-platforms": [
       "apple"
     ]
   },
-  "player.error.couldNotStart": "Silo couldn’t start this video. Go back and choose it again.",
+  "player.error.couldNotStart": "CouchNight couldn’t start this video. Go back and choose it again.",
   "@player.error.couldNotStart": {
     "description": "Apple iOS: player error screen; guidance when no retry is offered.",
     "x-platforms": [
       "apple"
     ]
   },
-  "player.error.couldNotStartRetry": "Silo couldn’t start this video. Try again, or go back and choose it again.",
+  "player.error.couldNotStartRetry": "CouchNight couldn’t start this video. Try again, or go back and choose it again.",
   "@player.error.couldNotStartRetry": {
     "description": "Apple iOS: player error screen; guidance when a retry is offered.",
     "x-platforms": [
@@ -27481,7 +27481,7 @@
       "android"
     ]
   },
-  "player.subtitleSync.failureNoAudio": "This video has no audio Silo can read.",
+  "player.subtitleSync.failureNoAudio": "This video has no audio CouchNight can read.",
   "@player.subtitleSync.failureNoAudio": {
     "description": "Apple iOS/tvOS/macOS: why a subtitle sync failed, in the sync card and under the timing actions. Shown under the selected subtitle's timing actions in the player: the iOS Audio & Subtitles sheet, the macOS player options panel and the tvOS info panel's Subtitles tab. Android phone and TV player subtitle timing: same reason under the timing actions and on the sync card.",
     "x-platforms": [
@@ -27908,7 +27908,7 @@
       "android"
     ]
   },
-  "player.subtitleTools.lostTrack": "Silo lost track of this subtitle job. If it finishes, the subtitles will appear in the subtitle list.",
+  "player.subtitleTools.lostTrack": "CouchNight lost track of this subtitle job. If it finishes, the subtitles will appear in the subtitle list.",
   "@player.subtitleTools.lostTrack": {
     "description": "Apple iOS/tvOS/macOS: AI subtitle error in the Translate with AI menu and player notice when the app can no longer follow a running job.",
     "x-platforms": [
@@ -29611,7 +29611,7 @@
       "apple"
     ]
   },
-  "profiles.error.createUnfinished": "Silo couldn't finish creating the profile. Please try selecting it again.",
+  "profiles.error.createUnfinished": "CouchNight couldn't finish creating the profile. Please try selecting it again.",
   "@profiles.error.createUnfinished": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error on Who's watching? when a new profile was created but the app could not finish switching back from the primary profile.",
     "x-platforms": [
@@ -29731,7 +29731,7 @@
       "android"
     ]
   },
-  "profiles.error.rememberFailed": "Silo couldn't securely remember this profile. Please try again.",
+  "profiles.error.rememberFailed": "CouchNight couldn't securely remember this profile. Please try again.",
   "@profiles.error.rememberFailed": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error shown when the app could not save the chosen profile's session securely on the device.",
     "x-platforms": [
@@ -29947,14 +29947,14 @@
       "android"
     ]
   },
-  "profiles.rememberOffer.body": "Silo can skip Who's Watching and open this profile when it starts on this TV. You can change this later in Settings > General > Profile Selection.",
+  "profiles.rememberOffer.body": "CouchNight can skip Who's Watching and open this profile when it starts on this TV. You can change this later in Settings > General > Profile Selection.",
   "@profiles.rememberOffer.body": {
     "description": "TV: body of the dialog offering to open the chosen profile automatically. Settings > General > Profile Selection is a path in the TV settings; keep it consistent with those labels.",
     "x-platforms": [
       "android"
     ]
   },
-  "profiles.rememberOffer.bodyAppleTv": "Silo can skip Who's Watching and open this profile when it starts on this Apple TV. You can change this later in Settings > General > Profile Selection.",
+  "profiles.rememberOffer.bodyAppleTv": "CouchNight can skip Who's Watching and open this profile when it starts on this Apple TV. You can change this later in Settings > General > Profile Selection.",
   "@profiles.rememberOffer.bodyAppleTv": {
     "description": "Apple TV: body of the dialog offering to open the chosen profile automatically. Settings > General > Profile Selection is a path in the Apple TV app's settings; keep it consistent with those labels.",
     "x-platforms": [
@@ -30670,7 +30670,7 @@
       "apple"
     ]
   },
-  "remote.battery.message": "Allow Silo to run without battery restrictions so Remote Control can stay connected after you leave the app. In Battery optimization, choose Silo and set it to Not optimized.",
+  "remote.battery.message": "Allow CouchNight to run without battery restrictions so Remote Control can stay connected after you leave the app. In Battery optimization, choose CouchNight and set it to Not optimized.",
   "@remote.battery.message": {
     "description": "Body of a phone dialog explaining that battery restrictions can disconnect Remote Control (controlling a TV or player from the phone) once the app is in the background. Names the system settings entries to choose.",
     "x-platforms": [
@@ -30733,7 +30733,7 @@
       "apple"
     ]
   },
-  "remote.error.pairingRefused": "The TV didn't accept this iPhone's pairing. On the TV, open Connect a Phone in Silo and scan its code again.",
+  "remote.error.pairingRefused": "The TV didn't accept this iPhone's pairing. On the TV, open Connect a Phone in CouchNight and scan its code again.",
   "@remote.error.pairingRefused": {
     "description": "Apple iOS: Remote Control error when a paired Roku refuses the phone's pairing key. Keep \"Connect a Phone\" as the Roku's menu item is named.",
     "x-platforms": [
@@ -30773,7 +30773,7 @@
       "apple"
     ]
   },
-  "remote.error.requiresPairing": "{tv} requires pairing. On the Roku, open Connect a Phone in Silo's profile menu and scan its code with this iPhone's camera.",
+  "remote.error.requiresPairing": "{tv} requires pairing. On the Roku, open Connect a Phone in CouchNight's profile menu and scan its code with this iPhone's camera.",
   "@remote.error.requiresPairing": {
     "description": "Apple iOS: Remote Control error on the remote when a Roku must be paired first. Keep \"Connect a Phone\" as the Roku's menu item is named. 1: the Roku's name.",
     "placeholders": {
@@ -30804,7 +30804,7 @@
       "apple"
     ]
   },
-  "remote.error.unreachableRoku": "Couldn't reach {tv}. Open Silo on your Roku.",
+  "remote.error.unreachableRoku": "Couldn't reach {tv}. Open CouchNight on your Roku.",
   "@remote.error.unreachableRoku": {
     "description": "Apple iOS: Remote Control error on the remote when a Roku does not answer. 1: the Roku's name.",
     "placeholders": {
@@ -30816,7 +30816,7 @@
       "apple"
     ]
   },
-  "remote.error.updateTv": "Update Silo on the TV to play with your profile.",
+  "remote.error.updateTv": "Update CouchNight on the TV to play with your profile.",
   "@remote.error.updateTv": {
     "description": "Apple iOS: Remote Control error when the TV's Silo app is too old to take the phone's profile.",
     "x-platforms": [
@@ -30837,14 +30837,14 @@
       "apple"
     ]
   },
-  "remote.picker.noneFoundHint": "TVs on this server appear here while Silo is open on them. On a Roku, open Silo with the Roku remote.",
+  "remote.picker.noneFoundHint": "TVs on this server appear here while CouchNight is open on them. On a Roku, open CouchNight with the Roku remote.",
   "@remote.picker.noneFoundHint": {
     "description": "Apple iOS: Remote Control TV picker sheet; text under \"No Silo TVs Found\".",
     "x-platforms": [
       "apple"
     ]
   },
-  "remote.picker.rokuMissing": "Don't see {tv}? Open Silo on your Roku.",
+  "remote.picker.rokuMissing": "Don't see {tv}? Open CouchNight on your Roku.",
   "@remote.picker.rokuMissing": {
     "description": "Apple iOS: Remote Control TV picker sheet; hint when the Roku the phone last controlled did not turn up. 1: the Roku's name.",
     "placeholders": {
@@ -30882,7 +30882,7 @@
       "apple"
     ]
   },
-  "remote.reconnect.rokuHint": "Make sure Silo is open on the Roku and it's on the same network.",
+  "remote.reconnect.rokuHint": "Make sure CouchNight is open on the Roku and it's on the same network.",
   "@remote.reconnect.rokuHint": {
     "description": "Apple iOS: Remote Control remote; hint under \"Reconnecting to …\" when the TV is a Roku.",
     "x-platforms": [
@@ -32761,7 +32761,7 @@
       "roku"
     ]
   },
-  "search.initial": "Search Silo",
+  "search.initial": "Search CouchNight",
   "@search.initial": {
     "description": "Heading of the search screen before the user types anything.",
     "x-platforms": [
@@ -33039,7 +33039,7 @@
       "android"
     ]
   },
-  "search.voiceMicPermissionTv": "Allow microphone access for Silo in Settings to use voice search.",
+  "search.voiceMicPermissionTv": "Allow microphone access for CouchNight in Settings to use voice search.",
   "@search.voiceMicPermissionTv": {
     "description": "Android TV: voice search dialog on devices that use the older speech recognizer: shown when Silo doesn't have microphone permission. 'Settings' is the device's Settings app.",
     "x-platforms": [
@@ -33060,7 +33060,7 @@
       "android"
     ]
   },
-  "search.voicePrompt": "Search Silo",
+  "search.voicePrompt": "Search CouchNight",
   "@search.voicePrompt": {
     "description": "Android phone: prompt the system speech recognizer shows while listening for a spoken search.",
     "x-platforms": [
@@ -33350,7 +33350,7 @@
       "roku"
     ]
   },
-  "servers.remove.failedToast": "Silo couldn't remove the saved server. Please try again.",
+  "servers.remove.failedToast": "CouchNight couldn't remove the saved server. Please try again.",
   "@servers.remove.failedToast": {
     "description": "Toast on Android TV (and error on Apple TV) shown when removing a saved server did not finish. On Android TV it appears when removing from Settings → Accounts or Sign Out & Remove Server.",
     "x-platforms": [
@@ -33464,7 +33464,7 @@
       "android"
     ]
   },
-  "servers.rename.saveFailed": "Silo couldn't save the server name. Please try again.",
+  "servers.rename.saveFailed": "CouchNight couldn't save the server name. Please try again.",
   "@servers.rename.saveFailed": {
     "description": "Apple: error shown when the name typed in the rename-server prompt could not be saved.",
     "x-platforms": [
@@ -33704,7 +33704,7 @@
       "apple"
     ]
   },
-  "settings.about.openSourceFooter": "Silo's license, and the licenses and exact source revisions of the code built into it.",
+  "settings.about.openSourceFooter": "CouchNight's license, and the licenses and exact source revisions of the code built into it.",
   "@settings.about.openSourceFooter": {
     "description": "Apple Settings > About > Acknowledgements (iPhone, iPad, Mac): explanation under the Open Source Licenses row.",
     "x-platforms": [
@@ -33755,7 +33755,7 @@
       "android"
     ]
   },
-  "settings.about.trademarkNotice": "These names and logos belong to their owners. Silo is not affiliated with or endorsed by them.",
+  "settings.about.trademarkNotice": "These names and logos belong to their owners. CouchNight is not affiliated with or endorsed by them.",
   "@settings.about.trademarkNotice": {
     "description": "Apple Acknowledgements (all Apple apps): notice under the list of outside services (TMDB, IMDb, Rotten Tomatoes and others).",
     "x-platforms": [
@@ -34094,7 +34094,7 @@
       "android"
     ]
   },
-  "settings.appLanguage.footer": "The language of Silo’s menus and buttons on this profile. Audio and subtitle languages are set in Playback.",
+  "settings.appLanguage.footer": "The language of CouchNight’s menus and buttons on this profile. Audio and subtitle languages are set in Playback.",
   "@settings.appLanguage.footer": {
     "description": "Apple Settings > General: explanation under the App Language picker. Playback is the name of the Playback settings page.",
     "x-platforms": [
@@ -34161,7 +34161,7 @@
       "apple"
     ]
   },
-  "settings.appLanguage.unshippedFooter": "Silo isn’t available in {language} yet, so it uses the device language.",
+  "settings.appLanguage.unshippedFooter": "CouchNight isn’t available in {language} yet, so it uses the device language.",
   "@settings.appLanguage.unshippedFooter": {
     "description": "Apple Settings > General: explanation under the App Language picker when the profile chose a language this app version doesn't include. {language}: that language's own name, such as Italiano.",
     "placeholders": {
@@ -34247,7 +34247,7 @@
       "apple"
     ]
   },
-  "settings.bufferingQuality.description": "What Silo does on Auto when playback keeps buffering. Silo always asks before lowering a quality you picked.",
+  "settings.bufferingQuality.description": "What CouchNight does on Auto when playback keeps buffering. CouchNight always asks before lowering a quality you picked.",
   "@settings.bufferingQuality.description": {
     "description": "Help text under the Android Lower quality when buffering setting, explaining what Auto does and that a quality the user picked always prompts first. Apple Settings > Playback (iPhone, iPad, Mac) and Apple TV Settings > Playback: sentence in the quality footer.",
     "x-platforms": [
@@ -35172,7 +35172,7 @@
       "android"
     ]
   },
-  "settings.episodes.footer": "Rewind on Resume skips back when you return to a partly watched title. Still Watching Prompt sets how many episodes play in a row before Silo asks whether you're still watching.",
+  "settings.episodes.footer": "Rewind on Resume skips back when you return to a partly watched title. Still Watching Prompt sets how many episodes play in a row before CouchNight asks whether you're still watching.",
   "@settings.episodes.footer": {
     "description": "Android phone and TV. Phone: footer under Episodes on Settings → Playback. Rewind on Resume and Still Watching Prompt name the rows settings.playback.resumeRewind and settings.playback.stillWatching. TV: Settings > Playback > Episodes: help text. Rewind on Resume and Still Watching Prompt are row names above it.",
     "x-platforms": [
@@ -35281,28 +35281,28 @@
       "apple"
     ]
   },
-  "settings.general.pairingSeparate": "Silo keeps a separate profile pairing for this Apple TV user. Switch users in Control Center to view or change the pairing available to another user.",
+  "settings.general.pairingSeparate": "CouchNight keeps a separate profile pairing for this Apple TV user. Switch users in Control Center to view or change the pairing available to another user.",
   "@settings.general.pairingSeparate": {
     "description": "Apple TV Settings > General: explanation under Paired Silo Profile when tvOS keeps separate app data for each Apple TV user. Control Center is the tvOS panel's name.",
     "x-platforms": [
       "apple"
     ]
   },
-  "settings.general.pairingSeparateAskEveryTime": "Silo keeps a separate profile pairing for this Apple TV user. Switch users in Control Center to view or change the pairing available to another user. Ask Every Time is on, so Silo will still show Who's Watching at launch.",
+  "settings.general.pairingSeparateAskEveryTime": "CouchNight keeps a separate profile pairing for this Apple TV user. Switch users in Control Center to view or change the pairing available to another user. Ask Every Time is on, so CouchNight will still show Who's Watching at launch.",
   "@settings.general.pairingSeparateAskEveryTime": {
     "description": "Apple TV Settings > General: explanation under Paired Silo Profile when tvOS keeps separate app data for each Apple TV user and Profile Selection is Every Time. Control Center is the tvOS panel's name; Ask Every Time names the Every Time choice; Who's Watching is the profile picker screen.",
     "x-platforms": [
       "apple"
     ]
   },
-  "settings.general.pairingShared": "This Apple TV user context is not set to keep separate app preferences. Silo uses the profile pairing available to the current app context, and you can change it here at any time.",
+  "settings.general.pairingShared": "This Apple TV user context is not set to keep separate app preferences. CouchNight uses the profile pairing available to the current app context, and you can change it here at any time.",
   "@settings.general.pairingShared": {
     "description": "Apple TV Settings > General: explanation under Paired Silo Profile when tvOS doesn't keep separate app data for the current Apple TV user.",
     "x-platforms": [
       "apple"
     ]
   },
-  "settings.general.pairingSharedAskEveryTime": "This Apple TV user context is not set to keep separate app preferences. Silo uses the profile pairing available to the current app context, and you can change it here at any time. Ask Every Time is on, so Silo will still show Who's Watching at launch.",
+  "settings.general.pairingSharedAskEveryTime": "This Apple TV user context is not set to keep separate app preferences. CouchNight uses the profile pairing available to the current app context, and you can change it here at any time. Ask Every Time is on, so CouchNight will still show Who's Watching at launch.",
   "@settings.general.pairingSharedAskEveryTime": {
     "description": "Apple TV Settings > General: explanation under Paired Silo Profile when tvOS doesn't keep separate app data for the current Apple TV user and Profile Selection is Every Time. Ask Every Time names the Every Time choice; Who's Watching is the profile picker screen.",
     "x-platforms": [
@@ -35545,7 +35545,7 @@
       "android"
     ]
   },
-  "settings.homeSections.loadFailed": "Silo couldn’t refresh the Home rows. Try again when the server is reachable.",
+  "settings.homeSections.loadFailed": "CouchNight couldn’t refresh the Home rows. Try again when the server is reachable.",
   "@settings.homeSections.loadFailed": {
     "description": "Android TV Home Sections editor: shown when Home's rows couldn't be loaded.",
     "x-platforms": [
@@ -36134,7 +36134,7 @@
       "android"
     ]
   },
-  "settings.notifications.inAppFooter": "Show alerts inside Silo as new releases arrive.",
+  "settings.notifications.inAppFooter": "Show alerts inside CouchNight as new releases arrive.",
   "@settings.notifications.inAppFooter": {
     "description": "Android phone: footer under the In-App Notifications switch on Settings → Notifications.",
     "x-platforms": [
@@ -36209,7 +36209,7 @@
       "apple"
     ]
   },
-  "settings.overview.acknowledgementsSubtitle": "Services Silo uses, and open source licenses",
+  "settings.overview.acknowledgementsSubtitle": "Services CouchNight uses, and open source licenses",
   "@settings.overview.acknowledgementsSubtitle": {
     "description": "Apple Settings overview (iPhone, iPad): description of the Acknowledgements row, read by VoiceOver as the row's hint.",
     "x-platforms": [
@@ -36309,7 +36309,7 @@
       "apple"
     ]
   },
-  "settings.overview.sourceCodeSubtitle": "Get Silo's source code under the AGPL",
+  "settings.overview.sourceCodeSubtitle": "Get CouchNight's source code under the AGPL",
   "@settings.overview.sourceCodeSubtitle": {
     "description": "Apple Settings overview (iPhone, iPad): description of the Source Code row, read by VoiceOver as the row's hint. AGPL is the GNU Affero General Public License; keep the abbreviation.",
     "x-platforms": [
@@ -36338,7 +36338,7 @@
       "apple"
     ]
   },
-  "settings.overview.versionSubtitle": "Installed Silo app version",
+  "settings.overview.versionSubtitle": "Installed CouchNight app version",
   "@settings.overview.versionSubtitle": {
     "description": "Apple Settings overview (iPhone, iPad): description of the Version row, read by VoiceOver as the row's hint.",
     "x-platforms": [
@@ -36618,7 +36618,7 @@
       "roku"
     ]
   },
-  "settings.profileLaunch.afterOneHour.detail": "Show Who's Watching when you've been away from Silo for 1 hour.",
+  "settings.profileLaunch.afterOneHour.detail": "Show Who's Watching when you've been away from CouchNight for 1 hour.",
   "@settings.profileLaunch.afterOneHour.detail": {
     "description": "Explanation under the After 1 Hour profile selection choice: in the Roku profile picker, on Android, and in Apple Settings > General profile selection (iPhone, iPad, Mac, Apple TV). Who's Watching is the name of the profile picker screen.",
     "x-platforms": [
@@ -36636,7 +36636,7 @@
       "roku"
     ]
   },
-  "settings.profileLaunch.afterTwelveHours.detail": "Show Who's Watching when you've been away from Silo for 12 hours.",
+  "settings.profileLaunch.afterTwelveHours.detail": "Show Who's Watching when you've been away from CouchNight for 12 hours.",
   "@settings.profileLaunch.afterTwelveHours.detail": {
     "description": "Explanation under the After 12 Hours profile selection choice: in the Roku profile picker, on Android, and in Apple Settings > General profile selection (iPhone, iPad, Mac, Apple TV). Who's Watching is the name of the profile picker screen.",
     "x-platforms": [
@@ -36654,7 +36654,7 @@
       "roku"
     ]
   },
-  "settings.profileLaunch.askEveryLaunch.detail": "Show Who's Watching whenever you return to Silo.",
+  "settings.profileLaunch.askEveryLaunch.detail": "Show Who's Watching whenever you return to CouchNight.",
   "@settings.profileLaunch.askEveryLaunch.detail": {
     "description": "Explanation under the Every Time profile selection choice: in the Roku profile picker, on Android, and in Apple Settings > General profile selection (iPhone, iPad, Mac, Apple TV). Who's Watching is the name of the profile picker screen.",
     "x-platforms": [
@@ -36804,7 +36804,7 @@
       "roku"
     ]
   },
-  "settings.profileSelection.footer": "Choose when Silo asks who's watching. This applies only to this device.",
+  "settings.profileSelection.footer": "Choose when CouchNight asks who's watching. This applies only to this device.",
   "@settings.profileSelection.footer": {
     "description": "Android phone: footer on the Settings → Profile Selection page above the choices.",
     "x-platforms": [
@@ -38744,7 +38744,7 @@
       "android"
     ]
   },
-  "settings.streaming.footer": "{description} Force HDR Passthrough allows HDR playback when this TV doesn't report support. It does not force the HDMI output into HDR; Android may still convert the picture to SDR. Enable it only if you've confirmed your TV supports the source format. Unsupported formats may produce a black screen or incorrect colors. True Black Bars stops Silo from drawing the bars around the picture during playback. Try it if they look grey in HDR or Dolby Vision, and turn it off again if they get lighter or show a thin line.",
+  "settings.streaming.footer": "{description} Force HDR Passthrough allows HDR playback when this TV doesn't report support. It does not force the HDMI output into HDR; Android may still convert the picture to SDR. Enable it only if you've confirmed your TV supports the source format. Unsupported formats may produce a black screen or incorrect colors. True Black Bars stops CouchNight from drawing the bars around the picture during playback. Try it if they look grey in HDR or Dolby Vision, and turn it off again if they get lighter or show a thin line.",
   "@settings.streaming.footer": {
     "description": "Android TV Settings > Playback > Streaming: help text under the streaming rows. Force HDR Passthrough and True Black Bars are switch names above it. {description}: one or more sentences describing the chosen resolution and bitrate, written by the app.",
     "placeholders": {
@@ -42279,7 +42279,7 @@
       "apple"
     ]
   },
-  "setup.recovery.error.forgetFailed": "Silo couldn't forget this server. Try again.",
+  "setup.recovery.error.forgetFailed": "CouchNight couldn't forget this server. Try again.",
   "@setup.recovery.error.forgetFailed": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: error when removing the saved server failed.",
     "x-platforms": [
@@ -42385,7 +42385,7 @@
       "apple"
     ]
   },
-  "setup.recovery.stillAppUpdate": "This server still requires a newer version of Silo.",
+  "setup.recovery.stillAppUpdate": "This server still requires a newer version of CouchNight.",
   "@setup.recovery.stillAppUpdate": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: error after Try again when the server still needs a newer app.",
     "x-platforms": [
@@ -42413,7 +42413,7 @@
       "apple"
     ]
   },
-  "setup.recovery.titleAppUpdate": "Update Silo",
+  "setup.recovery.titleAppUpdate": "Update CouchNight",
   "@setup.recovery.titleAppUpdate": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV) saved-server recovery screen: headline when the server needs a newer version of this app.",
     "x-platforms": [
@@ -42479,7 +42479,7 @@
       "android"
     ]
   },
-  "setup.step.open": "Open Silo on your phone",
+  "setup.step.open": "Open CouchNight on your phone",
   "@setup.step.open": {
     "description": "First of three short numbered steps on Roku and Android TV for setting up with a phone: open the Silo app on the phone. Apple TV: same first step on the set-up-with-a-phone screen.",
     "x-platforms": [
@@ -42917,14 +42917,14 @@
       "android"
     ]
   },
-  "shell.membership.notConfirmed.addFavorite": "Silo couldn't confirm adding this title to your Favorites with the server, so it isn't shown as saved.",
+  "shell.membership.notConfirmed.addFavorite": "CouchNight couldn't confirm adding this title to your Favorites with the server, so it isn't shown as saved.",
   "@shell.membership.notConfirmed.addFavorite": {
     "description": "Phone and Android TV: first sentence of the Change Not Confirmed dialog after the viewer added a title to Favorites; shell.membership.notConfirmed.checkLater or retryLater follows after a space.",
     "x-platforms": [
       "android"
     ]
   },
-  "shell.membership.notConfirmed.addWatchlist": "Silo couldn't confirm adding this title to your Watchlist with the server, so it isn't shown as saved.",
+  "shell.membership.notConfirmed.addWatchlist": "CouchNight couldn't confirm adding this title to your Watchlist with the server, so it isn't shown as saved.",
   "@shell.membership.notConfirmed.addWatchlist": {
     "description": "Phone and Android TV: first sentence of the Change Not Confirmed dialog after the viewer added a title to the Watchlist; shell.membership.notConfirmed.checkLater or retryLater follows after a space.",
     "x-platforms": [
@@ -42953,14 +42953,14 @@
       "android"
     ]
   },
-  "shell.membership.notConfirmed.removeFavorite": "Silo couldn't confirm removing this title from your Favorites with the server, so it isn't shown as saved.",
+  "shell.membership.notConfirmed.removeFavorite": "CouchNight couldn't confirm removing this title from your Favorites with the server, so it isn't shown as saved.",
   "@shell.membership.notConfirmed.removeFavorite": {
     "description": "Phone and Android TV: first sentence of the Change Not Confirmed dialog after the viewer removed a title from Favorites; shell.membership.notConfirmed.checkLater or retryLater follows after a space.",
     "x-platforms": [
       "android"
     ]
   },
-  "shell.membership.notConfirmed.removeWatchlist": "Silo couldn't confirm removing this title from your Watchlist with the server, so it isn't shown as saved.",
+  "shell.membership.notConfirmed.removeWatchlist": "CouchNight couldn't confirm removing this title from your Watchlist with the server, so it isn't shown as saved.",
   "@shell.membership.notConfirmed.removeWatchlist": {
     "description": "Phone and Android TV: first sentence of the Change Not Confirmed dialog after the viewer removed a title from the Watchlist; shell.membership.notConfirmed.checkLater or retryLater follows after a space.",
     "x-platforms": [
@@ -43140,7 +43140,7 @@
       "apple"
     ]
   },
-  "shell.searchIntent.description": "Opens Search in Silo with your search term.",
+  "shell.searchIntent.description": "Opens Search in CouchNight with your search term.",
   "@shell.searchIntent.description": {
     "description": "Apple Siri and Shortcuts: one-line description of the Search Silo action in the Shortcuts app.",
     "x-platforms": [
@@ -43168,7 +43168,7 @@
       "apple"
     ]
   },
-  "shell.searchIntent.title": "Search Silo",
+  "shell.searchIntent.title": "Search CouchNight",
   "@shell.searchIntent.title": {
     "description": "Apple (iPhone, iPad, Apple TV) Siri and Shortcuts: name of the app action that opens Search in Silo with a spoken or typed term.",
     "x-platforms": [
@@ -43347,7 +43347,7 @@
       "android"
     ]
   },
-  "shell.splash.loading": "Loading Silo",
+  "shell.splash.loading": "Loading CouchNight",
   "@shell.splash.loading": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): accessibility label of the animated startup splash shown while the app loads.",
     "x-platforms": [
@@ -43524,7 +43524,7 @@
       "roku"
     ]
   },
-  "signIn.code.nearby": "Have Silo on your phone? Open it on the same Wi‑Fi to sign in this TV.",
+  "signIn.code.nearby": "Have CouchNight on your phone? Open it on the same Wi‑Fi to sign in this TV.",
   "@signIn.code.nearby": {
     "description": "Hint on the Roku code sign-in screen suggesting the user open the Silo phone app on the same Wi-Fi network to sign in this TV.",
     "x-platforms": [
@@ -44254,7 +44254,7 @@
       "android"
     ]
   },
-  "signIn.passwordChange.unconfirmedLead": "Silo couldn't check whether your new password was saved. Try again in a moment.",
+  "signIn.passwordChange.unconfirmedLead": "CouchNight couldn't check whether your new password was saved. Try again in a moment.",
   "@signIn.passwordChange.unconfirmedLead": {
     "description": "Android phone Choose a new password screen, shown after signing in with a temporary password an admin set: text under Password not confirmed. Apple (iPhone, iPad, Mac): same text.",
     "x-platforms": [
@@ -45396,7 +45396,7 @@
       "apple"
     ]
   },
-  "subtitleSearch.pickLanguageNote": "Pick a language and Silo searches its subtitle providers for this video.",
+  "subtitleSearch.pickLanguageNote": "Pick a language and CouchNight searches its subtitle providers for this video.",
   "@subtitleSearch.pickLanguageNote": {
     "description": "Apple iOS: footer under the language list of the iPhone and iPad subtitle search sheet. Silo is the app name.",
     "x-platforms": [
@@ -45545,7 +45545,7 @@
       "apple"
     ]
   },
-  "subtitleSearch.unconfirmed": "Silo couldn't confirm the download. If it was saved, it will be available the next time you play this video.",
+  "subtitleSearch.unconfirmed": "CouchNight couldn't confirm the download. If it was saved, it will be available the next time you play this video.",
   "@subtitleSearch.unconfirmed": {
     "description": "Message in the Roku player when the server did not confirm the subtitle download. Silo is the app name.",
     "x-platforms": [
@@ -46775,7 +46775,7 @@
       "apple"
     ]
   },
-  "tvPairing.failedPhoneUpdateAppleTv": "Update Silo on your phone or tablet to sign in this Apple TV.",
+  "tvPairing.failedPhoneUpdateAppleTv": "Update CouchNight on your phone or tablet to sign in this Apple TV.",
   "@tvPairing.failedPhoneUpdateAppleTv": {
     "description": "Apple TV pairing screen (shown while a nearby phone sets up or signs in this Apple TV): failure body when the phone's app is too old to sign in this Apple TV.",
     "x-platforms": [
@@ -47015,7 +47015,7 @@
       "android"
     ]
   },
-  "tvSetup.phoneDetail": "Open Silo on a phone or tablet on the same Wi‑Fi. Accept the setup card and Silo will securely bring over the server and account.",
+  "tvSetup.phoneDetail": "Open CouchNight on a phone or tablet on the same Wi‑Fi. Accept the setup card and CouchNight will securely bring over the server and account.",
   "@tvSetup.phoneDetail": {
     "description": "Android TV first-run setup text describing the phone method: open Silo on a phone or tablet on the same Wi-Fi and accept the setup card.",
     "x-platforms": [
@@ -47413,7 +47413,7 @@
       "android"
     ]
   },
-  "tvSignIn.form.phoneCardPasswordOnly": "Signed in to Silo on your phone? Open it on the same Wi‑Fi and it can sign this TV in for you.",
+  "tvSignIn.form.phoneCardPasswordOnly": "Signed in to CouchNight on your phone? Open it on the same Wi‑Fi and it can sign this TV in for you.",
   "@tvSignIn.form.phoneCardPasswordOnly": {
     "description": "Android TV: card beside the password form on a server without code sign-in, saying a nearby phone can sign the TV in.",
     "x-platforms": [
@@ -47498,7 +47498,7 @@
       "android"
     ]
   },
-  "tvSignIn.nearbyHint": "Have Silo on your phone? Open it on the same Wi‑Fi to sign in this TV.",
+  "tvSignIn.nearbyHint": "Have CouchNight on your phone? Open it on the same Wi‑Fi to sign in this TV.",
   "@tvSignIn.nearbyHint": {
     "description": "Android TV hint on the sign-in screen saying nearby phones with Silo on the same Wi-Fi can sign in this TV. Apple TV: same hint on the sign-in screen.",
     "x-platforms": [
@@ -47625,7 +47625,7 @@
       "android"
     ]
   },
-  "tvSignIn.server.phoneCard": "Open Silo on a phone or tablet on the same Wi‑Fi and tap Set up. It finishes this for you.",
+  "tvSignIn.server.phoneCard": "Open CouchNight on a phone or tablet on the same Wi‑Fi and tap Set up. It finishes this for you.",
   "@tvSignIn.server.phoneCard": {
     "description": "Android TV: card beside the server address form saying a nearby phone or tablet can set the TV up. \"Set up\" is the phone app's button.",
     "x-platforms": [
@@ -47670,7 +47670,7 @@
       "android"
     ]
   },
-  "tvSignIn.signOut.localFailed": "Silo couldn't clear the saved sign-in on this device. Please try signing out again.",
+  "tvSignIn.signOut.localFailed": "CouchNight couldn't clear the saved sign-in on this device. Please try signing out again.",
   "@tvSignIn.signOut.localFailed": {
     "description": "Android TV: message shown when a sign-out failed because the saved sign-in couldn't be cleared on the TV. Apple (iPhone, iPad, Mac, Apple TV): same message in the Account Update alert.",
     "x-platforms": [
@@ -47700,7 +47700,7 @@
       "android"
     ]
   },
-  "tvSignIn.signup.phoneCard": "Already have an account? Open Silo on a phone or tablet on the same Wi‑Fi and it can sign this TV in for you.",
+  "tvSignIn.signup.phoneCard": "Already have an account? Open CouchNight on a phone or tablet on the same Wi‑Fi and it can sign this TV in for you.",
   "@tvSignIn.signup.phoneCard": {
     "description": "Android TV: card beside the sign-up form saying a nearby phone or tablet can sign the TV in.",
     "x-platforms": [
@@ -48183,7 +48183,7 @@
   "@upNext.stopShuffling": {
     "description": "Option that turns shuffle off so playback continues normally, on Roku, Android phone and TV, and the web player's Playing Next screen. On Apple iOS and tvOS it is a button on the player's Up Next screen."
   },
-  "update.appRequired": "Update Silo to keep using this server.",
+  "update.appRequired": "Update CouchNight to keep using this server.",
   "@update.appRequired": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error shown on sign-in, pairing, playback, settings and other screens when the server no longer accepts this version of the app; the user should update the app.",
     "x-platforms": [
@@ -48232,7 +48232,7 @@
       "roku"
     ]
   },
-  "update.serverRequired": "This server needs to be updated before this version of Silo can use it.",
+  "update.serverRequired": "This server needs to be updated before this version of CouchNight can use it.",
   "@update.serverRequired": {
     "description": "Apple (iPhone, iPad, Mac, Apple TV): error shown on sign-in, pairing, playback, settings and other screens when the connected Silo server is too old for this version of the app.",
     "x-platforms": [
@@ -50023,7 +50023,7 @@
       "android"
     ]
   },
-  "watchParty.invite.shareMessage": "Watch together on Silo. Party code: {code}",
+  "watchParty.invite.shareMessage": "Watch together on CouchNight. Party code: {code}",
   "@watchParty.invite.shareMessage": {
     "description": "Apple (iPhone, iPad): message sent with the shared Watch Party invitation link from the invitation sheet. {code}: the party code.",
     "placeholders": {
@@ -50035,7 +50035,7 @@
       "apple"
     ]
   },
-  "watchParty.invite.shareSubject": "Join my Silo Watch Party",
+  "watchParty.invite.shareSubject": "Join my CouchNight Watch Party",
   "@watchParty.invite.shareSubject": {
     "description": "Phone: subject line of the shared invitation (used by email and similar apps). Apple (iPhone, iPad): same subject of the shared invitation.",
     "x-platforms": [
@@ -50043,7 +50043,7 @@
       "android"
     ]
   },
-  "watchParty.invite.shareTextCode": "Join my Watch Party on Silo with the code {code}.",
+  "watchParty.invite.shareTextCode": "Join my Watch Party on CouchNight with the code {code}.",
   "@watchParty.invite.shareTextCode": {
     "description": "Phone: text of the shared invitation from a guest, who has no link. 1: the party code.",
     "placeholders": {
@@ -50055,7 +50055,7 @@
       "android"
     ]
   },
-  "watchParty.invite.shareTextLink": "Join my Watch Party on Silo: {url}\nOr enter the code {code}.",
+  "watchParty.invite.shareTextLink": "Join my Watch Party on CouchNight: {url}\nOr enter the code {code}.",
   "@watchParty.invite.shareTextLink": {
     "description": "Phone: text of the shared invitation from the host. {url}: the invitation link; {code}: the party code.",
     "placeholders": {

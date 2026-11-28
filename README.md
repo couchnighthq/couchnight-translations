@@ -1,3 +1,10 @@
+> **CouchNight translations** — a fork of Silo's [silo-translations](https://github.com/Silo-Server/silo-translations).
+> CouchNight is not affiliated with or endorsed by Silo Media L.L.C.
+>
+> In this fork the app's product name is "CouchNight"; "Silo" remains where a string refers to the
+> Silo server software or its services (Silo server, Silo account/password, Silo Diagnostics).
+> See [CHANGES-FROM-UPSTREAM.md](CHANGES-FROM-UPSTREAM.md).
+
 # silo-translations
 
 The user-interface strings for every Silo client (web and admin, Apple, Android, Roku) in one
