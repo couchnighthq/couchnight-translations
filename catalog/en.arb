@@ -142821,6 +142821,177 @@
       "web"
     ]
   },
+  "web.cue.bubble.label": "Ask Cue",
+  "@web.cue.bubble.label": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): round button shown on every page that opens the chat panel; its accessible name and tooltip.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.card.play": "Play",
+  "@web.cue.card.play": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): button on a suggested movie or show card that is in the library; starts playback.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.card.playTitle": "Play {title}",
+  "@web.cue.card.playTitle": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): screen-reader name of the Play button on a suggestion card. {title}: the movie or show title.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.card.request": "Request",
+  "@web.cue.card.request": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): button on a suggested movie or show card that is not in the library; asks the server owner to add it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.card.requestTitle": "Request {title}",
+  "@web.cue.card.requestTitle": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): screen-reader name of the Request button on a suggestion card. {title}: the movie or show title.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.error.ask_expired": "This answer took too long. Ask again.",
+  "@web.cue.error.ask_expired": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): error shown in the panel when an answer did not arrive in time; shown with a Try again button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.error.no_profile": "Choose a profile, then ask Cue again.",
+  "@web.cue.error.no_profile": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): error shown in the panel when no profile is selected; shown with a Try again button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.error.provider_unavailable": "Cue can’t reach its model right now. Try again in a moment.",
+  "@web.cue.error.provider_unavailable": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): error shown in the panel when the service that writes Cue's answers cannot be reached; shown with a Try again button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.error.wrong_round": "Cue lost track of this answer. Ask again.",
+  "@web.cue.error.wrong_round": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): error shown in the panel when the answer no longer matches the conversation; shown with a Try again button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.errorFallback": "Cue couldn’t answer. Try again.",
+  "@web.cue.errorFallback": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): error shown in the panel after a network failure or an error the app does not recognise; shown with a Try again button.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.input.label": "Your question for Cue",
+  "@web.cue.input.label": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): screen-reader label of the text box where the person types a question.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.input.placeholder": "Ask for something to watch…",
+  "@web.cue.input.placeholder": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): placeholder text inside the empty question box.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.input.send": "Send",
+  "@web.cue.input.send": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): screen-reader name of the button that sends the question.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.outcome.not_allowed": "Requests are off for this profile",
+  "@web.cue.outcome.not_allowed": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): shown on a suggestion card in place of the Request button when the server does not let this profile request titles.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.outcome.requested": "Requested",
+  "@web.cue.outcome.requested": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): shown on a suggestion card in place of the Request button after the request was accepted, or when the title already has an active request.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.outcome.waiting_for_approval": "Waiting for approval",
+  "@web.cue.outcome.waiting_for_approval": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): shown on a suggestion card in place of the Request button when the request waits for the server owner to approve it.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.panel.close": "Close Cue",
+  "@web.cue.panel.close": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): screen-reader name of the X button that closes the panel.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.panel.subtitle": "Answers for your profile",
+  "@web.cue.panel.subtitle": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): subtitle under the panel title; Cue's suggestions fit the profile in use.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.panel.title": "Cue",
+  "@web.cue.panel.title": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): title in the panel header.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.refusal.already_requested": "Already requested",
+  "@web.cue.refusal.already_requested": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): shown on a suggestion card in place of the Request button when the server refused the request because the title is already requested or already in the library.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.refusal.quota_exceeded": "Request limit reached",
+  "@web.cue.refusal.quota_exceeded": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): shown on a suggestion card in place of the Request button when the server refused the request because this account has used up its allowed number of requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.retry": "Try again",
+  "@web.cue.retry": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): button under an error message in the panel that sends the question again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.thinking": "Thinking…",
+  "@web.cue.thinking": {
+    "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): shown while Cue works on an answer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.actions.addToCollection": "Add to Collection",
   "@web.detail.actions.addToCollection": {
     "description": "Web: item in the More menu of a detail page's action bar, and a button on an audiobook's detail page; opens a dialog to add the title to one of the profile's collections.",

@@ -29,6 +29,13 @@ Still not changed: every `settingsManifest.*` key (14 say "Silo"; they come from
 `import-settings-manifest --check` fails if edited here), `@key` descriptions, `style/*.md`,
 tools, tests, workflows and `tools/sync-translations.sh`.
 
+## Cue strings (couchnight-translations#2)
+
+- `catalog/en.arb` — 23 `web.cue.*` keys for the Cue chat panel on CouchNight web, all web-only. Error and outcome keys end in the Cue plugin's own codes (`web.cue.error.<code>`, `web.cue.outcome.<outcome>`, `web.cue.refusal.<reason>`).
+- `catalog/<lang>.arb`, `state/<lang>.json` (38 languages) — translations of the `web.cue.*` keys, written by `make translate-pr`.
+- `glossary.csv` — new `Cue` row: the helper's name, never translated.
+- `tests/cue.test.ts` — checks the Cue keys and fails `make ci` when a language translates or drops the name "Cue" (new).
+
 ## Merging upstream
 
 After merging upstream `main` into `couchnight`, re-run the rename for any new or changed key
