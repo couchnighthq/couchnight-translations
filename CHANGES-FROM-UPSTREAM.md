@@ -36,6 +36,13 @@ tools, tests, workflows and `tools/sync-translations.sh`.
 - `glossary.csv` — new `Cue` row: the helper's name, never translated.
 - `tests/cue.test.ts` — checks the Cue keys and fails `make ci` when a language translates or drops the name "Cue" (new).
 
+## Cue settings and plugin option strings (couchnight-translations#4)
+
+- `catalog/en.arb` — 15 `web.cue.settings.*` keys for the Cue settings view on CouchNight web, and `web.admin.plugins.configForm.optionsLoading` and `optionsFailed` for live choices in the admin plugin settings form, all web-only. The chattiness keys end in Cue's own values (`web.cue.settings.chattiness.option.<value>`, `….hint.<value>`).
+- `catalog/<lang>.arb`, `state/<lang>.json` (38 languages) — translations of those keys, written by `make translate-pr`.
+- `tests/cue.test.ts` — lists the settings keys and checks one option and one hint key per chattiness value.
+- `tests/config-form-options.test.ts` — checks that the two live-choices keys are web-only with a description (new).
+
 ## Merging upstream
 
 After merging upstream `main` into `couchnight`, re-run the rename for any new or changed key
