@@ -23,6 +23,8 @@ const OUTCOMES = ["requested", "waiting_for_approval", "not_allowed"];
  * requests.error.create, so neither needs a key here.
  */
 const REFUSALS = ["already_requested", "quota_exceeded"];
+/** Cue's chattiness values (couchnight-cue#14); each has an option key and a hint key. */
+const CHATTINESS = ["brief", "normal", "chatty"];
 
 /** Every Cue key, with the placeholders its message must name. */
 const CUE_KEYS: Record<string, string[]> = {
@@ -43,6 +45,18 @@ const CUE_KEYS: Record<string, string[]> = {
   ...Object.fromEntries(ERROR_CODES.map((c) => [`web.cue.error.${c}`, []])),
   "web.cue.errorFallback": [],
   "web.cue.retry": [],
+  // The Cue settings view, opened from the gear button in the chat panel header.
+  "web.cue.settings.entry.ariaLabel": [],
+  "web.cue.settings.title": [],
+  "web.cue.settings.subtitle": [],
+  "web.cue.settings.back": [],
+  "web.cue.settings.chattiness.label": [],
+  ...Object.fromEntries(CHATTINESS.map((c) => [`web.cue.settings.chattiness.option.${c}`, []])),
+  ...Object.fromEntries(CHATTINESS.map((c) => [`web.cue.settings.chattiness.hint.${c}`, []])),
+  "web.cue.settings.saved": [],
+  "web.cue.settings.loadFailed": [],
+  "web.cue.settings.saveFailed": [],
+  "web.cue.settings.retry": [],
 };
 
 /**
@@ -93,6 +107,16 @@ test("cue: one key per plugin error code and outcome", () => {
   assert.deepEqual(under("web.cue.error."), [...ERROR_CODES].sort());
   assert.deepEqual(under("web.cue.outcome."), [...OUTCOMES].sort());
   assert.deepEqual(under("web.cue.refusal."), [...REFUSALS].sort());
+});
+
+test("cue: one option and hint key per chattiness value", () => {
+  const under = (prefix: string) =>
+    cueKeys
+      .filter((k) => k.startsWith(prefix))
+      .map((k) => k.slice(prefix.length))
+      .sort();
+  assert.deepEqual(under("web.cue.settings.chattiness.option."), [...CHATTINESS].sort());
+  assert.deepEqual(under("web.cue.settings.chattiness.hint."), [...CHATTINESS].sort());
 });
 
 test("cue: glossary keeps Cue untranslated in every language", () => {

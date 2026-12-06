@@ -93889,6 +93889,20 @@
       "web"
     ]
   },
+  "web.admin.plugins.configForm.optionsFailed": "Couldn't load the choices. Type a value instead.",
+  "@web.admin.plugins.configForm.optionsFailed": {
+    "description": "Web admin, plugin settings form: shown above a text box when the list of choices cannot be loaded and the plugin sent no message of its own; the admin types the value by hand.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.configForm.optionsLoading": "Loading choices…",
+  "@web.admin.plugins.configForm.optionsLoading": {
+    "description": "Web admin, plugin settings form: shown in place of a dropdown while the form loads the list of choices from the plugin.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.plugins.configForm.save": "Save config",
   "@web.admin.plugins.configForm.save": {
     "description": "Web admin, plugin settings form: button that saves the plugin settings, when the plugin gives no label of its own.",
@@ -142981,6 +142995,111 @@
   "web.cue.retry": "Try again",
   "@web.cue.retry": {
     "description": "Web Cue chat panel (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): button under an error message in the panel that sends the question again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.back": "Back",
+  "@web.cue.settings.back": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): button in the Cue chat panel header that leaves the settings and returns to the chat.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.chattiness.hint.brief": "One short line per title",
+  "@web.cue.settings.chattiness.hint.brief": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): hint under the Brief chattiness option.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.chattiness.hint.chatty": "More on why each title suits you",
+  "@web.cue.settings.chattiness.hint.chatty": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): hint under the Chatty chattiness option; Cue explains why each title fits the viewer.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.chattiness.hint.normal": "A few sentences per title",
+  "@web.cue.settings.chattiness.hint.normal": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): hint under the Normal chattiness option.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.chattiness.label": "Chattiness",
+  "@web.cue.settings.chattiness.label": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): label of the choice of how much Cue writes about each title it suggests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.chattiness.option.brief": "Brief",
+  "@web.cue.settings.chattiness.option.brief": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): chattiness option: Cue writes very little about each title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.chattiness.option.chatty": "Chatty",
+  "@web.cue.settings.chattiness.option.chatty": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): chattiness option: Cue writes the most about each title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.chattiness.option.normal": "Normal",
+  "@web.cue.settings.chattiness.option.normal": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): chattiness option: Cue writes a moderate amount about each title (the default).",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.entry.ariaLabel": "Open Cue settings",
+  "@web.cue.settings.entry.ariaLabel": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): screen-reader name and tooltip of the icon-only gear button in the Cue chat panel header that opens the settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.loadFailed": "Couldn't load your Cue settings.",
+  "@web.cue.settings.loadFailed": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): message shown when the settings cannot be loaded.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.retry": "Try again",
+  "@web.cue.settings.retry": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): button under the load or save failure message that tries the same action again.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.saveFailed": "Couldn't save. Your previous choice is kept.",
+  "@web.cue.settings.saveFailed": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): message shown when a changed setting cannot be saved; the setting stays as it was before the change.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.saved": "Saved",
+  "@web.cue.settings.saved": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): short confirmation shown after a changed setting is saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.subtitle": "These settings apply to this profile only.",
+  "@web.cue.settings.subtitle": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): line under the title; each profile on the account has its own Cue settings.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.cue.settings.title": "Cue settings",
+  "@web.cue.settings.title": {
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): title of the settings view in the Cue chat panel.",
     "x-platforms": [
       "web"
     ]
