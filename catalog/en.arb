@@ -142999,30 +142999,30 @@
       "web"
     ]
   },
-  "web.cue.settings.back": "Back",
+  "web.cue.settings.back": "Back to chat",
   "@web.cue.settings.back": {
-    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): button in the Cue chat panel header that leaves the settings and returns to the chat.",
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): screen-reader name and tooltip of the icon-only back-arrow button in the Cue chat panel header; it leaves the settings and returns to the chat. Readers hear it or see it on hover, not as button text.",
     "x-platforms": [
       "web"
     ]
   },
   "web.cue.settings.chattiness.hint.brief": "One short line per title",
   "@web.cue.settings.chattiness.hint.brief": {
-    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): hint under the Brief chattiness option.",
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): hint under the Brief chattiness option. A \"title\" is a film or show that Cue suggests.",
     "x-platforms": [
       "web"
     ]
   },
   "web.cue.settings.chattiness.hint.chatty": "More on why each title suits you",
   "@web.cue.settings.chattiness.hint.chatty": {
-    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): hint under the Chatty chattiness option; Cue explains why each title fits the viewer.",
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): hint under the Chatty chattiness option; Cue explains why each title fits the viewer. A \"title\" is a film or show that Cue suggests.",
     "x-platforms": [
       "web"
     ]
   },
   "web.cue.settings.chattiness.hint.normal": "A few sentences per title",
   "@web.cue.settings.chattiness.hint.normal": {
-    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): hint under the Normal chattiness option.",
+    "description": "Web Cue settings screen (Cue is CouchNight's helper that suggests what to watch; keep the name Cue): hint under the Normal chattiness option. A \"title\" is a film or show that Cue suggests.",
     "x-platforms": [
       "web"
     ]
